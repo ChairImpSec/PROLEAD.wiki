@@ -30,20 +30,6 @@ The evaluation settings are specified in the settings file (usually `config.set`
 ## Required Settings
 Required settings must be given in the settings file. If a required setting is not given in the settings file, PROLEAD returns an error.
 
-### `max_no_of_threads`
-Specifies the maximum number of threads for parallel operations. A high number of threads leads to a fast evaluation that consumes more RAM.
-
-| Argument | Data Type | Requirement |
-| -------- | --------- | ----------- |
-| Number of threads | int | Greater than zero |
-
-```
-% Example
-
-max_no_of_threads
-16 % The maximum number of usable threads is 16.
-```
-
 ### `no_of_groups`
 Specifies the number of groups to conduct the test. Usually, we evaluate two groups in a fixed vs. fixed or fixed vs. random setting. Moreover, we assign a value to each group in Verilog syntax and denote random values with `$`.
 
@@ -301,4 +287,162 @@ no_of_step_write_results
 
 ## Optional Settings
 Optional settings can be specified in the settings file. If an optional setting is not given in the settings file, PROLEAD runs the evaluation with default settings.
+
+### `max_no_of_threads`
+Specifies the maximum number of threads for parallel operations. A high number of threads leads to a fast evaluation that consumes more RAM.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Number of threads | int | Greater than zero | 1|
+
+```
+% Example
+
+max_no_of_threads
+16 % The maximum number of usable threads is 16.
+```
+
+### `multivariate_test`
+Specifies whether PROLEAD evaluates univariate or multivariate leakage.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Decision | string | `yes` `no` `exclusive` | `no`|
+
+```
+% Example 1: 
+multivariate_test
+no % The test evaluates univariate leakage.
+
+% Example 2: 
+multivariate_test
+exclusive % The test evaluates multivariate leakage.
+
+% Example 3: 
+multivariate_test
+yes % The test evaluates univariate and multivariate leakage.
+```
+
+### `max_distance_multivariate`
+Specifies the maximum time difference of probes inside a probing set.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Maximum distance | int | Greater or equals zero | 10 |
+
+```
+% Example 
+
+max_distance_multivariate
+10 % All probing sets with a higher distance than 10 are removed.
+```
+
+### `transitional_leakage`
+Specifies whether PROLEAD considers transitional leakage.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Decision | string | `yes` `no` | `no`|
+
+```
+% Example 1: 
+transitional_leakage
+no % PROLEAD considers glitches.
+
+% Example 2: 
+transitional_leakage
+yes % PROLEAD considers glitches and transitions.
+```
+
+### `compact_distributions`
+Specifies whether distributions (of probes) should be considered as compact. A compact distribution is build based on the hamming weight itermediate instead of the intermediate itself. It is recommended to use to evaluate large circuits at high security order in the compact mode.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Decision | string | `yes` `no` | `no`|
+
+```
+% Example 1: 
+compact_distributions
+no % Normal mode.
+
+% Example 2: 
+compact_distributions
+yes % Compact mode.
+```
+
+### `minimize_probe_sets`
+Specifies whether it should be tried to find equivalent probing sets. This means that PROLEAD removes each probing set which is fully covered by another probing set. It is recommended to use `yes` only for small circuits and low security orders due to high complexity.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Decision | string | `yes` `no` | `no`|
+
+```
+% Example 1: 
+minimize_probe_sets
+no % The probing sets are not minimized and subsets of other probing sets are possible.
+
+% Example 2: 
+minimize_probe_sets
+yes % The probing sets are minimized. No probing set is a subset of another set.
+```
+
+### `remove_full_probing_sets`
+Specifies whether probing sets should be removed after the specified number of simulations is considered.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Decision | string | `yes` `no` | `no`|
+
+```
+% Example 1: 
+remove_full_probing_sets
+no % All probing sets take the complete set of simulations into account.
+
+% Example 2: 
+remove_full_probing_sets
+yes % If a probing set can satisfy the required statistical power, it will be removed.
+```
+
+### `no_of_probe_steps`
+Specifies whether PROLEAD should split the probing sets into multiple blocks. This means that PROLEAD has to keep only one block in the RAM while the block is deleted at the end. It is recommended to use a single block only for small circuits and low security orders due to the high demand of storage.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Number of steps | int | Greater than zero | 1 |
+
+```
+% Example 
+
+no_of_probe_steps
+5 % The probing sets are divided into 5 blocks which are evaluates consecutively.
+```
+
+### `effect_size`
+Specifies the statistical power of the underlying test. It is recommended to use the default setting of 0.1 even for low security orders.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Effect size | double | Greater than zero | 0.1 |
+
+```
+% Example 
+
+effect_size
+0.1 % The effect size is set to 0.1.
+```
+
+### `no_of_entries_in_report`
+Specifies how many of the most leaking probes are stored in the report.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Number of entries | int | Greater than zero | 10 |
+
+```
+% Example: 
+no_of_entries_in_report
+10 % The 10 most leaking probes are stored in the report.
+```
 
