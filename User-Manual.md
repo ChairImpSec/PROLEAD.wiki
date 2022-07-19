@@ -31,7 +31,7 @@ The evaluation settings are specified in the settings file (usually `config.set`
 Required settings must be given in the settings file. If a required setting is not given in the settings file, PROLEAD returns an error.
 
 ### `no_of_groups`
-Specifies the number of groups to conduct the test. Usually, we evaluate two groups in a fixed vs. fixed or fixed vs. random setting. Moreover, we assign a value to each group in Verilog syntax and denote random values with `$`.
+Specifies the number of groups to conduct the test. Usually, we evaluate two groups in a fixed vs. fixed or fixed vs. random setting. Moreover, we assign a value to each group in Verilog syntax (e.g. a fixed value and a random value) and denote random values with `$`.
 
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
@@ -48,7 +48,7 @@ no_of_groups
 ```
 
 ### `clock_signal_name`
-Specifies the name of the clock signal.
+Specifies the name of the clock signal. 
 
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
@@ -76,7 +76,7 @@ max_clock_cycle
 ```
 
 ### `no_of_always_random_inputs`
-Specifies the number of inputs which are fed randomly at every clock cycle. First, the number of fresh random inputs is given. Afterwards, the given are given in Verilog syntax.
+Specifies the inputs which are fed randomly at every clock cycle. These inputs are connected to an internal PRNG which generates fresh randomness for every simulated cycle. First, the number of fresh random inputs is given. Afterwards, the given are given in Verilog syntax.
 
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
@@ -94,7 +94,7 @@ OneBitFreshRand % One-bit input signal with name 'OneBitFreshRand'
 ```
 
 ### `no_of_initial_inputs`
-Specifies the number of inputs during the initialization.
+Specifies the number of inputs during the initialization. Usually, all inputs are considered which are not given as `no_of_always_random_inputs`.
 
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
@@ -183,7 +183,7 @@ order_of_test
 ```
 
 ### `no_of_test_clock_cycles`
-Specifies which clock cycles are evaluated. Specify ranges of clock cycles by using the `-` notation.
+Specifies which clock cycles are evaluated. This means that the evaluation can consider only specific clock cycles (up to `max_clock_cycle`). Specify ranges of clock cycles by using the `-` notation.
 
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
@@ -241,7 +241,7 @@ Intermediates* % All wires within the multi-bit wire "Intermediates" are include
 ```
 
 ### `no_of_simulations`
-Specifies the total number of simulations.
+Specifies the total number of simulations. Hence, PROLEAD terminates after the specified number of simulations.
 
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
@@ -257,8 +257,6 @@ no_of_simulations
 ### `no_of_step_simulations`
 Specifies the number of simulations per step. After each step, all probing sets are analyzed.
                 
-The total number of step simulations should be a factor of 64 and a divisor of "no_of_simulations".
-
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
 | Number of step simulations | int | Greater than zero and factor of 64 and a divisor of `no_of_simulations` |
@@ -324,7 +322,7 @@ yes % The test evaluates univariate and multivariate leakage.
 ```
 
 ### `max_distance_multivariate`
-Specifies the maximum time difference of probes inside a probing set.
+Specifies the maximum time difference of probes inside a probing set. This means that only probing sets are considered which have a smaller maximum distance than `max_distance_multivariate`.
 
 | Argument | Data Type | Requirement | Default |
 | -------- | --------- | ----------- | ------- |
