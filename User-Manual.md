@@ -1,3 +1,6 @@
+# Questions
+Since this manual is certainly not yet perfect, it may leave some questions unanswered. If you have any questions or ambiguities, please do not hesitate to contact Nicolai Müller (nicolai.mueller@rub.de). We are happy to help with problems and to improve this manual further.
+
 # General Usage
 To execute PROLEAD with default settings, run the following command:
 
