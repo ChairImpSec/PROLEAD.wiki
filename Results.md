@@ -1,7 +1,3 @@
-# General
-
-
-
 # Console Output
 PROLEAD continuously displays the current evaluation results on the console. An exemplary console output is given below:
 
