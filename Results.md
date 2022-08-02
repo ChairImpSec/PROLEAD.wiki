@@ -1,5 +1,5 @@
 # Console Output
-PROLEAD continuously displays the current evaluation results on the console. An exemplary console output is given below:
+PROLEAD continuously displays the current evaluation results on the console. An exemplary console output (for the evaluation of first-order security in normal mode) is given below:
 
 ```
 ----------------------------------------------------------------------------------------------------------------------------------
@@ -29,11 +29,11 @@ The second table continuously monitors the evaluation results. Hence, the table 
 
 | Output Parameter | Description |
 | ---------------- | ----------- |
-| `Elapsed Time` | Gives the duration of the evaluation. |
+| `Elapsed Time` | Specifies how much time has been required for the evaluation. |
 | `Required Ram` | Specifies how much RAM PROLEAD has used so far. |
-| `Processed Simulations` | Specifies how many simulations PROLEAD has processed so far. If PROLEAD evaluates in the normal mode, the number of simulations, required to achieve a predefined statistical power, is also given.  |
-| `Probing Set with highest Information Leakage` | Gives the probing set with the highest information leakage. We show all standard probes of the set by their signal name and the corresponding clock cycle in curly brackets. |
-| `-log10(p)` | Gives the smallest result of the g-test in the logarithmic domain. Hence, we print the largest `-log10(p)` value. |
+| `Processed Simulations` | Specifies how many simulations PROLEAD has processed so far. If PROLEAD evaluates in the normal mode, the number of simulations, required to achieve a predefined statistical power, is given after a backslash. For the given example, this means that PROLEAD has processed 1536000 simulations while only 20325 simulations are necessary to achieve the desired statistical power.  |
+| `Probing Set with highest Information Leakage` | Gives the probing set with the highest information leakage. We show all standard probes of the set by their signal name and the corresponding clock cycle in curly brackets. For the given example, this means that a probe placed on the wire with name `y1_n14` and recording during clock cycle 2 results in the highest information leakage. |
+| `-log10(p)` | Gives the smallest result of the g-test in the logarithmic domain. Hence, we print the largest `-log10(p)`-value. For the given example, this means that the largest `-log10(p)`-value is 1.062213. |
 | `Status` | Gives the interpretation of the `-log10(p)` value. Usually, `Status` equals `OKAY` if `-log10(p)` is smaller than 5. This means that PROLEAD has not detected any leakage. If `-log10(p)` is larger or equal than 5, we set `Status` to `LEAKAGE` indicating that PROLEAD has detect information leakage. |
 
 # Reports
