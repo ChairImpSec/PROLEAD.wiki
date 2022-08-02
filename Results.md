@@ -68,3 +68,15 @@ The report is divided into two sections. The first section shows the probing set
 ```
 @[standard probes] ==> [extended probes] -log10(p) = ... --> OKAY/LEAKAGE
 ```
+
+# Interpretation
+The decisive question at the end of the evaluation is whether the investigated design is safe or unsafe in the model under consideration. Since PROLEAD is not a formal verification tool, this question is not always easy to answer. In the following we want to discuss possible uncertainties.
+
+## False Positives
+Internally, we report a design as insecure if the `-log10(p)`-value of at least one probing set exceeds the threshold of 5.0, corresponding to a false-positive probability of 0.00001. However, the higher the number of considered probing sets is, the greater the chance that false positives will occur. Hence, exceeding the 5.0 threshold is not a strict criterion for insecure designs. If you evaluate a design and PROLEAD reports `LEAKAGE`, we recommend continuing the evaluation and considering the course of the `-log10(p)`-values. If the values do not grow in the further progression taking more simulations into account, the reported leakage probably occurred due to a false positive.
+
+## False Negatives
+PROLEAD does not consider all possible circuit states but simulates random inputs. Hence, if PROLEAD simulates too few inputs, leakage may remain undetected. In order to obtain the most reliable results, we specify the following rules for evaluations.
+
+* Consider at least 100 million simulations for any evaluation in the compact mode.
+* Consider enough traces to detect any leakage with an effect size of 0.1 or larger for any evaluation in the normal mode.
