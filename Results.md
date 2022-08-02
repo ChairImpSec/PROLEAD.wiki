@@ -37,4 +37,34 @@ The second table continuously monitors the evaluation results. Hence, the table 
 | `Status` | Gives the interpretation of the `-log10(p)` value. Usually, `Status` equals `OKAY` if `-log10(p)` is smaller than 5. This means that PROLEAD has not detected any leakage. If `-log10(p)` is larger or equal than 5, we set `Status` to `LEAKAGE` indicating that PROLEAD has detect information leakage. |
 
 # Reports
-Comming soon...
+Moreover, PROLEAD creates detailed reports after each simulation step. An exemplary report (for the evaluation of first-order security in normal mode) is given below: 
+
+```
+Report file after 1536000 simulations:
+
+1.) Summary of most leaking (and already active) probing sets per clock cycle: 
+
+Cycle 2: @[y1_n14(2)] ==> [sboxIn2[0](2), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[3](2), sboxIn2[0](1), sboxIn2[1](1), sboxIn2[2](1), en(1), g1Reg[3](1)] -log10(p) = 1.06221 --> OKAY
+Cycle 3: @[y1_n14(3)] ==> [sboxIn2[0](3), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[3](3), sboxIn2[0](2), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[3](2)] -log10(p) = 1.06221 --> OKAY
+Cycle 4: @[y1_n14(4)] ==> [sboxIn2[0](4), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[3](4), sboxIn2[0](3), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[3](3)] -log10(p) = 1.06221 --> OKAY
+Cycle 5: @[y1_n14(5)] ==> [sboxIn2[0](5), sboxIn2[1](5), sboxIn2[2](5), en(5), g1Reg[3](5), sboxIn2[0](4), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[3](4)] -log10(p) = 1.06221 --> OKAY
+
+2.) Summary of the most leakging (and already active) probing sets: 
+
+@[y1_n14(2)] ==> [sboxIn2[0](2), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[3](2), sboxIn2[0](1), sboxIn2[1](1), sboxIn2[2](1), en(1), g1Reg[3](1)] -log10(p) = 1.06221 --> OKAY
+@[y1_n14(5)] ==> [sboxIn2[0](5), sboxIn2[1](5), sboxIn2[2](5), en(5), g1Reg[3](5), sboxIn2[0](4), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[3](4)] -log10(p) = 1.06221 --> OKAY
+@[y1_n14(4)] ==> [sboxIn2[0](4), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[3](4), sboxIn2[0](3), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[3](3)] -log10(p) = 1.06221 --> OKAY
+@[y1_n14(3)] ==> [sboxIn2[0](3), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[3](3), sboxIn2[0](2), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[3](2)] -log10(p) = 1.06221 --> OKAY
+@[y1_n15(5)] ==> [sboxIn2[1](5), sboxIn2[2](5), en(5), g1Reg[2](5), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[2](4)] -log10(p) = 1.01901 --> OKAY
+@[y1_n15(4)] ==> [sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[2](4), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[2](3)] -log10(p) = 1.01901 --> OKAY
+@[y1_n15(3)] ==> [sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[2](3), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[2](2)] -log10(p) = 1.01901 --> OKAY
+@[y1_n15(2)] ==> [sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[2](2), sboxIn2[1](1), sboxIn2[2](1), en(1), g1Reg[2](1)] -log10(p) = 1.01901 --> OKAY
+@[share3[0](2)] ==> [g1Reg[2](2), g1Reg[1](2), g1Reg[0](2), g2Reg[0](2), g2Reg[2](2), g1Reg[2](1), g1Reg[1](1), g1Reg[0](1), g2Reg[0](1), g2Reg[2](1)] -log10(p) = 0.784031 --> OKAY
+@[share3[0](5)] ==> [g1Reg[2](5), g1Reg[1](5), g1Reg[0](5), g2Reg[0](5), g2Reg[2](5), g1Reg[2](4), g1Reg[1](4), g1Reg[0](4), g2Reg[0](4), g2Reg[2](4)] -log10(p) = 0.784031 --> OKAY
+```
+
+The report is divided into two sections. The first section shows the probing set resulting in the highest information leakage during a particular clock cycle. If a probing set contains probes recording during different clock cycles, the highest clock cycle counts. The second section shows the largest probing sets of the whole evaluation. Each probing set is given as follows:
+
+```
+@[standard probes] ==> [extended probes] -log10(p) = ... --> OKAY/LEAKAGE
+```
