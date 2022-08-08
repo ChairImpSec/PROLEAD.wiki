@@ -444,3 +444,10 @@ no_of_entries_in_report
 10 % The 10 most leaking probes are stored in the report.
 ```
 
+### `no_of_outputs`
+Specifies the number of primary output shares.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Number of output shares | int | Greater or equals zero | 0 |
+| Signal names of output shares | string | Verilog syntax |
