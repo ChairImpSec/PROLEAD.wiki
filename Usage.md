@@ -445,9 +445,21 @@ no_of_entries_in_report
 ```
 
 ### `no_of_outputs`
-Specifies the number of primary output shares.
+Specifies the number of primary output shares for the functional verification. If `no_of_outputs` is greater than zero, the `expected_output` setting must be set.
 
 | Argument | Data Type | Requirement | Default |
 | -------- | --------- | ----------- | ------- |
 | Number of output shares | int | Greater or equals zero | 0 |
 | Signal names of output shares | string | Verilog syntax |
+
+```
+% Example: 
+no_of_outputs
+3 % Specifies three output shares
+
+[63:0] data_out1 % First 64-bit output share
+[63:0] data_out2 % Second 64-bit output share
+[63:0] data_out3 % Third 64-bit output share
+```
+
+
