@@ -462,4 +462,17 @@ no_of_outputs
 [63:0] data_out3 % Third 64-bit output share
 ```
 
+### `expected_output`
+Specifies the expected outputs for the given groups. If the simualtion does not return the expected output, PROLEAD will throw an error.
 
+| Argument | Data Type | Requirement |
+| -------- | --------- | ----------- |
+| Expected output | string | Verilog syntax |
+
+```
+% Example: 
+expected_output
+
+64'h$$$$$$$$$$$$$$$$ % The expected output of the first group is random
+64'h5579C1387B228445 % The expected output of the second group is fixed
+```
