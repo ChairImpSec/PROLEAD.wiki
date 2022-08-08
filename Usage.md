@@ -463,7 +463,7 @@ no_of_outputs
 ```
 
 ### `expected_output`
-Specifies the expected outputs for the given groups. If the simualtion does not return the expected output, PROLEAD will throw an error.
+Specifies the expected outputs for the given groups. If the simulation does not return the expected output, PROLEAD will throw an error.
 
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
