@@ -8,6 +8,26 @@ All files related to the evaluation of hardware circuits are stored in the `Hard
 # PROLEAD
 The PROLEAD file (`src/PROLEAD.cpp`) defines the main function of PROLEAD. 
 
+# Definitions
+The Definitions files (`inc/Hardware/Definitions.hpp` and `src/Hardware/Definitions.cpp`) define all structures of PROLEAD. We list all structures below:
+
+**OperationStruct** - Defines one operation of the circuit. <br>
+**CellTypeStruct** - Defines the type of a hardware cell. <br>
+**LibraryStruct** - Defines the cell library. <br>
+**CellStruct** - Defines a hardware cell. <br>
+**SignalStruct** - Defines a signal. <br>
+**CircuitStruct** - Defines the full hardware circuit. <br>
+**SettingsStruct** - Defines the evaluation settings. <br>
+**ProbesStruct** - Defines a standard probe. <br>
+**GlitchExtendedProbesStruct** - Defines a glitch extension. <br>
+**SharedDataStruct** - Defines the shared data. <br>
+**SimulationStruct** - Defines the simulation parameters. <br>
+**TableEntryStruct** - Defines a distribution in form of a contingency table. <br>
+**ProbePositionStruct** - Defines a probe with timing. <br>
+**ProbingSetStruct** - Defines a probing set. <br>
+**UniqueProbeStruct** - Defines a unique probe for the compact mode. <br>
+**TestStruct** - Defines the test parameters. <br>
+
 # Execute
 The Execute files (`inc/Hardware/Execute.hpp` and `src/Hardware/Execute.cpp`) define the execution of PROLEAD based on a given set of command line parameters. These files implement the following functions:
 
