@@ -50,13 +50,28 @@ Computes the combinational depth (number of subsequent combaintionl gates) of al
 (none)
 
 ## `Hardware::Prepare::Probes`
-Places standard probes on all considered register inputs and primary outputs of the circuit and extends them with glitches.
+Places standard probes on all considered register inputs and primary outputs of the circuit.
 
 ### Parameters
 **Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
 **Hardware::LibraryStruct& Library** - The circuit library. <br>
 **Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
 **Hardware::ProbesStruct& Probes** - The probes. <br>
+
+
+### Return value
+(none) 
+
+## `Hardware::Prepare::ExtendProbe`
+Extends a standard probe to a glitch-extended probe.
+
+### Parameters
+**Hardware::CircuitStruct\* Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct\* Library** - The circuit library. <br>
+**Hardware::SettingsStruct\* Settings** - The evaluation settings. <br>
+**int MainSignalIndex** - The signal index of the standard probe. <br>
+**int SignalIndex** - The signal index of the current probe extension. <br> 
+**int\* Buffer_int** - The list of glitch-extensions. <br>
 
 
 ### Return value
