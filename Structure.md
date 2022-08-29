@@ -204,4 +204,32 @@ Initialize (pre-allocate) the distributions of all probing set in compact mode.
 ### Return value
 (none)
 
+# Simulate
+The Simulate files (`inc/Hardware/Simulate.hpp` and `src/Hardware/Simulate.cpp`) define all functions for the simulation procedure. These files implement the following functions:
 
+## `Hardware::Simulate::EvaluateOperation`
+Simulates the result of a single operation.
+
+### Parameters
+**Hardware::OperationStruct Operation** - The operation to evaluate. <br>
+**uint64_t \*Values** - The input state. <br>
+**char Intermediate** - The intermediate state index. <br>
+
+### Return value
+(none)
+
+## `Hardware::Simulate::All`
+Simulates the whole circuit.
+
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
+**int SimulationIndex** - The simulation index. <br>
+**boost::mt19937& ThreadRng** - The PRNG. <br>
+
+### Return value
+(none)
