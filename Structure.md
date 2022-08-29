@@ -283,3 +283,95 @@ Performes the statistical test procedure.
 
 ### Return value
 (none)
+
+## `Hardware::Test::CompactTest`
+Performs the test procedure in compact mode.
+
+### Parameters
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
+## `Hardware::Test::CompactTableUpdate`
+Updates the distributions in compact mode.
+
+### Parameters
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**unsigned int SimulationIndex** - The current simulation index. <br>
+**std::vector<int>& TempProbeValue** - The temporary probe values. <br>
+
+### Return value
+(none)
+
+## `Hardware::Test::NormalTest`
+Performs the test procedure in normal mode.
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**unsigned int ProbeStepSize** - Number of probing sets to consider. <br>
+
+### Return value
+(none)
+
+## `Hardware::Test::NormalTableUpdate`
+Updates the distributions in normal mode.
+
+### Parameters
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**Hardware::ProbingSetStruct& ProbingSet** - The probing set. <br>
+**std::vector<Hardware::TableEntryStruct>& TableEntries** - One contingency table entry. <br>
+
+### Return value
+(none)
+
+## `Hardware::Test::SearchKey`
+Search for a specific value in a contingency table.
+
+### Parameters
+**std::vector<std::vector<unsigned char>>& Table** - The contingency table. <br>
+**std::vector<unsigned char>& Entry** - The value to search. <br>
+**unsigned int IgnoredEntries** - The number of ignored entries. <br>
+
+### Return value
+**int Position** - The position of the value in the table or (-1) if the value does not exist in the table. <br>
+
+## `Hardware::Test::GTest`
+Computes the g-test.
+
+### Parameters
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::ProbingSetStruct& ProbingSet** - The probing set. <br>
+**std::vector<double> Frequency** - Precomputed frequencies of the distribution. <br>
+
+### Return value
+(none)
+
+## `Hardware::Test::GetGValue`
+Computes the g-value.
+
+### Parameters
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::ProbingSetStruct& ProbingSet** - The probing set. <br>
+**std::vector<double> Frequency** - Precomputed frequencies of the distribution. <br>
+**unsigned int TableSize** - The number of entries in the table. <br>
+**unsigned int& Df** - The degree of freedom. <br>
+
+### Return value
+(none)
+
+## `Hardware::Test::Traces`
+Computes the required number of traces to achieve a particular effect size.
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::ProbingSetStruct& ProbingSet** - The probing set. <br>
+
+### Return value
+(none)
