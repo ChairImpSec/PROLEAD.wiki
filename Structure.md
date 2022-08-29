@@ -15,7 +15,7 @@ The Execute files (`inc/Hardware/Execute.hpp` and `src/Hardware/Execute.cpp`) de
 Executes PROLEAD based on a given set of command line parameters.
 
 ### Parameters
-**CommandLineParameterStruct& Parameter** - The command line parameters.
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
 
 ### Return value
 (none)
@@ -27,9 +27,16 @@ The Prepare files (`inc/Hardware/Prepare.hpp` and `src/Hardware/Prepare.cpp`) de
 Prepares everything for the evaluation.
 
 ### Parameters
-**CommandLineParameterStruct& Parameter** - The command line parameters.
-**Hardware::CircuitStruct& Circuit** - The hardware circuit.
-**Hardware::LibraryStruct& Library** - The circuit library.
-**Hardware::SettingsStruct& Settings** - The evaluation settings.
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::ProbesStruct& Probes** - The probes. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::SharedDataStruct\*& SharedData** - The shared data. <br>
+
+### Return value
+(none)
+
 
  
