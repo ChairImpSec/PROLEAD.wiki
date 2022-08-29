@@ -100,3 +100,27 @@ Prepares the shared data.
 
 ### Return value
 (none)
+
+# GenerateProbingSets
+The GenerateProbingSets files (`inc/Hardware/GenerateProbingSets.hpp` and `src/Hardware/GenerateProbingSets.cpp`) define all functions for generating the probing sets for evaluation. These files implement the following functions:
+
+## `Hardware::GenerateProbingSets::All`
+Does the complete generation of all required probing sets.
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::GenerateProbes`
+Generates a list of all considered standard probes and a second list with all considered glitch extensions. 
+
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
