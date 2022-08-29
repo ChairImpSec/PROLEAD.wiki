@@ -444,4 +444,72 @@ Prints the manual.
 ### Return value
 (none)
 
+## `Hardware::Print::CommandLineSettings`
+Prints the command line settings.
 
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
+
+### Return value
+(none) 
+
+## `Hardware::Print::ProbeGenerationSettings`
+Prints initial information before the actual evaluation takes place.
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
+## `Hardware::Print::EvaluationSettings`
+Prints the header for evaluation results.
+
+### Parameters
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
+## `Hardware::Print::MemoryConsumption`
+Prints the current memory consumption.
+
+### Parameters
+(none)
+
+### Return value
+(none)
+
+## `Hardware::Print::EvaluationResults`
+Prints the results of the evaluation. 
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**double& DeletedAlpha** - The maximum p-value of an already deleted probing set. <br>
+**std::string& DeletedProbingSet** - The deleted probing set. <br>
+**double ElapsedTimePeriod** -  The elapsed time up to now. <br>
+**unsigned int ProbeStepSize** - The number of probing sets to evaluate. <br>
+**unsigned int Space** - The space to print the table. <br>
+
+
+### Return value
+(none)
+
+## `Hardware::Print::Report`
+Prints all reports.
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**unsigned int ProbeStepIndex** - Number of the probing set block. <br>
+**unsigned int ProbeStepSize** - Number of considered probing sets. <br>
+**unsigned int TableWidth** - The width of the table. <br>
+
+### Return value
+(none)
