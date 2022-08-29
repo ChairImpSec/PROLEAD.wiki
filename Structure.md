@@ -73,7 +73,6 @@ Extends a standard probe to a glitch-extended probe.
 **int SignalIndex** - The signal index of the current probe extension. <br> 
 **int\* Buffer_int** - The list of glitch-extensions. <br>
 
-
 ### Return value
 (none) 
 
@@ -97,6 +96,63 @@ Prepares the shared data.
 **Hardware::CircuitStruct\* Circuit** - The hardware circuit. <br>
 **Hardware::SettingsStruct\* Settings** - The evaluation settings. <br>
 **Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
+
+### Return value
+(none)
+
+# Read
+The Read files (`inc/Hardware/Read.hpp` and `src/Hardware/Read.cpp`) define all functions for reading files. These files implement the following functions:
+
+## `Hardware::Read::NonCommentFromFile`
+Read from file by ignoring comments.
+
+### Parameters
+**FILE \*FileHeader** - The file to read. <br>
+**char \*Str** - The parsed string. <br>
+**const char \*CommentSyntax** - The comment syntax. <br>
+
+### Return value
+(none)
+
+## `Hardware::Read::MakeFormulaForCellInLibrary`
+Creates formula for a cell. 
+
+### Parameters
+**CellTypeStruct \*CellType** - The cell. <br>
+
+### Return value
+**int** - 0 = Passed, 1 = Failed. <br>
+
+## `Hardware::Read::LibraryFile`
+Read in the library file.
+
+### Parameters
+**char \*LibraryFileName** - The name of the library file. <br>
+**char \*LibraryName** - The name of the library. <br>
+**Hardware::LibraryStruct\* Library** - The parsed library. <br>
+
+### Return value
+(none)
+
+## `Hardware::Read::DesignFile`
+Read in the design file.
+
+### Parameters
+**char \*InputVerilogFileName** - The name of the design file. <br>
+**char \*MainModuleName** - The name of the top module. <br>
+**LibraryStruct\* Library** - The library. <br>
+**CircuitStruct\* Circuit** - The parsed circuit. <br>
+
+### Return value
+(none)
+
+## `Hardware::Read::SettingsFile`
+Read in the settings file.
+
+### Parameters
+**char \*InputSettingsFileName** - The name of the settings file. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**CircuitStruct\* Circuit** - The parsed circuit. <br>
 
 ### Return value
 (none)
