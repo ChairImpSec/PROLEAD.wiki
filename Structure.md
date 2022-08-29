@@ -9,7 +9,7 @@ All files related to the evaluation of hardware circuits are stored in the `Hard
 The PROLEAD file (`src/PROLEAD.cpp`) defines the main function of PROLEAD. 
 
 # Execute
-The Excute files (`inc/Hardware/Execute.hpp` and `src/Hardware/Execute.cpp`) define the execution of PROLEAD based on a given set of command line parameters. These files implement the following functions:
+The Execute files (`inc/Hardware/Execute.hpp` and `src/Hardware/Execute.cpp`) define the execution of PROLEAD based on a given set of command line parameters. These files implement the following functions:
 
 ## `Hardware::Execute`
 Executes PROLEAD based on a given set of command line parameters.
@@ -19,5 +19,17 @@ Executes PROLEAD based on a given set of command line parameters.
 
 ### Return value
 (none)
+
+# Prepare
+The Prepare files (`inc/Hardware/Prepare.hpp` and `src/Hardware/Prepare.cpp`) define all functions for preparation before the actual evaluation takes place. These files implement the following functions:
+
+## `Hardware::Prepare::All`
+Prepares everything for the evaluation.
+
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters.
+**Hardware::CircuitStruct& Circuit** - The hardware circuit.
+**Hardware::LibraryStruct& Library** - The circuit library.
+**Hardware::SettingsStruct& Settings** - The evaluation settings.
 
  
