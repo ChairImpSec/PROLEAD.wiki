@@ -156,3 +156,52 @@ Checks whether a probing set satisfies the distance bounds.
 
 ### Return value
 (none)
+
+## `Hardware::GenerateProbingSets::Extend`
+Extend probing sets to glitch-extended probing sets.
+
+### Parameters
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**unsigned int Start** - The index of the first probing set. <br>
+**unsigned int End** - The index of the last probing set. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::RemoveDuplicatedProbes`
+Removes all duplicates (probes that occur twice or more) from the probing sets.
+
+### Parameters
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**unsigned int Start** - The index of the first probing set. <br>
+**unsigned int End** - The index of the last probing set. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::RemoveDuplicatedProbingSets`
+Removes all probing sets which are fully covered by another probing set.
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**unsigned int Start** - The index of the first probing set. <br>
+**unsigned int End** - The index of the last probing set. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::InitializeCompactDistributions`
+Initialize (pre-allocate) the distributions of all probing set in compact mode.
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
+
