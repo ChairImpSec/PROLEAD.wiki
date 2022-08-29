@@ -222,7 +222,6 @@ Simulates the result of a single operation.
 Simulates the whole circuit.
 
 ### Parameters
-**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
 **Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
 **Hardware::LibraryStruct& Library** - The circuit library. <br>
 **Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
@@ -230,6 +229,41 @@ Simulates the whole circuit.
 **Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
 **int SimulationIndex** - The simulation index. <br>
 **boost::mt19937& ThreadRng** - The PRNG. <br>
+
+### Return value
+(none)
+
+# Analyze
+The Analyze files (`inc/Hardware/Analyze.hpp` and `src/Hardware/Analyze.cpp`) define the main functions for the leakage detection. These files implement the following functions:
+
+## `Hardware::Analyze::All`
+Does the whole leakage detecttion.
+
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::ProbesStruct& Probes** - The probes. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
+## `Hardware::Analyze::RobustProbingSecurity`
+Evaluates the robust probing security of the circuit.
+
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::ProbesStruct& Probes** - The probes. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
 
 ### Return value
 (none)
