@@ -76,3 +76,27 @@ Extends a standard probe to a glitch-extended probe.
 
 ### Return value
 (none) 
+
+## `Hardware::Prepare::Simulation`
+Prepares the simulation settings.
+
+### Parameters
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::ProbesStruct& Probes** - The probes. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**char\* EvaluationResultFolderName** - The name of the result directory. <br>
+
+### Return value
+(none)
+
+## `Hardware::Prepare::SharedData`
+Prepares the shared data.
+
+### Parameters
+**Hardware::CircuitStruct\* Circuit** - The hardware circuit. <br>
+**Hardware::SettingsStruct\* Settings** - The evaluation settings. <br>
+**Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
+
+### Return value
+(none)
