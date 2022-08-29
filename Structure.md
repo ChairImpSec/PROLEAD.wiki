@@ -11,4 +11,13 @@ The PROLEAD file (`src/PROLEAD.cpp`) defines the main function of PROLEAD.
 # Execute
 The Excute files (`inc/Hardware/Execute.hpp` and `src/Hardware/Execute.cpp`) define the execution of PROLEAD based on a given set of command line parameters. These files implement the following functions:
 
-## `Hardware::Execute` 
+## `Hardware::Execute`
+Executes PROLEAD based on a given set of command line parameters.
+
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters.
+
+### Return value
+(none)
+
+ 
