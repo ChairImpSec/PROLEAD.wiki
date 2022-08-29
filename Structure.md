@@ -38,5 +38,26 @@ Prepares everything for the evaluation.
 ### Return value
 (none)
 
+## `Hardware::Prepare::MakeCircuitDepth`
+Computes the combinational depth (number of subsequent combaintionl gates) of all cells and signals.
 
- 
+### Parameters
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+
+
+### Return value
+(none)
+
+## `Hardware::Prepare::Probes`
+Places standard probes on all considered register inputs and primary outputs of the circuit and extends them with glitches.
+
+### Parameters
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::ProbesStruct& Probes** - The probes. <br>
+
+
+### Return value
+(none) 
