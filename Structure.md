@@ -118,9 +118,41 @@ Does the complete generation of all required probing sets.
 ## `Hardware::GenerateProbingSets::GenerateProbes`
 Generates a list of all considered standard probes and a second list with all considered glitch extensions. 
 
+### Parameters
 **Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
 **Hardware::TestStruct& Test** - The evaluation details. <br>
 
 ### Return value
 (none)
 
+## `Hardware::GenerateProbingSets::Multivariate`
+Generates all multivariate probing sets.
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::Univariate`
+Generates all univariate probing sets.
+
+### Parameters
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::InDistance`
+Checks whether a probing set satisfies the distance bounds. 
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**std::vector<unsigned int>& ProbingSet** - A single probing set. <br>
+
+### Return value
+(none)
