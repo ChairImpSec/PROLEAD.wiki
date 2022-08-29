@@ -431,3 +431,17 @@ Computes the required number of traces to achieve a particular effect size.
 
 ### Return value
 (none)
+
+# Print
+The Print files (`inc/Hardware/Print.hpp` and `src/Hardware/Print.cpp`) define the all functions for printing results. These files implement the following functions:
+
+## `Hardware::Print::Help`
+Prints the manual.
+
+### Parameters
+(none)
+
+### Return value
+(none)
+
+
