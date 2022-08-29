@@ -267,3 +267,19 @@ Evaluates the robust probing security of the circuit.
 
 ### Return value
 (none)
+
+# Test
+The Test files (`inc/Hardware/Test.hpp` and `src/Hardware/Test.cpp`) define the main functions for the statistical testing procedure. These files implement the following functions:
+
+## `Hardware::Test::All`
+Performes the statistical test procedure. 
+
+### Parameters
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**char CompactDistributions** - Compact/Normal Test. <br>
+**unsigned int ProbeStepSize** - Number of probing sets to consider. <br>
+
+### Return value
+(none)
