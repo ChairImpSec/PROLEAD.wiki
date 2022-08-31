@@ -372,6 +372,58 @@ Evaluates the robust probing security of the circuit.
 ### Return value
 (none)
 
+## `Hardware::Analyze::MultivariateRobustProbingSecurity`
+Evaluates multivariate robust probing security.
+
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::ProbesStruct& Probes** - The probes. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**timespec& StartTime** - The starting time. <br>
+
+### Return value
+(none)
+
+## `Hardware::Analyze::UnivariateRobustProbingSecurity`
+Evaluates univariate robust probing security.
+
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::ProbesStruct& Probes** - The probes. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**timespec& StartTime** - The starting time. <br>
+
+### Return value
+(none)
+
+## `Hardware::Analyze::RobustProbingSecurityForSomeProbingSets`
+Evaluates the robust probing security based on a subset of probing sets.
+
+### Parameters
+**CommandLineParameterStruct& Parameter** - The command line parameters. <br>
+**Hardware::CircuitStruct& Circuit** - The hardware circuit. <br>
+**Hardware::LibraryStruct& Library** - The circuit library. <br>
+**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
+**Hardware::ProbesStruct& Probes** - The probes. <br>
+**Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
+**Hardware::SharedDataStruct\* SharedData** - The shared data. <br>
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**timespec& StartTime** - The starting time. <br>
+**unsigned int ProbeStepIndex** - The index of the subset of probing sets. <br>
+
+### Return value
+(none)
+
 # Test
 The Test files (`inc/Hardware/Test.hpp` and `src/Hardware/Test.cpp`) define the main functions for the statistical testing procedure. These files implement the following functions:
 
