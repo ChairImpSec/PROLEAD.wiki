@@ -181,7 +181,7 @@ Read in the settings file.
 The GenerateProbingSets files (`inc/Hardware/GenerateProbingSets.hpp` and `src/Hardware/GenerateProbingSets.cpp`) define all functions for generating the probing sets for evaluation. These files implement the following functions:
 
 ## `Hardware::GenerateProbingSets::All`
-Does the complete generation of all required probing sets.
+Does the generation of all required probing sets.
 
 ### Parameters
 **Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
@@ -201,23 +201,25 @@ Generates a list of all considered standard probes and a second list with all co
 ### Return value
 (none)
 
-## `Hardware::GenerateProbingSets::Multivariate`
-Generates all multivariate probing sets.
+## `Hardware::GenerateProbingSets::InitializeMultivariateProbeCombinations`
+Prepares the combination of probes to multivariate probing sets.
 
 ### Parameters
-**Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
 **Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
 **Hardware::TestStruct& Test** - The evaluation details. <br>
+**std::vector<unsigned int>& Combination** - The combination of probes. <br>
+**std::vector<bool>& CombinationBitmask** - The combination of probes as bitmask. <br>
 
 ### Return value
 (none)
 
-## `Hardware::GenerateProbingSets::Univariate`
-Generates all univariate probing sets.
+## `Hardware::GenerateProbingSets::InitializeUnivariateProbeCombinations`
+Prepares the combination of probes to univariate probing sets.
 
 ### Parameters
 **Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
-**Hardware::TestStruct& Test** - The evaluation details. <br>
+**std::vector<unsigned int>& Combination** - The combination of probes. <br>
+**std::vector<bool>& CombinationBitmask** - The combination of probes as bitmask. <br>
 
 ### Return value
 (none)
@@ -239,8 +241,6 @@ Extend probing sets to glitch-extended probing sets.
 ### Parameters
 **Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
 **Hardware::TestStruct& Test** - The evaluation details. <br>
-**unsigned int Start** - The index of the first probing set. <br>
-**unsigned int End** - The index of the last probing set. <br>
 
 ### Return value
 (none)
@@ -250,8 +250,29 @@ Removes all duplicates (probes that occur twice or more) from the probing sets.
 
 ### Parameters
 **Hardware::TestStruct& Test** - The evaluation details. <br>
-**unsigned int Start** - The index of the first probing set. <br>
-**unsigned int End** - The index of the last probing set. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::CoverWithOneProbingSet`
+Removes a set of probing sets with one probing set.
+
+### Parameters
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**unsigned int SetIndex** - The index of the probing set for removing. <br>
+**unsigned int Start** - The index of the first probing set to remove. <br>
+**unsigned int End** - The index of the last probing set to remove. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::RemoveCoveredProbingSets`
+Removes a set of probing sets with another set of probing sets.
+
+### Parameters
+**Hardware::TestStruct& Test** - The evaluation details. <br>
+**unsigned int Start** - The index of the first probing set to remove. <br>
+**unsigned int End** - The index of the last probing set to remove. <br>
 
 ### Return value
 (none)
@@ -263,8 +284,15 @@ Removes all probing sets which are fully covered by another probing set.
 **Hardware::SettingsStruct& Settings** - The evaluation settings. <br>
 **Hardware::SimulationStruct& Simulation** - The simulation settings. <br>
 **Hardware::TestStruct& Test** - The evaluation details. <br>
-**unsigned int Start** - The index of the first probing set. <br>
-**unsigned int End** - The index of the last probing set. <br>
+
+### Return value
+(none)
+
+## `Hardware::GenerateProbingSets::Remove`
+Decides whether a probing set must be removed.
+
+### Parameters
+**ProbingSetStruct& ProbingSet** - The probing set. <br>
 
 ### Return value
 (none)
