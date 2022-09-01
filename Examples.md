@@ -11,5 +11,5 @@ In order to demonstrate the functionality of PROLEAD, we provide some selected e
  |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/PRESENT_Sbox_TI_d1_Not_Uniform/rtl">TI, PRESENT S-box, Not uniform</a> | <a href="https://link.springer.com/chapter/10.1007/978-3-319-70694-8_26">[EGMP17]</a> | 1 | No | 3.5GB | 0.1sec | 3.5GB | 0.1sec |
  |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/AES_Sbox_TI_d1/rtl">TI, AES S-Box</a> | <a href="https://link.springer.com/chapter/10.1007/978-3-642-20465-4_6">[MPL+11]</a> | 1 | Yes | 6.3GB | 6.6min | 37.3GB | 3.6min |
  |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/AES_Sbox_DOM_d1/rtl">DOM, AES S-Box</a> | <a href="https://dl.acm.org/doi/10.1145/2996366.2996426">[GMK16]</a> | 1 | Yes | 6.3GB | 6.2min | 12.4GB | 1.5min |
- |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/AES_Sbox_DOM_d2/rtl">DOM, AES S-Box</a> | <a href="https://dl.acm.org/doi/10.1145/2996366.2996426">[GMK16]</a> | 2 | Yes | 0 | 0 | 0 | 0 |
+ |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/AES_Sbox_DOM_d2/rtl">DOM, AES S-Box</a> | <a href="https://dl.acm.org/doi/10.1145/2996366.2996426">[GMK16]</a> | 2 | Yes | 8.4GB | 3.9h | 0 | 0 |
 -->
