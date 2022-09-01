@@ -12,7 +12,7 @@ Moreover, PROLEAD can be executed with different command line parameters:
                   [-mn/-modulename   ?] [-cf/-configfile  ?] [-ldf/-linkerfile ?]
                   [-rf/-resultfolder ?]
 ```
-If a command line parameter is not specified, PROLEAD considers the default case.
+If a command line parameter is not specified, PROLEAD considers the default case. Note, that no design and config files are given in the PROLEAD directory. The user has to pick both files from the examples or specify them himself.
 
 | Command Line Parameter | Description | Default Setting |
 | ---------------------- | ----------- | --------------- |
