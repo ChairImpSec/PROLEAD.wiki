@@ -403,18 +403,18 @@ remove_full_probing_sets
 yes % If a probing set can satisfy the required statistical power, it will be removed.
 ```
 
-### `no_of_probe_steps`
+### `no_of_probing_sets_per_step`
 Specifies whether PROLEAD should split the probing sets into multiple blocks. This means that PROLEAD has to keep only one block in the RAM while the block is deleted at the end. It is recommended to use a single block only for small circuits and low security orders due to the high demand of storage.
 
 | Argument | Data Type | Requirement | Default |
 | -------- | --------- | ----------- | ------- |
-| Number of steps | int | Greater than zero | 1 |
+| Maximum number of probing sets per step | int | Greater than zero | all |
 
 ```
 % Example 
 
-no_of_probe_steps
-5 % The probing sets are divided into 5 blocks which are evaluates consecutively.
+no_of_probing_sets_per_step
+1000 % PROLEAD evaluates at most 1000 probing sets per step.
 ```
 
 ### `effect_size`
