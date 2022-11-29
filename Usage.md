@@ -1,4 +1,3 @@
-# General Usage
 To execute PROLEAD with default settings, run the following command:
 
 `./release/PROLEAD`
