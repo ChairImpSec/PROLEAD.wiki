@@ -24,28 +24,11 @@ If a command line parameter is not specified, PROLEAD considers the default case
 | -rf/-resultfolder | Sets the specified result folder as the standard result folder. All reports are stored in the result folder. | `.` |
 
 # Evaluation Settings
-The evaluation settings are specified in the settings file (usually `config.set`). We remark that some settings are mandatory for every design while other settings are optional. If a required setting is not given in the settings file, PROLEAD returns an error while missing optional settings lead to a warning and the usage of a default setting. We divide the settings into different categories: <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Simulation-Settings">Simulation Settings</a>
+The evaluation settings are specified in the settings file (usually `config.set`). We remark that some settings are mandatory for every design while other settings are optional. If a required setting is not given in the settings file, PROLEAD returns an error while missing optional settings lead to a warning and the usage of a default setting. We divide the settings into different categories: <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Simulation-Settings">Simulation Settings</a>, <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Evaluation-Settings">Evaluation Settings</a>
 
 
 
-## Required Settings
-Required settings must be given in the settings file. If a required setting is not given in the settings file, PROLEAD returns an error.
 
-
-
-### `order_of_test`
-Specifies the maximum number of standard probes per probing set, i.e., order of test.
-
-| Argument | Data Type | Requirement |
-| -------- | --------- | ----------- |
-| Security order | int | Greater than zero |
-
-```
-% Example
-
-order_of_test
-1 % The test evaluates first-order probing security.
-```
 
 ### `no_of_test_clock_cycles`
 Specifies which clock cycles are evaluated. This means that the evaluation can consider only specific clock cycles (up to `max_clock_cycle`). Specify ranges of clock cycles by using the `-` notation.
@@ -165,57 +148,6 @@ max_no_of_threads
 16 % The maximum number of usable threads is 16.
 ```
 
-### `multivariate_test`
-Specifies whether PROLEAD evaluates univariate or multivariate leakage.
-
-| Argument | Data Type | Requirement | Default |
-| -------- | --------- | ----------- | ------- |
-| Decision | string | `yes` `no` `exclusive` | `no`|
-
-```
-% Example 1: 
-multivariate_test
-no % The test evaluates univariate leakage.
-
-% Example 2: 
-multivariate_test
-exclusive % The test evaluates multivariate leakage.
-
-% Example 3: 
-multivariate_test
-yes % The test evaluates univariate and multivariate leakage.
-```
-
-### `max_distance_multivariate`
-Specifies the maximum time difference of probes inside a probing set. This means that only probing sets are considered which have a smaller maximum distance than `max_distance_multivariate`.
-
-| Argument | Data Type | Requirement | Default |
-| -------- | --------- | ----------- | ------- |
-| Maximum distance | int | Greater or equals zero | 10 |
-
-```
-% Example 
-
-max_distance_multivariate
-10 % All probing sets with a higher distance than 10 are removed.
-```
-
-### `transitional_leakage`
-Specifies whether PROLEAD considers transitional leakage.
-
-| Argument | Data Type | Requirement | Default |
-| -------- | --------- | ----------- | ------- |
-| Decision | string | `yes` `no` | `no`|
-
-```
-% Example 1: 
-transitional_leakage
-no % PROLEAD considers glitches.
-
-% Example 2: 
-transitional_leakage
-yes % PROLEAD considers glitches and transitions.
-```
 
 ### `compact_distributions`
 Specifies whether distributions (of probes) should be considered as compact. A compact distribution is build based on the hamming weight itermediate instead of the intermediate itself. It is recommended to use to evaluate large circuits at high security order in the compact mode.
