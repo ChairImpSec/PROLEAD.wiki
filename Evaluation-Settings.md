@@ -84,6 +84,19 @@ minimize_probe_sets
 yes % The probing sets are minimized. No probing set is a subset of another set.
 ```
 
+In the normal mode, the user can adjust the statistical effect size for a tradeoff between accuracy and runtime. We remark that the effect size has a direct impact on the number of required traces. Hence, a smaller effect size increases the number of required traces while capturing smaller effects. The user can adjust the effect size via the `effect_size` setting. It is recommended to use the default setting of 0.1 even for low security orders.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Effect size | double | Greater than zero | 0.1 |
+
+```
+% Example 
+
+effect_size
+0.1 % The effect size is set to 0.1.
+```
+
 # Model Settings
 To define the underlying adversary model, the user needs to specify the security order to evaluate with the `order_of_test` setting. According to the robust-probing model this setting specifies how many probes an adversary is allowed to place.  
 
