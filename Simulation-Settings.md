@@ -1,5 +1,4 @@
-# Simulation Settings
-Various settings are available to adjust the simulation procedure of PROLEAD to your particular needs. To generate the simulated input values the user defines a set of groups with the `no_of_groups` setting. For each simulation, PROLEAD randomly decides one group and and simulates the design based on the predefined vector of each group. Usually, we evaluate two groups in a fixed vs. fixed or fixed vs. random setting.
+Various settings are available to adjust the simulation procedure of PROLEAD to your particular needs. To generate the simulated input values the user defines a set of groups with the `no_of_groups` setting. For each simulation, PROLEAD randomly decides one group and simulates the design based on the predefined vector of each group. Usually, we evaluate two groups in a fixed vs. fixed or fixed vs. random setting.
 
 | Argument | Data Type | Requirement |
 | -------- | --------- | ----------- |
@@ -39,7 +38,7 @@ With the `max_clock_cycle` setting, the user specifies the maximum number of clo
 % Example
 
 max_clock_cycle
-5 % The simulator simulates the first five clock cycles and checks the end_condition afterwards.
+5 % The simulator simulates the first five clock cycles and checks the `end_condition` afterwards.
 ```
 
 The `end_condition` specifies a condition to check to terminate the simulation. PROLEAD can check if a signal reaches a specific state (e.g. done signal is high). Alternatively, PROLEAD can terminate the simulation after a specific number of clock cycles.
@@ -72,7 +71,7 @@ ClockCycles 100 % Stop simulation after 100 clock cycles.
 % Example
 
 end_wait_cycles
-1 % Wait one clock cycle after the end_condition.
+1 % Wait for one clock cycle after the end_condition.
 ```
 
 ## Input Sequence
