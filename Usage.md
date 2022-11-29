@@ -23,7 +23,7 @@ If a command line parameter is not specified, PROLEAD considers the default case
 | -ldf/-linkerfile | Sets the specified linker file as the standard linker file. | `linker.ld` |
 | -rf/-resultfolder | Sets the specified result folder as the standard result folder. All reports are stored in the result folder. | `.` |
 
-# Evaluation Settings
+# Settings
 The evaluation settings are specified in the settings file (usually `config.set`). We remark that some settings are mandatory for every design while other settings are optional. If a required setting is not given in the settings file, PROLEAD returns an error while missing optional settings lead to a warning and the usage of a default setting. We divide the settings into different categories: <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Simulation-Settings">Simulation Settings</a>, <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Evaluation-Settings">Evaluation Settings</a>
 
 
