@@ -1,5 +1,79 @@
 # Simulation Settings
+Various settings are available to adjust the simulation procedure of PROLEAD to your particular needs. To generate the simulated input values the user defines a set of groups with the `no_of_groups` setting. For each simulation, PROLEAD randomly decides one group and and simulates the design based on the predefined vector of each group. Usually, we evaluate two groups in a fixed vs. fixed or fixed vs. random setting.
 
+| Argument | Data Type | Requirement |
+| -------- | --------- | ----------- |
+| Number of groups | int | Greater than one |
+| Group specification | string | Verilog syntax |
+
+```
+% Example
+
+no_of_groups
+2 % Two groups are conducted for the test.
+
+64'h0000000000000000 % The first group is assigned to a 64-bit zero vector.
+64'h$$$$$$$$$$$$$$$$ % The second group is assigned to a 64-bit random vector.
+```  
+
+Moreover, the user has to specify the clock signal with the `clock_signal_name` setting.
+
+| Argument | Data Type | Requirement |
+| -------- | --------- | ----------- |
+| Clock signal name | string | none |
+
+```
+% Example
+
+clock_signal_name
+clk % The clock signal is named 'clk'.
+```
+
+With the `max_clock_cycle` setting, the user specifies the maximum number of clock cycles per run before checking the `end_condition`.
+
+| Argument | Data Type | Requirement |
+| -------- | --------- | ----------- |
+| Number of clock cycles | int | Greater than zero |
+
+```
+% Example
+
+max_clock_cycle
+5 % The simulator simulates the first five clock cycles and checks the end_condition afterwards.
+```
+
+The `end_condition` specifies a condition to check to terminate the simulation. PROLEAD can check if a signal reaches a specific state (e.g. done signal is high). Alternatively, PROLEAD can terminate the simulation after a specific number of clock cycles.
+
+| Argument | Data Type | Requirement |
+| -------- | --------- | ----------- |
+| End condition | string | Verilog syntax |
+
+```
+% Example 1: 
+end_condition
+Done 1'b1 % Stop simulation if 'Done' is set to one.
+
+% Example 2: 
+end_condition
+[31:0] y 32'h89ABCE00 % Stop simulation if vector 'y' is set to 32'h89ABCE00.
+
+% Example 3: 
+end_condition
+ClockCycles 100 % Stop simulation after 100 clock cycles.
+```
+
+`end_wait_cycles` specifies the number of clock cycles to wait after the `end_condition`.
+
+| Argument | Data Type | Requirement |
+| -------- | --------- | ----------- |
+| Number of wait clock cycles | int | Greater or equals zero |
+
+```
+% Example
+
+end_wait_cycles
+1 % Wait one clock cycle after the end_condition.
+```
 
 ## Input Sequence
 The user must define a sequence of input signals to initialize the simulation. The `no_of_initial_inputs` setting specifies the number of primary inputs whose signal values will be defined by the user. Usually, the user must define any input signal except the clock (see `clock_signal_name`) and fresh random signals (see `no_of_always_random_inputs`).
