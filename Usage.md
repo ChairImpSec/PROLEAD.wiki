@@ -27,6 +27,8 @@ If a command line parameter is not specified, PROLEAD considers the default case
 # Evaluation Settings
 The evaluation settings are specified in the settings file (usually `config.set`). The following settings can be adjusted by the user:
 
+<a href="https://github.com/ChairImpSec/PROLEAD/wiki/Simulation-Settings">Simulation Settings</a>
+
 ## Required Settings
 Required settings must be given in the settings file. If a required setting is not given in the settings file, PROLEAD returns an error.
 
