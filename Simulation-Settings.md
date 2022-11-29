@@ -183,3 +183,35 @@ no_of_initial_clock_cycles
 1
 [7:0] Randomness 8'h$$ % Assign 'randomness' with a fresh random value.
 ```
+
+# Sanity Check
+To check whether the simulation works correctly the user can check the simulated output. For this, the user has to specify the number of primary output shares for the functional verification, i.e. all shared output signals, via the `no_of_outputs` setting. If `no_of_outputs` is greater than zero, the `expected_output` setting must be defined.
+
+| Argument | Data Type | Requirement | Default |
+| -------- | --------- | ----------- | ------- |
+| Number of output shares | int | Greater or equals zero | 0 |
+| Signal names of output shares | string | Verilog syntax |
+
+```
+% Example: 
+no_of_outputs
+3 % Specifies three output shares
+
+[63:0] data_out1 % First 64-bit output share
+[63:0] data_out2 % Second 64-bit output share
+[63:0] data_out3 % Third 64-bit output share
+```
+
+The `expected_output` setting specifies the expected outputs for the given groups. If the simulation does not return the expected output, PROLEAD will throw an error.
+
+| Argument | Data Type | Requirement |
+| -------- | --------- | ----------- |
+| Expected output | string | Verilog syntax |
+
+```
+% Example: 
+expected_output
+
+64'h$$$$$$$$$$$$$$$$ % The expected output of the first group is random
+64'h5579C1387B228445 % The expected output of the second group is fixed
+```
