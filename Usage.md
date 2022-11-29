@@ -30,63 +30,6 @@ The evaluation settings are specified in the settings file (usually `config.set`
 
 
 
-### `no_of_test_clock_cycles`
-Specifies which clock cycles are evaluated. This means that the evaluation can consider only specific clock cycles (up to `max_clock_cycle`). Specify ranges of clock cycles by using the `-` notation.
-
-| Argument | Data Type | Requirement |
-| -------- | --------- | ----------- |
-| Number of cycle ranges | int | Greater than zero |
-| Clock cycle ranges | string | `-` syntax |
-
-```
-% Example
-
-no_of_test_clock_cycles
-3 % Specifies that three ranges of clock cycles are evaluated.
-
-2 % First block: Clock cycle 2 is evaluated.
-3-7 % Second block: Clock cycles 3,4,5,6,7 are evaluated.
-9-10 % Thrid block: Clock cycles 9 and 10 are evaluated.
-% In total the cycles 2,3,4,5,6,7,9,10 are considered during the leakage detection.
-```
-
-### `probes_include`
-Specifies the wires which should be included for probing.
-
-| Argument | Data Type | Requirement |
-| -------- | --------- | ----------- |
-| Number of wires to include | int | Greater or equals zero or `all` |
-| Signal names | string | Verilog syntax |
-
-```
-% Example
-
-probes_include
-3 % 3 wires are included, their names follow.
-
-Intermediate % A wire with name "Intermediate" is included.
-{GlitchExtendedIntermediate} % A wire with name "GlitchExtendedIntermediate" is included together with all wires that contribute to "GlitchExtendedIntermediate".
-Intermediates* % All wires within the multi-bit wire "Intermediates" are included. I.e. Intermediates[0], Intermediates[1], ... .
-```
-
-### `probes_exclude`
-Specifies the wires which should be excluded for probing.
-
-| Argument | Data Type | Requirement |
-| -------- | --------- | ----------- |
-| Number of wires to exclude | int | Greater or equals zero or `all` |
-| Signal names | string | Verilog syntax |
-
-```
-% Example
-
-probes_exclude
-3 % 3 wires are excluded, their names follow.
-
-Intermediate % A wire with name "Intermediate" is included.
-{GlitchExtendedIntermediate} % A wire with name "GlitchExtendedIntermediate" is included together with all wires that contribute to "GlitchExtendedIntermediate".
-Intermediates* % All wires within the multi-bit wire "Intermediates" are included. I.e. Intermediates[0], Intermediates[1], ... .
-```
 
 ### `no_of_simulations`
 Specifies the total number of simulations. Hence, PROLEAD terminates after the specified number of simulations.
@@ -149,39 +92,7 @@ max_no_of_threads
 ```
 
 
-### `compact_distributions`
-Specifies whether distributions (of probes) should be considered as compact. A compact distribution is build based on the hamming weight itermediate instead of the intermediate itself. It is recommended to use to evaluate large circuits at high security order in the compact mode.
 
-| Argument | Data Type | Requirement | Default |
-| -------- | --------- | ----------- | ------- |
-| Decision | string | `yes` `no` | `no`|
-
-```
-% Example 1: 
-compact_distributions
-no % Normal mode.
-
-% Example 2: 
-compact_distributions
-yes % Compact mode.
-```
-
-### `minimize_probe_sets`
-Specifies whether it should be tried to find equivalent probing sets. This means that PROLEAD removes each probing set which is fully covered by another probing set. It is recommended to use `yes` only for small circuits and low security orders due to high complexity.
-
-| Argument | Data Type | Requirement | Default |
-| -------- | --------- | ----------- | ------- |
-| Decision | string | `yes` `no` | `no`|
-
-```
-% Example 1: 
-minimize_probe_sets
-no % The probing sets are not minimized and subsets of other probing sets are possible.
-
-% Example 2: 
-minimize_probe_sets
-yes % The probing sets are minimized. No probing set is a subset of another set.
-```
 
 ### `remove_full_probing_sets`
 Specifies whether probing sets should be removed after the specified number of simulations is considered.
