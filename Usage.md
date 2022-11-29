@@ -22,7 +22,7 @@ If a command line parameter is not specified, PROLEAD considers the default case
 | -mn/-modulename | Sets the specified module name as the standard module name. The module name specifies the name of the topmodule in the netlist. | `circuit` |
 | -cf/-configfile | Sets the specified config file as the standard config file. The config file defines the evaluation settings. | `config.set` |
 | -ldf/-linkerfile | Sets the specified linker file as the standard linker file. | `linker.ld` |
-| -rf/-resultfolder | Sets the specified result folder as the standard result folder. All reports are stored in the result folder. | `res` |
+| -rf/-resultfolder | Sets the specified result folder as the standard result folder. All reports are stored in the result folder. | `.` |
 
 # Evaluation Settings
 The evaluation settings are specified in the settings file (usually `config.set`). The following settings can be adjusted by the user:
