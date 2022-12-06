@@ -1,5 +1,5 @@
 # Requirements
-We test the following installation guide on an Ubuntu-20.04 subsystem (wsl 2) with the following requirements:
+We tested the following installation guide on an Ubuntu-20.04 subsystem (wsl 2) with the following requirements:
 * `git 2.25.1`     
 * `GNU Make 4.2.1` 
 * `g++ 9.4.0`      
