@@ -30,7 +30,7 @@ set_dont_use [get_lib_cells NangateOpenCellLibrary/NAND5*]
 set_dont_use [get_lib_cells NangateOpenCellLibrary/BUF*]
 ```
 
-The flowing commands can be used to force the synthesizer to compile, keep the hierarchy and make a flattened netlist of the design. PROLEAD can handle flattened and non-flattened netlists. Hence, flattening the netlist is optional.
+The following commands can be used to force the synthesizer to compile, keep the hierarchy and make a flattened netlist of the design. PROLEAD can handle flattened and non-flattened netlists. Hence, flattening the netlist is optional.
 
 ```
 compile -map_effort medium -area_effort medium # Compile
