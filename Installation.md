@@ -1,11 +1,14 @@
-# Requirements
+# PROLEAD
+In order to install PROLEAD for leakage detection, we refer to the following guide.
+
+## Requirements
 We tested the following installation guide on an Ubuntu-20.04 subsystem (wsl 2) with the following requirements:
 * `git 2.25.1`     
 * `GNU Make 4.2.1` 
 * `g++ 9.4.0`      
 * `boost 1.71` 
 
-# Instructions
+## Instructions
 Please use the instructions below to install missing requirements:
 * `sudo apt-get install git` to install git
 * `sudo apt-get install make` to install make
@@ -14,7 +17,61 @@ Please use the instructions below to install missing requirements:
 
 Please follow the instructions below in order to install PROLEAD:
 1. `git clone https://github.com/ChairImpSec/PROLEAD` to clone the git repository
-2. `cd PROLEAD` to change to the PROLEAD folder
+2. `cd PROLEAD` to change to the "PROLEAD" folder
 3. `make release` to build PROLEAD
 
+# Icarus Verilog
+To use Yosys for synthesis, the installation of <a href="https://github.com/steveicarus/iverilog">Icarus Verilog</a> is required. For more information, we refer to the original <a href="https://iverilog.fandom.com/wiki/Installation_Guide">installation guide</a>.
 
+## Requirements
+We tested the following installation guide on an Ubuntu-20.04 subsystem (wsl 2) with the following requirements:
+* `GNU gperf 3.1`     
+* `autoconf (GNU Autoconf) 2.71` 
+
+## Instructions
+Please use the instructions below to install missing requirements:
+* `sudo apt-get install gperf` to install gperf
+* `sudo apt-get install autoconf` to install autoconf
+
+Please follow the instructions below in order to install <a href="https://github.com/steveicarus/iverilog">Icarus Verilog</a>:
+1. `git clone https://github.com/steveicarus/iverilog.git` to clone the git repository
+2. `cd iverilog` to change to the "iverilog" folder
+3. `sh autoconf.sh` to build the configuration files
+4. `./configure` to run the configuration script  
+5. `make` to build <a href="https://github.com/steveicarus/iverilog">Icarus Verilog</a>
+6. `make install` to install <a href="https://github.com/steveicarus/iverilog">Icarus Verilog</a>
+
+# Yosys
+In order to install <a href="https://github.com/YosysHQ/yosys">Yosys</a> for synthesis, we refer to the following guide.
+
+## Requirements
+We tested the following installation guide on an Ubuntu-20.04 subsystem (wsl 2) with the following requirements:
+* `clang 14.0.0-1ubuntu1`     
+* `bison (GNU Bison) 3.8.2` 
+* `flex 2.6.4`
+* `GNU Awk 5.1.0`
+* `Python 3.10.6`
+
+## Instructions
+Please use the instructions below to install missing requirements:
+* `sudo apt-get install clang` to install clang
+* `sudo apt-get install bison` to install bison
+* `sudo apt-get install flex` to install flex
+* `sudo apt-get install gawk` to install gawk
+* `sudo apt-get install python3` to install python
+
+* `sudo apt-get install build-essential`
+* `sudo apt-get install libreadline-dev`
+* `sudo apt-get install tcl-dev`
+* `sudo apt-get install libffi-dev`
+* `sudo apt-get install graphviz`
+* `sudo apt-get install xdot`
+* `sudo apt-get install pkg-config`
+* `sudo apt-get install zlib1g-dev`
+
+Please follow the instructions below in order to install <a href="https://github.com/YosysHQ/yosys">Yosys</a>:
+1. `git clone https://github.com/YosysHQ/yosys` to clone the git repository
+2. `cd yosys` to change to the "yosys" folder
+3. `make` to build <a href="https://github.com/YosysHQ/yosys">Yosys</a>
+4. `make install` to install <a href="https://github.com/YosysHQ/yosys">Yosys</a>
+5. `make test` to execute tests
