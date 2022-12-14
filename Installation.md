@@ -86,10 +86,25 @@ Please use the instructions below to install missing requirements:
 Please follow the instructions below in order to install <a href="https://github.com/ghdl/ghdl">GHDL</a> or visit the <a href="https://ghdl.github.io/ghdl/development/building/index.html">GHDL Installation Guide</a> 
 
 1. `git clone https://github.com/ghdl/ghdl` to clone the git repository
-2. `cd ghdl` to change to the "ghdl" folder
+2. `cd ghdl` to change to the "ghdl" directory
 3. `mkdir build` to create the "build" directory
 4. `cd build` to change to the "build" directory
 5. `../configure --prefix=PREFIX` to configure <a href="https://github.com/ghdl/ghdl">GHDL</a>
 6. `make` to build <a href="https://github.com/ghdl/ghdl">GHDL</a>
 7. `make install` to install <a href="https://github.com/ghdl/ghdl">GHDL</a>
 
+# ghdl-yosys-plugin
+This <a href="https://github.com/ghdl/ghdl-yosys-plugin">Plugin</a> integrates <a href="https://github.com/ghdl/ghdl">GHDL</a> into <a href="https://github.com/YosysHQ/yosys">Yosys</a> in order to allow VHDL synthesis.
+
+## Requirements
+We tested the following installation guide on an Ubuntu-20.04 subsystem (wsl 2) with the following requirements:
+
+`GNAT 10.4.0` `Yosys 0.24+1` `GHDL 3.0.0-dev`
+
+## Instructions
+Please follow the installation guides above to install GHDL any Yosys and follow the instructions below in order to install the <a href="https://github.com/ghdl/ghdl-yosys-plugin">Plugin</a>
+
+1. `git clone https://github.com/ghdl/ghdl-yosys-plugin` to clone the git repository
+2. `cd ghdl-yosys-plugin` to change to the "ghdl-yosys-plugin" directory
+3. `make` to build the <a href="https://github.com/ghdl/ghdl-yosys-plugin">Plugin</a>
+4. `make install` to install the <a href="https://github.com/ghdl/ghdl-yosys-plugin">Plugin</a>
