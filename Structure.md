@@ -3,10 +3,15 @@ PROLEAD's structure consists of two directories.
 1. The `inc` folder contains all header files (`.hpp`) encompassing the function declarations.
 2. The `src` folder contains all source files (`.cpp`) encompassing the function definitions.
 
-All files related to the evaluation of hardware circuits are stored in the `Hardware` subdirectories (`inc/Hardware` and `src/Hardware`) while the `Util` subdirectory stores all files that declare and define generic functions. 
+All files related to the evaluation of hardware circuits are stored in the `Hardware` subdirectories (`inc/Hardware` and `src/Hardware`) while
+all files related to the evaluation of arm binaries are stored in the `Software` subdirectories (`inc/Software` and `src/Software`).
+The `Util` subdirectory stores all files that declare and define generic functions used for hardware and software. 
 
 # PROLEAD
 The PROLEAD file (`src/PROLEAD.cpp`) defines the main function of PROLEAD. 
+
+
+
 
 # Definitions
 The Definitions files (`inc/Hardware/Definitions.hpp` and `src/Hardware/Definitions.cpp`) define all structures of PROLEAD. We list all structures below:
