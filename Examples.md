@@ -8,7 +8,7 @@ We summarize the evaluation results in the following table. We remark that the c
 
  | Design | Reference | Order | Secure | RAM (Compact) | Time (Compact) | RAM (Normal) | Time (Normal) |
  |:------:|:---------:|:-----:|:------:|:-------------:|:--------------:|:------------:|:-------------:|
- |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/PRESENT_Sbox_TI_d1_Uniform/rtl">TI, PRESENT S-box, Uniform</a> | <a href="https://link.springer.com/article/10.1007/s00145-010-9086-6">[PMK+11]</a> | 1 | Yes | 3.8GB | 30.6sec | 4.0GB | 0.1sec |
+ |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/PRESENT_Sbox_TI_d1_Uniform/rtl">TI, PRESENT S-box, Uniform</a> | <a href="https://link.springer.com/article/10.1007/s00145-010-9086-6">[PMK+11]</a> | 1 | Yes | 3.8GB | 30.6sec | 4.0GB | 0.1sec |
  |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/PRESENT_Sbox_TI_d1_Not_Uniform/rtl">TI, PRESENT S-box, Not uniform</a> | <a href="https://link.springer.com/chapter/10.1007/978-3-319-70694-8_26">[EGMP17]</a> | 1 | No | 3.5GB | 0.1sec | 3.5GB | 0.1sec |
  |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/AES_Sbox_TI_d1/rtl">TI, AES S-Box</a> | <a href="https://link.springer.com/chapter/10.1007/978-3-642-20465-4_6">[MPL+11]</a> | 1 | Yes | 6.3GB | 6.6min | 37.3GB | 3.6min |
  |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/AES_Sbox_DOM_d1/rtl">DOM, AES S-Box</a> | <a href="https://dl.acm.org/doi/10.1145/2996366.2996426">[GMK16]</a> | 1 | Yes | 6.3GB | 6.2min | 12.4GB | 2.1min |
