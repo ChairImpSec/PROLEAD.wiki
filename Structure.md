@@ -10,9 +10,6 @@ The `Util` subdirectory stores all files that declare and define generic functio
 # PROLEAD
 The PROLEAD file (`src/PROLEAD.cpp`) defines the main function of PROLEAD. 
 
-
-
-
 # Definitions
 The Definitions files (`inc/Hardware/Definitions.hpp` and `src/Hardware/Definitions.cpp`) define all structures of PROLEAD. We list all structures below:
 
