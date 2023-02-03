@@ -8,4 +8,4 @@ all files related to the evaluation of arm binaries are stored in the `Software`
 The `Util` subdirectory stores all files that declare and define generic functions used for hardware and software. 
 
 # Documentation
-<a href="https://github.com/ChairImpSec/PROLEAD/blob/main/docs/html/index.html">documentation</a>
+To read the documentation, clone the project and open <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/docs/html/index.html">documentation</a> in your browser.
