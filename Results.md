@@ -78,5 +78,6 @@ Internally, we report a design as insecure if the `-log10(p)`-value of at least 
 ## False Negatives
 PROLEAD does not consider all possible circuit states but simulates random inputs. Hence, if PROLEAD simulates too few inputs, leakage may remain undetected. In order to obtain the most reliable results, we specify the following rules for evaluations.
 
-* Consider at least 100 million simulations for any evaluation in the compact mode.
+* Consider at least 100 million simulations for any hardware evaluation in the compact mode.
+* Consider at least 1 million simulations for any software evaluation in the compact mode.
 * Consider enough traces to detect any leakage with an effect size of 0.1 or larger for any evaluation in the normal mode.
