@@ -4,7 +4,6 @@ end_condition
 # Type
 string
 
-
 # Description
 Specifies a condition to terminate the simulation. In particular, PROLEAD can terminate the simulation if a primary output signal reaches a specific state. For example, PROLEAD can stop the simulation if a done signal is set to logic 1. Alternatively, PROLEAD can terminate the simulation after a specific number of clock cycles.
 
