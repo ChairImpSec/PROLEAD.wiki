@@ -45,7 +45,5 @@ We summarize the evaluation results in the following table. We remark that the c
 
 
  | Design | Reference | Order | Effects | RAM (Normal) | Time (Normal) |
- |:------:|:---------:|:-----:|:------:|:-------------:|:--------------:|:------------:|:-------------:|
-
-
+ |:------:|:---------:|:-----:|:------:|:-------------:|:--------------:|
  
