@@ -44,6 +44,6 @@ Each example is structured as follows:
 We summarize the evaluation results in the following table. We remark that the configuration can be slightly different compared to the paper. Note that different configurations may lead to different runtimes and memory requirements. Moreover, runtimes can be different when using another machine. All examples were performed in a Ubuntu 20.04 subsystem on a Windows 10 server with 544GB RAM and by using at most 30 cores. We compiled the source files with the 9-2019-q4-major arm-none-eabi-gcc version.
 
 
- | Design | Reference | Order | Effects | RAM (Normal) | Time (Normal) |
+ | Design | Reference | Order | Effects colspan=2 | RAM (Normal) | Time (Normal) |
  |:------:|:---------:|:-----:|:------:|:-------------:|:--------------:|
  
