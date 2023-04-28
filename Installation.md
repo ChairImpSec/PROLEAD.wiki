@@ -4,7 +4,7 @@ In order to install PROLEAD for leakage detection, we refer to the following gui
 ## Requirements
 We tested the following installation guide on an Ubuntu-22.04 subsystem (wsl 2) with the following requirements:
 
-`git 2.25.1` `GNU Make 4.2.1` `g++ 11.3.0` `boost 1.71` `python 3.8` `arm-none-eabi-gcc`
+`git 2.25.1` `GNU Make 4.2.1` `g++ 11.3.0` `boost 1.71` `python 3` `arm-none-eabi-gcc` `pkg-config`
 
 ## Instructions
 Please use the instructions below to install missing requirements:
@@ -12,6 +12,8 @@ Please use the instructions below to install missing requirements:
 * `sudo apt-get install make` to install make
 * `sudo apt-get install g++` to install g++
 * `sudo apt-get install libboost-all-dev` to install boost
+* `sudo apt-get install -y gcc-arm-none-eabi` to install the arm gcc toolchain
+* `sudo apt-get install pkg-config` to install the pkg tool
 
 Please follow the instructions below in order to install PROLEAD:
 1. `git clone https://github.com/ChairImpSec/PROLEAD` to clone the git repository
