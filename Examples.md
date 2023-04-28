@@ -46,4 +46,4 @@ We summarize the evaluation results in the following table. We remark that the c
 
  | Design | Reference | Order | ISW | MOE | MRE | BIL | NLE | PRO | PFE | RAM (Normal) | Time (Normal) |
  |:------:|:---------:|:-----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:------------:|:-------------:|
-  |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Software/SW_AES_rp">TI, AES, RP</a> | <a href="https://doi.org/10.1007/978-3-642-15031-9\_28">[RP10]</a> | 1 | :heavy_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: | 5.5GB | 14sec |
+  |<a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Software/SW_AES_rp">AES, RP</a> | <a href="https://doi.org/10.1007/978-3-642-15031-9\_28">[RP10]</a> | 1 | :heavy_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: | 5.5GB | 14sec |
