@@ -35,7 +35,7 @@ In addition to the netlist, PROLEAD requires an accompanying configuration file 
 | How many groups to simulate? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_groups">no_of_groups</a> |
 | When does the simulation end? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/end_condition">end_condition</a> |
 
-All other settings are initialized mit default values and you can customize them in case you need them. Every available setting is documented under <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Settings">Settings</a>.
+All other settings are initialized with default values and you can customize them in case you need them. Every available setting is documented under <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Settings">Settings</a>.
 
 ## Run
 Finally, the design and PROLEAD are ready for evaluation. To simplify the process, we have provided an <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/examples/Hardware/AES_Enc_CMS_d1/results/compact_mode/run.sh">execution script</a> for <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/rtl">CMS, byte-serial AES-128</a>. You can simply execute the script by running ./run.sh. This script executes PROLEAD and redirects the console output to a separate file.
