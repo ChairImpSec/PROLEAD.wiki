@@ -25,5 +25,13 @@ Hence, we continue with the <a href="https://github.com/ChairImpSec/PROLEAD/tree
 In the final step, we utilize PROLEAD to assess the probing security of the generated <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/gate">netlist</a>. Prior to running the evaluation, it is necessary for the user to provide specific details about the implemented design and the desired security parameter for analysis. Once the configuration is set, PROLEAD takes in the provided information along with the netlist to evaluate the design's security.
 
 ## Customization
+In addition to the netlist, PROLEAD requires an accompanying configuration file to customize its capabilities. PROLEAD offers a comprehensive set of specific settings, but there's no need to worry as many entries are only relevant in specific use cases, and the default values are generally sufficient. However, we provide a brief guide on how to configure the most crucial settings in PROLEAD. It is imperative that the user adjust the following settings without exception to answer the following questions:
+
+| Question | Setting |
+|:------:|:---------:|
+| What's the name of the clock signal? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/clock_signal_name">clock_signal_name</a> |
+| How many cycles the design runs? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_clock_cycle">max_clock_cycle</a> |
+
+
 
 ## Run
