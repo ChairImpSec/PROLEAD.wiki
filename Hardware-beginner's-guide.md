@@ -18,4 +18,6 @@ cd yosys/syn
 bash synthesize.sh vhdl ../../examples/Hardware/AES_Enc_CMS_d1/rtl/ aes_top
 ```
 
+Hence, we continue with the <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/gate">netlist</a> created in this step.
+
 # Evaluation
