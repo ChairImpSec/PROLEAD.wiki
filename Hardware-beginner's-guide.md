@@ -1,2 +1,12 @@
-Welcome to the hardware beginner's guide to PROLEAD!
-In this guide, we will walk you through the essential steps to evaluate your own masked hardware design with PROLEAD and maximize its potential. By the end of this guide, you'll have a solid foundation and be well-equipped to harness the full potential of this amazing tool.
+Welcome to the beginner's guide to PROLEAD for hardware design evaluation! Whether you're a hardware enthusiast, an engineer, or a designer, PROLEAD is here to assist you in evaluating your own masked hardware designs. With its powerful features and user-friendly interface, PROLEAD aims to simplify the evaluation process and help you maximize the potential of your designs.
+In this comprehensive guide, we will take you through the essential steps to effectively evaluate your hardware designs using PROLEAD. By the end of this guide, you will have a solid understanding of how to leverage this amazing tool and make the most out of its features.
+
+# Installation
+Before diving into the evaluation process with PROLEAD, it's important to ensure that you have successfully installed the tool. If you haven't done so already, please refer to <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">Installation</a> for detailed instructions on the installation steps.
+Once you have PROLEAD up and running, we can begin exploring the step-by-step process of evaluating your masked hardware designs.
+
+# Implementation
+The first step in evaluating the side-channel security of a masked hardware design is to design the masked hardware circuit itself. You have the flexibility to use any hardware description language of your choice. However, it is essential to ensure that your final design is synthesizable. To help you understand the concept of a masked hardware circuit and provide you with an example to work with, we have provided a masked implementation of the AES refered to as <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/rtl">CMS, byte-serial AES-128</a>. In the following, we focus on this example. For more examples, we refer to our <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Examples">Examples</a>.
+
+**Hint:** Designing a masked hardware circuit can be a challenging task. However, there is a solution that can simplify the process and ensure provable security. If you are not familiar with hardware masking or want to streamline the construction of masked hardware designs, <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a> can help you. With <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a>, all you need to do is provide your hardware design without masking, and the tool takes care of the rest.
+
