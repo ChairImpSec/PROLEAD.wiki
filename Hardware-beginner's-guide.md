@@ -11,7 +11,8 @@ The first step in evaluating the side-channel security of a masked hardware desi
 **Hint:** Designing a masked hardware circuit can be a challenging task. However, there is a solution that can simplify the process and ensure provable security. If you are not familiar with hardware masking or want to streamline the construction of masked hardware designs, <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a> can help you. With <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a>, all you need to do is provide your hardware design without masking, and the tool takes care of the rest.
 
 # Synthesis
-As PROLEAD expects a gate-level netlist written in Verilog, the next step in the process is to synthesize the RTL (Register Transfer Level) code of your design. Synthesis is the process of transforming the RTL description into an optimized gate-level representation suitable for evaluation. For a more detailed description of this step, we refer to <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Synthesis">Synthesis</a>. We recommend to use either the commercial <a href="https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/dc-ultra.html">Synopsys Design Compiler</a> or the open-source tool <a href="https://github.com/YosysHQ/yosys">Yosys</a>. For <a href="https://github.com/YosysHQ/yosys">Yosys</a>, we already provide a <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/yosys/syn/synthesize.sh">synthesis script</a> and a custom cell library <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/yosys/lib/custom_cells.lib">cell library</a>. To run the script on the RTL code of <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/rtl">CMS, byte-serial AES-128</a>, just type:
+As PROLEAD expects a gate-level netlist written in Verilog, the next step in the process is to synthesize the RTL (Register Transfer Level) code of your design. Synthesis is the process of transforming the RTL description into an optimized gate-level representation suitable for evaluation. For a more detailed description of this step, we refer to <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Synthesis">Synthesis</a>. To accomplish synthesis effectively, we recommend utilizing either the commercial <a href="https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/dc-ultra.html">Synopsys Design Compiler</a>, or the open-source tool, <a href="https://github.com/YosysHQ/yosys">Yosys</a>. In the case of <a href="https://github.com/YosysHQ/yosys">Yosys</a>, we have already provided a ready-to-use <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/yosys/syn/synthesize.sh">synthesis script</a> along with a custom <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/yosys/lib/custom_cells.lib">cell library</a>. If you opt for Yosys, you can execute the synthesis script on the RTL code of <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/rtl">CMS, byte-serial AES-128</a> by simply typing the following commands:
+
 
 ```
 cd yosys/syn
@@ -21,3 +22,9 @@ bash synthesize.sh vhdl ../../examples/Hardware/AES_Enc_CMS_d1/rtl/ aes_top
 Hence, we continue with the <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/gate">netlist</a> created in this step.
 
 # Evaluation
+In the last step, we invoke PROLEAD to evaluate the probing security of the generated <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/gate">netlist</a>. 
+
+
+## Customization
+
+## Run
