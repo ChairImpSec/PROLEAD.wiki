@@ -22,8 +22,7 @@ bash synthesize.sh vhdl ../../examples/Hardware/AES_Enc_CMS_d1/rtl/ aes_top
 Hence, we continue with the <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/gate">netlist</a> created in this step.
 
 # Evaluation
-In the last step, we invoke PROLEAD to evaluate the probing security of the generated <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/gate">netlist</a>. 
-
+In the final step, we utilize PROLEAD to assess the probing security of the generated <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/AES_Enc_CMS_d1/gate">netlist</a>. Prior to running the evaluation, it is necessary for the user to provide specific details about the implemented design and the desired security parameter for analysis. Once the configuration is set, PROLEAD takes in the provided information along with the netlist to evaluate the design's security.
 
 ## Customization
 
