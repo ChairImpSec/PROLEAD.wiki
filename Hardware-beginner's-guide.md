@@ -32,7 +32,7 @@ In addition to the netlist, PROLEAD requires an accompanying configuration file 
 | What's the name of the clock signal? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/clock_signal_name">clock_signal_name</a> |
 | How many cycles the design runs? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_clock_cycle">max_clock_cycle</a> |
 | How is the design initialized? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_initial_clock_cycles">no_of_initial_clock_cycles</a>, <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_initial_inputs">no_of_initial_inputs</a> |
-| How many groups to simulate? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_groups">no_of_groups</a> |
+| What inputs to simulate? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_groups">no_of_groups</a> |
 | When does the simulation end? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/end_condition">end_condition</a> |
 
 All other settings are initialized with default values and you can customize them in case you need them. Every available setting is documented under <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Settings">Settings</a>.
