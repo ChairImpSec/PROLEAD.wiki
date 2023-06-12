@@ -15,7 +15,7 @@ As PROLEAD expects a gate-level netlist written in Verilog, the next step in the
 
 
 ```
-cd yosys/syn
+cd yosys/syn 
 bash synthesize.sh vhdl ../../examples/Hardware/AES_Enc_CMS_d1/rtl/ aes_top
 ```
 
