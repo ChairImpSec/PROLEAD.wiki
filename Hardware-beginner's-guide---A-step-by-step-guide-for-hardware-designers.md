@@ -1,0 +1,2 @@
+Welcome to the hardware beginner's guide to PROLEAD!
+In this guide, we will walk you through the essential steps to evaluate your own masked hardware design with PROLEAD and maximize its potential. By the end of this guide, you'll have a solid foundation and be well-equipped to harness the full potential of this amazing tool.
