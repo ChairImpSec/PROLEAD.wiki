@@ -11,4 +11,6 @@ The first step in evaluating the side-channel security of a masked hardware desi
 **Hint:** Designing a masked hardware circuit can be a challenging task. However, there is a solution that can simplify the process and ensure provable security. If you are not familiar with hardware masking or want to streamline the construction of masked hardware designs, <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a> can help you. With <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a>, all you need to do is provide your hardware design without masking, and the tool takes care of the rest.
 
 # Synthesis
-As PROLEAD expects a gate-level netlist written in Verilog, the next step is to synthesize the RTL code. For a more detailed description of this step, we refer to <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Synthesis">Synthesis</a>.
+As PROLEAD expects a gate-level netlist written in Verilog, the next step in the process is to synthesize the RTL (Register Transfer Level) code of your design. Synthesis is the process of transforming the RTL description into an optimized gate-level representation suitable for evaluation. For a more detailed description of this step, we refer to <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Synthesis">Synthesis</a>.
+
+# Evaluation
