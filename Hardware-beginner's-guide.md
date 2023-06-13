@@ -34,7 +34,7 @@ In addition to the netlist, PROLEAD requires an accompanying configuration file 
 | How is the design initialized? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_initial_clock_cycles">no_of_initial_clock_cycles</a>, <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_initial_inputs">no_of_initial_inputs</a> |
 | What inputs to simulate? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_groups">no_of_groups</a> |
 
-All other settings are mandatory andinitialized with default values and you can customize them in case you need them. Every available setting is documented under <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Settings">Settings</a>. A minimal <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/config.set">configuration file</a> can look like this:
+All other settings are mandatory and initialized with default values and you can customize them in case you need them. Every available setting is documented under <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Settings">Settings</a>. A minimal <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/config.set">configuration file</a> can look like this:
 
 ```
 no_of_groups % number of groups to conduct the test, e.g., fixed vs. fixed, fixed vs. random, etc.
