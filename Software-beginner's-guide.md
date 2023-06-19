@@ -81,7 +81,9 @@ Specifies the number of pipeline stages for the processor you want to run the si
 | PF | Tells PROLEAD_SW to generate a pipeline forwarding probe. One probe contains all registers in #pipeline_stages instructions.|
 
 # Run
-Finally, the design and PROLEAD_SW are ready for evaluation. To simplify the process, we have provided an execution script `run.sh` in each `results\normal_mode` and `results\compact_mode` directory. This script executes PROLEAD and redirects the console output to a separate file. To test the implemntations used in our publication all you have to do is execute `run.sh` in the respecitive `resuts\normal_mode` folder.
+Finally, the design and PROLEAD_SW are ready for evaluation. To simplify the process, we have provided an execution script `run.sh` in each `results\normal_mode` and `results\compact_mode` directory. This script executes PROLEAD and redirects the console output to a separate file. 
+
+To test the implemntations used in our publication all you have to do is execute `run.sh` in the respective `resuts\normal_mode` folder. We adapted the config.set files to match our evaluations for the paper. Please note that all case-studies were executed using 30 threads. Differences in runtime and/or memory consumption can arise through different platforms, processors, number of threads etc.
 
 # Trouble Shooting
 
