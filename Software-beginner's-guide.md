@@ -21,6 +21,18 @@ To let PROLEAD_SW know where it can store the chosen inputs for simulation into 
 ### The `cipher` function
 Every software that will be tested with PROLEAD_SW needs a `cipher` function. This is the core function of PROLEAD_SW and contains all the code that should be evaluated. In here will be placed your actual masked implementation. What you do inside this cipher function is completely up to you. You are able to call assembly functions, other C functions or have recursion.
 
+### The Linker Script
+To make use of the randomness variable provided by PROLEAD_SW we recommned to use the following section to declare the memory area containing the 4 byte randomness.
+
+    .randomness : 
+    {
+        . = ALIGN(4);
+        _random = .;
+        _erandom = .;
+    } >ram
+
+Furthermore, PROLEAD_SW requires an additional symbol `_end = . ;` within the Linker file that marks the end of all memory sections. 
+
 # Compilation
 For the compilation we use the `arm-none-eabi-gcc` compiler for all our examples provided. However, as long as a compiler is able to generate the required files (i.e. ELF-binary, disassembly file, and map file) PROLEAD_SW should be able to handle those compilers as well.
 For compilation you have two options choose from.
@@ -70,3 +82,13 @@ Specifies the number of pipeline stages for the processor you want to run the si
 
 # Run
 Finally, the design and PROLEAD_SW are ready for evaluation. To simplify the process, we have provided an execution script `run.sh` in each `results\normal_mode` and `results\compact_mode` directory. This script executes PROLEAD and redirects the console output to a separate file. To test the implemntations used in our publication all you have to do is execute `run.sh` in the respecitive `resuts\normal_mode` folder.
+
+# Trouble Shooting
+
+In this Section we provide some solutions if you run into problems during the execution of PROLEAD_SW.
+
+## The ARM GCC Toolchain
+With newer versions of the ARM toolchain, PROLEAD_SW might throw linker errors when trying to compile your software. If so we recommend to add the `--specs=nosys.specs` compiler flag in the respective config.set under the `compiler_flags` setting.
+
+## The Linker Script
+In order for PROLEAD_SW to detect and distinguish different memory sections in your program, it requires certain symbols to be present within the Linker file and the map file. In particular, the `.data` section needs to start with the `_data = .;` symbol and needs to end with the `_edata = .;` symbol. Additionally, to mark the end of all sections we need to add the `_end = .;` symbol at the end of our linker script. An specific example can be found <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/examples/Software/SW_AES_rp/source/linker.ld">here</a>.
