@@ -71,7 +71,7 @@ Specifies the number of pipeline stages for the processor you want to run the si
 ### Possible probes to choose from
 | PROLEAD_SW's probe name | Setting |
 |:------:|:---------:|
-| RX | X is a number between 0 and 16. Tells PROLEAD_SW to probe register RX. One probe contains the i-th bit of register RX|
+| RX | X is a number between 0 and 16. Tells PROLEAD_SW to probe register RX. One probe contains the i-th bit of register RX. R16 is the special PSR register. |
 | MEM | Tells PROLEAD_SW to place a probe on each memory position. Will detect overwrites in memory.|
 | MEMSHADOW | Tells PROLEAD_SW to place a probe on the shadow register R17 which is placed between memory and the registers.|
 | HR | Tells PROLEAD_SW to generate a horizontal probe. One probe contains all 32 bits of the destination register of a instruction.|
