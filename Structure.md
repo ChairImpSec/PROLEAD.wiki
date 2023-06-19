@@ -8,4 +8,4 @@ all files related to the evaluation of arm binaries are stored in the `Software`
 The `Util` subdirectory stores all files that declare and define generic functions used for hardware and software. 
 
 # Documentation
-The full code documentation is available <a href="https://chairimpsec.github.io/PROLEAD/">online</a>. The functions and their description can be found there under <a href="ttps://chairimpsec.github.io/PROLEAD/namespaces.html">Namespaces</a>. h
+The full code documentation is available <a href="https://chairimpsec.github.io/PROLEAD/">online</a>. The functions and their description can be found there under <a href="https://chairimpsec.github.io/PROLEAD/namespaces.html">Namespaces</a>.
