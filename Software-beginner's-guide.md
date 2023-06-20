@@ -31,7 +31,7 @@ To make use of the randomness variable provided by PROLEAD_SW we recommned to us
         _erandom = .;
     } >ram
 
-Furthermore, PROLEAD_SW requires an additional symbol `_end = . ;` within the Linker file that marks the end of all memory sections. 
+Furthermore, PROLEAD_SW requires an additional symbol `_end = . ;` within the Linker file that marks the end of all memory sections and symbols `_data = .;` and `_edata = .;` to mark the start, respective end of the `.data` section. 
 
 # Compilation
 For the compilation we use the `arm-none-eabi-gcc` compiler for all our examples provided. However, as long as a compiler is able to generate the required files (i.e. ELF-binary, disassembly file, and map file) PROLEAD_SW should be able to handle those compilers as well.
@@ -66,7 +66,7 @@ Specifies the compiler flags if you want to use PROLEAD_SW's internal compiler. 
 Specifies the function that calls the `cipher` function. This is a hint for PROLEAD_SW if the compiler during compilation slightly changes the name of `cipher`. This can happen during some internal optimizations steps in the compiler. If so, PROLEAD_SW searches in the function that calls `cipher` for function calls that are related to the original `cipher` name. If PROLEAD_SW still does not manage to find the function we suggest to explicitely state that `cipher` should not be inlined by using compiler hints in your source file.
 
 ### pipeline_stages
-Specifies the number of pipeline stages for the processor you want to run the simulation on. For M0, M0+ and M4 this will always be 3.
+Specifies the number of pipeline stages for the processor you want to run the simulation on. For M0, M0+ and M4 this will always be 3. For other processors we recommend to search for the specific processor <a href="https://developer.arm.com/search#">here</a> and check the respective data sheet.
 
 ### Possible probes to choose from
 | PROLEAD_SW's probe name | Setting |
