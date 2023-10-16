@@ -19,10 +19,10 @@ cd yosys/syn
 bash synthesize.sh vhdl ../../examples/Hardware/PRESENT_Sbox_TI_d1_Uniform/rtl/ sharedSbox
 ```
 
-Hence, we continue with the <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/PRESENT_Sbox_TI_d1/gate">netlist</a> created in this step.
+Hence, we continue with the <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/PRESENT_Sbox_TI_d1_Uniform/gate">netlist</a> created in this step.
 
 # Evaluation
-In the final step, we utilize PROLEAD to assess the probing security of the generated <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/PRESENT_Sbox_TI_d1/gate">netlist</a>. Prior to running the evaluation, it is necessary for the user to provide specific details about the implemented design and the desired security parameter for analysis. Once the configuration is set, PROLEAD takes in the provided information along with the netlist to evaluate the design's security.
+In the final step, we utilize PROLEAD to assess the probing security of the generated <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Hardware/PRESENT_Sbox_TI_d1_Uniform/gate">netlist</a>. Prior to running the evaluation, it is necessary for the user to provide specific details about the implemented design and the desired security parameter for analysis. Once the configuration is set, PROLEAD takes in the provided information along with the netlist to evaluate the design's security.
 
 ## Customization
 In addition to the netlist, PROLEAD requires an accompanying configuration file to customize its capabilities. PROLEAD offers a comprehensive set of specific settings, but there's no need to worry as many entries are only relevant in specific use cases, and the default values are generally sufficient. However, we provide a brief guide on how to configure the most crucial settings in PROLEAD. It is imperative that the user adjust the following settings without exception to answer the following questions:
