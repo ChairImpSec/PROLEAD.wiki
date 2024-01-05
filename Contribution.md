@@ -24,7 +24,13 @@ clang-format -i -style=file YourSourceFile.cpp
 ```
 
 # Testing
-TODO
+"We employ the [Catch2](https://github.com/catchorg/Catch2) testing framework for our unit tests. Currently, not all functions have been tested, but we are consistently adding new test cases. All test case files are located in the ut directory. To execute the unit tests, please use the following commands within the top directory:"
+
+```bash
+make test
+./test/PROLEAD
+``` 
+
 
 # Benchmarking
 TODO
