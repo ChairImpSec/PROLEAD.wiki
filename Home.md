@@ -9,4 +9,4 @@ Here you will find all information about using PROLEAD.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Usage">Usage</a> - How to evaluate your own designs.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Results">Results</a> - How to interpret PROLEAD's reports.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Examples">Examples</a> - How to reproduce given examples.
-
+* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Contribution">Contribution</a> - How to contribute.
