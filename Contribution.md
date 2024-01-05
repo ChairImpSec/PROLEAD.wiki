@@ -24,13 +24,12 @@ clang-format -i -style=file YourSourceFile.cpp
 ```
 
 # Testing
-"We employ the [Catch2](https://github.com/catchorg/Catch2) testing framework for our unit tests. Currently, not all functions have been tested, but we are consistently adding new test cases. All test case files are located in the ut directory. To execute the unit tests, please use the following commands within the top directory:"
+We employ the [Catch2](https://github.com/catchorg/Catch2) testing framework for our unit tests. Currently, not all functions have been tested, but we are consistently adding new test cases. All test case files are located in the ut directory. To execute the unit tests, please use the following commands within the top directory:"
 
 ```bash
 make test
 ./test/PROLEAD
 ``` 
 
-
 # Benchmarking
-TODO
+Performance-critical functions can also undergo benchmarking using the [Catch2](https://github.com/catchorg/Catch2) library.
