@@ -1,3 +1,5 @@
+We deeply appreciate contributions to our project. Whether it's coding, reporting bugs, suggesting features, or improving documentation – your involvement makes a significant impact. Join us in making this project better together!
+
 # Workflow
 TODO
 
