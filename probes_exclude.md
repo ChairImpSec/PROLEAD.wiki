@@ -25,6 +25,6 @@ probes_exclude
 3 % 3 wires are excluded, their names follow.
 
 Intermediate % A wire with name "Intermediate" is included.
-{GlitchExtendedIntermediate} % A wire with name "GlitchExtendedIntermediate" is included together with all wires that contribute to "GlitchExtendedIntermediate".
+{GlitchExtendedIntermediate} % A wire with name "GlitchExtendedIntermediate" is excluded together with all wires that contribute to "GlitchExtendedIntermediate".
 Intermediates* % All wires within the multi-bit wire "Intermediates" are included. I.e. Intermediates[0], Intermediates[1], ... .
 ```
