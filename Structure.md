@@ -15,5 +15,5 @@ We provide benchmarks of selected time-critial functions in the `benchmarks` dir
 # Examples
 We provide example evaluations conducted during our research in the examples directory.
 
-# Code Documentation
-For a comprehensive understanding of the codebase, please refer to the full [online documentation](https://chairimpsec.github.io/PROLEAD/).
+# Documentation
+To gain a thorough understanding of the codebase, please refer to the complete documentation available in the docs directory. You can also access it online [here](https://chairimpsec.github.io/PROLEAD/).
