@@ -19,6 +19,6 @@ This behavior will be changed to install a stable version after we have released
 # Run
 Once the installation is complete, you can execute prolead by simply typing:
 ```
-prolead
+PROLEAD
 ```
 This will start the default evaluation specified in `design.v` and `config.json`.
