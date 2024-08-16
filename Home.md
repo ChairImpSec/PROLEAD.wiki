@@ -1,7 +1,7 @@
 Welcome to the PROLEAD wiki!
 
 Here you will find all information about using PROLEAD.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">Installation</a> - How to build PROLEAD on your own machine.
+* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">Installation</a> - How to install PROLEAD.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Hardware-beginner's-guide">Hardware beginner's guide</a> - A step by step guide for hardware designers.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Software-beginner's-guide">Software beginner's guide</a> - A step by step guide for software developers.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Structure">Structure</a> - How the files of PROLEAD are structured.
