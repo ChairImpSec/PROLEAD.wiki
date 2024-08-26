@@ -1,29 +1,34 @@
 To execute PROLEAD with default settings, run the following command:
 
-`./release/PROLEAD`
+```
+PROLEAD
+```
 
 # Command Line Parameters
-
-Moreover, PROLEAD can be executed with different command line parameters:
+PROLEAD can be configured using various command-line parameters to tailor its operation to specific needs. If a parameter is not provided, PROLEAD will revert to its default settings.
+To view an overview of all available command-line parameters, you can use the following command:
 
 ```
-./release/PROLEAD [-pf ?] [-lf/-libraryfile  ?] [-ln/-libraryname ?] [-df/-designfile ?]
-                  [-mn/-modulename   ?] [-b ?] [-cf/-configfile  ?] [-ldf/-linkerfile ?]
-                  [-rf/-resultfolder ?]
+PROLEAD -h
 ```
-If a command line parameter is not specified, PROLEAD considers the default case. Note, that no design and config files are given in the PROLEAD directory. The user has to pick both files from the examples or specify them himself.
+
+This will display a help menu with descriptions of each parameter and its usage, ensuring that users can easily reference the available options and their respective default values.
 
 | Command Line Parameter | Description | Default Setting |
 | ---------------------- | ----------- | --------------- |
-| -pf | Select hardware or software version. Defaults to hardware version. To enable software version use this flag and add `sw`. | `hw` |
-| -lf/-libraryfile | Sets the specified library file as the standard library file for simulation. The library file should define the functional behavior of each cell in the netlist. Such a file is required for the simulator of PROLEAD to understand how to simulate the cells. | `library.lib` |
-| -ln/-libraryname | Sets the specified library name as the standard library name. The library name identifies a unique library in the library file. This is important is multiple libraries are defined in the same library file. | `NANG45`
-| -df/-designfile | Sets the specified design file as the standard design file. The design file specifies a gate-level netlist written in Verilog. Such a netlist is produced by synthesizing the circuit's behavioral description. Synthesizing can be done by using a hardware synthesizer, e.g., Design Compiler or Yosys. | `degin.v` |
-| -mn/-modulename | Sets the specified module name as the standard module name. The module name specifies the name of the topmodule in the netlist. | `circuit` |
-| -b | The software version is able to handle directly binaries as inputs. The parameters for this flag are the path to the binary, path to the disassembled file and path to map file. | |
-| -cf/-configfile | Sets the specified config file as the standard config file. The config file defines the evaluation settings. | `config.set` |
-| -ldf/-linkerfile | Sets the specified linker file as the standard linker file. | `linker.ld` |
-| -rf/-resultfolder | Sets the specified result folder as the standard result folder. All reports are stored in the result folder. | `.` |
+| -p [ --platform ] | Switches between the hardware and software version of PROLEAD | `hardware` |
+| -l [ --libraryfile ] | Specifies the path to the standard-cell library file (.json file). | `library.json` |
+| -n [ --libraryname ] | Specifies the the standard-cell library name. | `NANG45` |
+| -d [ --designfile ] | Specifies the path to the implementation file (either .v or .c file). | `degin.v` |
+| -m [ --modulename ] | Specifies the name of the top module. | `circuit` |
+| -c [ --configfile ] | Specifies the path to the configuration file (.json file). | `config.json` |
+| -r [ --resultfolder ] | Specifies the path to the directory with results. | `.` |
+| -k [ --linkerfile ] | Specifies the path to the linker file (.ld file). | `linker.ld` |
+| -b [ --binary ] | Specifies the path to the ARM binary (.elf file). | `binary.elf` |
+| -f [ --mapfile ] | Specifies the path to the map file (.map file). | `binary.map` |
+| -a [ --asmfile ] | Specifies the path to the disassembled file (.txt file). | `disassembled.txt` |
 
 # Settings
-The evaluation settings are specified in the settings file (usually `config.set`). We remark that some settings are mandatory for every design while other settings are optional. If a required setting is not given in the settings file, PROLEAD returns an error while missing optional settings lead to a warning and the usage of a default setting. We list all settings at <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Settings">Settings</a>.
+The evaluation settings for PROLEAD are specified in a configuration file, typically named `config.json`. These settings determine how PROLEAD conducts its simulations and analyses.
+Some settings in the configuration file are mandatory for every design. If any of these required settings are missing, PROLEAD will return an error and terminate the process. 
+For a detailed list of all settings, including which are mandatory and which are optional, please refer to the <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Settings">Settings</a> page.
