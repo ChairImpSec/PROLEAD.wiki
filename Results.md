@@ -1,82 +1,101 @@
 # Console Output
-PROLEAD continuously displays the current evaluation results on the console. An exemplary console output (for the evaluation of first-order security in normal mode) is given below:
+PROLEAD continuously displays the current evaluation results on the console. Below is an example of the console output during an evaluation of first-order security under the robust probing model in normal mode:
 
 ```
-----------------------------------------------------------------------------------------------------------------------------------
-| #Standard Probes | #Extended Probes | Security Order | Distance | #Entries in Report | #Probing Sets | Maximum #Probes per Set |
-----------------------------------------------------------------------------------------------------------------------------------
-|               21 |               25 |              1 |       10 |                 10 |            84 |                      18 |
-----------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------
+| #Standard Probes | #Extended Probes | #Probing Sets | Minimum #Probes per Set | Maximum #Probes per Set | Average #Probes per Set |
+-------------------------------------------------------------------------------------------------------------------------------------
+|               63 |               75 |            63 |                       4 |                       9 |                6.142857 |
+-------------------------------------------------------------------------------------------------------------------------------------
 
 Evaluate security under the robust probing model!
 ----------------------------------------------------------------------------------------------------------------------------------------
 |      Elapsed Time |      Required Ram |  Processed Simulations | Probing Set with highest Information Leakage |  -log10(p) |  Status |
 ----------------------------------------------------------------------------------------------------------------------------------------
-|         9.747594s |        4.001968GB |        1536000 / 20325 |                                   y1_n14 (2) |   1.062213 |    OKAY |
+|         0.024586s |        3.792712GB |           3200 / 20325 |                               [share2[3](2)] |  16.714087 | LEAKAGE |
+|         0.029380s |        3.792844GB |           6400 / 20325 |                               [share2[3](2)] |  34.191856 | LEAKAGE |
+|         0.034193s |        3.792844GB |           9600 / 20325 |                               [share2[3](2)] |  47.404428 | LEAKAGE |
+|         0.038922s |        3.792844GB |          12800 / 20325 |                               [share2[3](2)] |  71.011855 | LEAKAGE |
+|         0.042672s |        3.792844GB |          16000 / 20325 |                               [share2[3](2)] |  89.630361 | LEAKAGE |
+|         0.047150s |        3.792844GB |          19200 / 20325 |                               [share2[3](2)] | 111.988367 | LEAKAGE |
+|         0.051861s |        3.792844GB |          22400 / 20325 |                               [share2[3](2)] | 131.447051 | LEAKAGE |
+|         0.056635s |        3.792844GB |          25600 / 20325 |                               [share2[3](2)] | 142.839991 | LEAKAGE |
+|         0.061358s |        3.792844GB |          28800 / 20325 |                               [share2[3](2)] | 169.059104 | LEAKAGE |
+|         0.064959s |        3.792844GB |          32000 / 20325 |                               [share2[3](2)] | 186.577086 | LEAKAGE |
 ----------------------------------------------------------------------------------------------------------------------------------------
+Evaluation done in 0.06564 seconds!
 ``` 
 
-The first table gives initial information about the following evaluation procedure. This table can be helpful to guess the required evaluation time and the amount of RAM before the evaluation. Hence, the user can save time as the settings can be adjusted before the evaluation has started. All parameters in the table, which are not given in `config.set` are described below:
+## Initial Evaluation Overview
+The first table provides preliminary information about the evaluation process. This information can be used to estimate the required evaluation time and memory usage, allowing the user to adjust settings before the evaluation begins. The parameters listed in the table are explained below:
 
 | Output Parameter | Description |
 | ---------------- | ----------- |
-| `#Standard Probes` | Gives the total number of different standard probes. Standard probes can be placed on all register inputs and primary outputs. |
-| `#Extended Probes` | Gives the total number of probe extensions. More precisely, `#Extended Probes` is the sum of all probes than are probed due to a probe extension procedure. |
-| `#Probing Sets` | Gives the total number of different probing sets which are considered by PROLEAD. |
-| `Maximum #Probes per Set` | Gives the maximum number of probe extensions of a single probing set. Note that the maximumnumber of probes per set is only given if `no_of_probe_steps` equals one. |
+| `#Standard Probes` | The total number of different standard probes. |
+| `#Extended Probes` | The total number of probes resulting from the probe extension procedure. |
+| `#Probing Sets` | The total number of different probing sets considered by PROLEAD. |
+| `Minimum #Probes per Set` | The minimum number of probes in a single probing set. |
+| `Maximum #Probes per Set` | The maximum number of probes in a single probing set. |
+| `Average #Probes per Set` | The average number of probes over all probing sets. |
 
-The second table continuously monitors the evaluation results. Hence, the table shows information regarding the progression of different parameters. All parameters are defined below:
+## Ongoing Evaluation Results
+The second table continuously updates to show the progress of the evaluation. This includes information about the simulation time, memory usage, and potential information leakage. Each parameter in this table is defined below::
 
 | Output Parameter | Description |
 | ---------------- | ----------- |
-| `Elapsed Time` | Specifies how much time has been required for the evaluation. |
-| `Required Ram` | Specifies how much RAM PROLEAD has used so far. |
-| `Processed Simulations` | Specifies how many simulations PROLEAD has processed so far. If PROLEAD evaluates in the normal mode, the number of simulations, required to achieve a predefined statistical power, is given after a backslash. For the given example, this means that PROLEAD has processed 1536000 simulations while only 20325 simulations are necessary to achieve the desired statistical power.  |
-| `Probing Set with highest Information Leakage` | Gives the probing set with the highest information leakage. We show all standard probes of the set by their signal name and the corresponding clock cycle in curly brackets. For the given example, this means that a probe placed on the wire with name `y1_n14` and recording during clock cycle 2 results in the highest information leakage. |
-| `-log10(p)` | Gives the smallest result of the g-test in the logarithmic domain. Hence, we print the largest `-log10(p)`-value. For the given example, this means that the largest `-log10(p)`-value is 1.062213. |
-| `Status` | Gives the interpretation of the `-log10(p)` value. Usually, `Status` equals `OKAY` if `-log10(p)` is smaller than 5. This means that PROLEAD has not detected any leakage. If `-log10(p)` is larger or equal than 5, we set `Status` to `LEAKAGE` indicating that PROLEAD has detect information leakage. |
+| `Elapsed Time` | The total time elapsed since the evaluation began. |
+| `Required Ram` | The amount of RAM used by PROLEAD up to the current point in the evaluation. |
+| `Processed Simulations` | The number of simulations processed so far. If evaluating in normal mode, the total number of simulations required to achieve the predefined statistical power is shown after a backslash. For example, 3200/ 20325 indicates that 3,200 simulations have been processed, while only 20,325 were necessary for the desired statistical power.  |
+| `Probing Set with highest Information Leakage` | The probing set that exhibits the highest information leakage. Standard probes are identified by their signal names and the corresponding clock cycle (in parentheses). For instance, `share2[3](2)` indicates a probe on the `share2[3]` wire during clock cycle 2. |
+| `-log10(p)` | The smallest p-value from the g-test in logarithmic form, showing the highest -log10(p) value observed. |
+| `Status` | The interpretation of the -log10(p) value. Typically, a status of `OKAY` indicates that -log10(p) is less than 5, meaning no significant leakage has been detected. If -log10(p) is 5 or higher, the status changes to `LEAKAGE`, indicating detected information leakage. |
 
 # Reports
-Moreover, PROLEAD creates detailed reports after each simulation step. An exemplary report (for the evaluation of first-order security in normal mode) is given below: 
+In addition to console output, PROLEAD can generate detailed reports after each simulation step. Below is an example report:
 
 ```
-Report file after 1536000 simulations:
+Report file after 32000 simulations:
 
-1.) Summary of most leaking (and already active) probing sets per clock cycle: 
+1.) Summary of most leaking (and still active) probing sets per clock cycle: 
 
-Cycle 2: @[y1_n14(2)] ==> [sboxIn2[0](2), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[3](2), sboxIn2[0](1), sboxIn2[1](1), sboxIn2[2](1), en(1), g1Reg[3](1)] -log10(p) = 1.06221 --> OKAY
-Cycle 3: @[y1_n14(3)] ==> [sboxIn2[0](3), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[3](3), sboxIn2[0](2), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[3](2)] -log10(p) = 1.06221 --> OKAY
-Cycle 4: @[y1_n14(4)] ==> [sboxIn2[0](4), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[3](4), sboxIn2[0](3), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[3](3)] -log10(p) = 1.06221 --> OKAY
-Cycle 5: @[y1_n14(5)] ==> [sboxIn2[0](5), sboxIn2[1](5), sboxIn2[2](5), en(5), g1Reg[3](5), sboxIn2[0](4), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[3](4)] -log10(p) = 1.06221 --> OKAY
+Clock cycle 1: @[y3_n12(0)] ==> [g3Reg[2](0), en(0), sboxIn1[1](0), sboxIn1[2](0)] -log10(p) = 1.67424 --> OKAY
+Clock cycle 2: @[share2[3](1)] ==> [g1Reg[0](1), g1Reg[3](1), g3Reg[0](1), g3Reg[1](1), g3Reg[2](1), g3Reg[3](1)] -log10(p) = 186.577 --> LEAKAGE
+Clock cycle 3: @[share2[3](2)] ==> [g1Reg[0](2), g1Reg[3](2), g3Reg[0](2), g3Reg[1](2), g3Reg[2](2), g3Reg[3](2)] -log10(p) = 186.577 --> LEAKAGE
 
-2.) Summary of the most leakging (and already active) probing sets: 
+2.) Summary of the most leakging (and still active) probing sets: 
 
-@[y1_n14(2)] ==> [sboxIn2[0](2), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[3](2), sboxIn2[0](1), sboxIn2[1](1), sboxIn2[2](1), en(1), g1Reg[3](1)] -log10(p) = 1.06221 --> OKAY
-@[y1_n14(5)] ==> [sboxIn2[0](5), sboxIn2[1](5), sboxIn2[2](5), en(5), g1Reg[3](5), sboxIn2[0](4), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[3](4)] -log10(p) = 1.06221 --> OKAY
-@[y1_n14(4)] ==> [sboxIn2[0](4), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[3](4), sboxIn2[0](3), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[3](3)] -log10(p) = 1.06221 --> OKAY
-@[y1_n14(3)] ==> [sboxIn2[0](3), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[3](3), sboxIn2[0](2), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[3](2)] -log10(p) = 1.06221 --> OKAY
-@[y1_n15(5)] ==> [sboxIn2[1](5), sboxIn2[2](5), en(5), g1Reg[2](5), sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[2](4)] -log10(p) = 1.01901 --> OKAY
-@[y1_n15(4)] ==> [sboxIn2[1](4), sboxIn2[2](4), en(4), g1Reg[2](4), sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[2](3)] -log10(p) = 1.01901 --> OKAY
-@[y1_n15(3)] ==> [sboxIn2[1](3), sboxIn2[2](3), en(3), g1Reg[2](3), sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[2](2)] -log10(p) = 1.01901 --> OKAY
-@[y1_n15(2)] ==> [sboxIn2[1](2), sboxIn2[2](2), en(2), g1Reg[2](2), sboxIn2[1](1), sboxIn2[2](1), en(1), g1Reg[2](1)] -log10(p) = 1.01901 --> OKAY
-@[share3[0](2)] ==> [g1Reg[2](2), g1Reg[1](2), g1Reg[0](2), g2Reg[0](2), g2Reg[2](2), g1Reg[2](1), g1Reg[1](1), g1Reg[0](1), g2Reg[0](1), g2Reg[2](1)] -log10(p) = 0.784031 --> OKAY
-@[share3[0](5)] ==> [g1Reg[2](5), g1Reg[1](5), g1Reg[0](5), g2Reg[0](5), g2Reg[2](5), g1Reg[2](4), g1Reg[1](4), g1Reg[0](4), g2Reg[0](4), g2Reg[2](4)] -log10(p) = 0.784031 --> OKAY
+1: @[share2[3](2)] ==> [g1Reg[0](2), g1Reg[3](2), g3Reg[0](2), g3Reg[1](2), g3Reg[2](2), g3Reg[3](2)] -log10(p) = 186.577 --> LEAKAGE
+2: @[share2[3](1)] ==> [g1Reg[0](1), g1Reg[3](1), g3Reg[0](1), g3Reg[1](1), g3Reg[2](1), g3Reg[3](1)] -log10(p) = 186.577 --> LEAKAGE
+3: @[share3[2](1)] ==> [g1Reg[0](1), g1Reg[1](1), g1Reg[3](1), g2Reg[0](1), g2Reg[1](1)] -log10(p) = 108.937 --> LEAKAGE
+4: @[share3[2](2)] ==> [g1Reg[0](2), g1Reg[1](2), g1Reg[3](2), g2Reg[0](2), g2Reg[1](2)] -log10(p) = 108.937 --> LEAKAGE
+5: @[share1[3](2)] ==> [g2Reg[0](2), g2Reg[1](2), g2Reg[2](2), g2Reg[3](2), g3Reg[0](2), g3Reg[3](2)] -log10(p) = 32.2514 --> LEAKAGE
+6: @[share1[3](1)] ==> [g2Reg[0](1), g2Reg[1](1), g2Reg[2](1), g2Reg[3](1), g3Reg[0](1), g3Reg[3](1)] -log10(p) = 32.2514 --> LEAKAGE
+7: @[share3[3](2)] ==> [g1Reg[0](2), g1Reg[1](2), g1Reg[2](2), g1Reg[3](2), g2Reg[0](2), g2Reg[3](2)] -log10(p) = 2.04167 --> OKAY
+8: @[share3[3](1)] ==> [g1Reg[0](1), g1Reg[1](1), g1Reg[2](1), g1Reg[3](1), g2Reg[0](1), g2Reg[3](1)] -log10(p) = 2.04167 --> OKAY
+9: @[y3_n12(0)] ==> [g3Reg[2](0), en(0), sboxIn1[1](0), sboxIn1[2](0)] -log10(p) = 1.67424 --> OKAY
+10: @[y3_n12(1)] ==> [g3Reg[2](1), en(1), sboxIn1[1](1), sboxIn1[2](1)] -log10(p) = 1.67424 --> OKAY
 ```
 
-The report is divided into two sections. The first section shows the probing set resulting in the highest information leakage during a particular clock cycle. If a probing set contains probes recording during different clock cycles, the highest clock cycle counts. The second section shows the largest probing sets of the whole evaluation. Each probing set is given as follows:
+The report is divided into two sections. Each probing set is formatted as follows:
 
 ```
 @[standard probes] ==> [extended probes] -log10(p) = ... --> OKAY/LEAKAGE
 ```
 
+## Most Leaking Probing Sets per Clock Cycle
+This section lists the probing set with the highest information leakage for each clock cycle. If a probing set contains probes from different clock cycles, the highest clock cycle is used.
+
+## Most Leaking Probing Sets of the Entire Evaluation
+This section summarizes the probing sets with the most significant information leakage across the entire evaluation. 
+
 # Interpretation
-The decisive question at the end of the evaluation is whether the investigated design is safe or unsafe in the model under consideration. Since PROLEAD is not a formal verification tool, this question is not always easy to answer. In the following we want to discuss possible uncertainties.
+At the conclusion of the evaluation, the critical question is whether the design is secure under the evaluated model. Since PROLEAD is not a formal verification tool, interpreting the results may involve some uncertainty. Below, we discuss potential issues related to false positives and false negatives.
 
 ## False Positives
-Internally, we report a design as insecure if the `-log10(p)`-value of at least one probing set exceeds the threshold of 5.0, corresponding to a false-positive probability of 0.00001. However, the higher the number of considered probing sets is, the greater the chance that false positives will occur. Hence, exceeding the 5.0 threshold is not a strict criterion for insecure designs. If you evaluate a design and PROLEAD reports `LEAKAGE`, we recommend continuing the evaluation and considering the course of the `-log10(p)`-values. If the values do not grow in the further progression taking more simulations into account, the reported leakage probably occurred due to a false positive.
+PROLEAD reports a design as insecure if the -log10(p) value of any probing set exceeds 5.0, which corresponds to a false-positive probability of 0.00001. However, as the number of probing sets increases, so does the likelihood of encountering false positives. Therefore, exceeding the 5.0 threshold should not be considered a definitive indicator of an insecure design. If PROLEAD reports `LEAKAGE`, it is advisable to continue the evaluation and monitor the -log10(p) values over time. If these values do not increase with additional simulations, the detected leakage may be a false positive.
 
 ## False Negatives
-PROLEAD does not consider all possible circuit states but simulates random inputs. Hence, if PROLEAD simulates too few inputs, leakage may remain undetected. In order to obtain the most reliable results, we specify the following rules for evaluations.
+Since PROLEAD simulates random inputs rather than considering all possible circuit states, there is a risk that some leakage may go undetected, particularly if too few simulations are run. To minimize the chance of false negatives and obtain reliable results, we recommend the following:
 
 * Consider at least 100 million simulations for any hardware evaluation in the compact mode.
 * Consider at least 1 million simulations for any software evaluation in the compact mode.
