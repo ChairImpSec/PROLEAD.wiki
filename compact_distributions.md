@@ -13,6 +13,9 @@ Specifies whether PROLEAD evaluates a design in normal mode or compact mode.
 
 - Compact Mode: Only the Hamming weight of the observations is stored, resulting in a more concise table.
 
+![Consideration of Observations in Compact Mode](https://github.com/ChairImpSec/PROLEAD/blob/main/gifs/compact_mode.gif)
+
+
 ## Impact
 - Normal Mode: Provides highly accurate results but can lead to rapid growth of the contingency table and increased memory (RAM) usage.
 - Compact Mode: Reduces memory usage by storing less detailed data, which means that leakages can be overseen compared to normal mode.
