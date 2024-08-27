@@ -1,22 +1,35 @@
-# Name
-compact_distributions
+## Type
+Boolean
 
-# Type
-bool
+## Default
+false
 
-# Default
-no
+## Description
+Specifies whether PROLEAD evaluates a design in normal mode or compact mode. 
 
-# Description
-Specifies whether PROLEAD evaluates a design in compact mode. By default, PROLEAD operates in normal mode, meaning that all contingency tables are built based on the intermediates. While the evaluation in the normal mode leads to very accurate results, the contingency table can grow very fast and a high amount of RAM is required. To allow the evaluation even with less RAM, the compact mode builds the contingency tables based on the hamming weight of intermediates. The compact mode is less accurate compared to the normal mode while requiring less RAM. It is recommended to use to evaluate large circuits at high security order in the compact mode.
+- Normal Mode: All observations made by the adversary are fully stored in the contingency tables.
+- Compact Mode: Only the Hamming weight of the observations is stored, resulting in a more concise table.
 
-# Examples
+## Impact
+- Normal Mode: Provides highly accurate results but can lead to rapid growth of the contingency table and increased memory (RAM) usage.
+- Compact Mode: Reduces memory usage by storing less detailed data, which means that leakages can be overseen compared to normal mode.
+
+## Examples
+
+## Evaluation in Normal Mode
+
 ```
-% Example 1: 
-compact_distributions
-no % Normal mode.
-
-% Example 2: 
-compact_distributions
-yes % Compact mode.
+"performance": {
+    "compact_distributions": false
+},
 ```
+This configuration uses normal mode.
+
+## Evaluation in Compact Mode
+
+```
+"performance": {
+    "compact_distributions": true
+},
+```
+This configuration uses compact mode.
