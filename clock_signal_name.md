@@ -1,16 +1,21 @@
-# Name
-clock_signal_name
-
 # Type
-string
+String
+
+# Default
+none - Specification is required!
 
 # Description
-Specifies the name of the clock signal name. The clock signal must a single-bit primary input.
+Specifies the name of the clock signal
+
+# Impact
+The simulation will only function correctly if the clock signal name is specified accurately. An incorrect or missing clock signal name can lead to errors or inaccurate simulation outcomes.
 
 # Examples
-```
-% Example
 
-clock_signal_name
-clk % The clock signal is named 'clk'.
 ```
+"hardware": {
+    "clock_signal_name": "clk"
+}
+```
+
+In this example, the clock signal is named `clk`. 
