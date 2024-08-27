@@ -8,6 +8,9 @@ false
 Specifies whether PROLEAD evaluates a design in normal mode or compact mode. 
 
 - Normal Mode: All observations made by the adversary are fully stored in the contingency tables.
+
+![Consideration of Observations in Normal Mode](https://github.com/ChairImpSec/PROLEAD/blob/main/gifs/normal_mode.gif)
+
 - Compact Mode: Only the Hamming weight of the observations is stored, resulting in a more concise table.
 
 ## Impact
