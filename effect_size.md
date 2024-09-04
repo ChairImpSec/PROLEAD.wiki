@@ -1,6 +1,3 @@
-# Name
-effect_size
-
 # Type
 float
 
@@ -8,12 +5,16 @@ float
 0.1
 
 # Description
-Specifies the maximum statistical effect size that the underlying test's statistical power should reach. It defines the minimum dependency that the statistical test can detect with a false-negative probability beta. The effect size builds a tradeoff between accuracy and runtime. In particular, the effect size has a direct impact on the number of required traces. Hence, a smaller effect size increases the number of required traces while capturing smaller effects. It is recommended to use the default setting of 0.1 even for low security orders.
+Specifies the magnitude of the effect you want to detect or test for in your statistical analysis. By setting this parameter, you can determine the strength of the relationship, difference, or association that your statistical test is designed to detect.
+
+# Impact
+We recommend continuing testing until the specified effect size is achieved. PROLEAD calculates the number of simulations required to reach this effect size. Setting a smaller effect size will increase the number of simulations needed, leading to longer runtimes and higher memory usage. Conversely, setting a larger effect size will reduce the number of simulations, resulting in shorter evaluation times, but smaller effects may go undetected. We generally recommend an effect size of 0.1.
 
 # Examples
 ```
-% Example 
-
-effect_size
-0.1 % The effect size is set to 0.1.
+"side_channel_analysis": {
+    "effect_size": 0.1
+}
 ```
+
+In this example, the effect size is manually set to 0.1.
