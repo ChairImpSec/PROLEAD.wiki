@@ -27,7 +27,7 @@ Specifies whether PROLEAD evaluates a design in normal mode or compact mode.
 ```
 "performance": {
     "compact_distributions": false
-},
+}
 ```
 This configuration uses normal mode.
 
@@ -36,6 +36,6 @@ This configuration uses normal mode.
 ```
 "performance": {
     "compact_distributions": true
-},
+}
 ```
 This configuration uses compact mode.
