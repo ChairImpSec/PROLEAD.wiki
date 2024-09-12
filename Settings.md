@@ -8,7 +8,7 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/distane">distance</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_number_of_threads">max_number_of_threads</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/minimize_probe_sets">minimize_probe_sets</a>
- - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/multivariate_test">multivariate_test</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/variate">variate</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_always_random_inputs">no_of_always_random_inputs</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_entries_in_report">no_of_entries_in_report</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_groups">no_of_groups</a>
