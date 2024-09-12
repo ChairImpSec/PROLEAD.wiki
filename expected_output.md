@@ -21,8 +21,8 @@ Specifies the expected output state for each group. In particular, the user can 
     ],
     "output_shares": [
         /* We specify two 128 bit output shares */
-        "ciphertext_s0[127:0]",
-        "ciphertext_s1[127:0]"
+        "first_output_share[127:0]",
+        "second_output_share[127:0]"
     ],
     "expected_output": [
         /* We expect a random output for the first group */
@@ -32,3 +32,5 @@ Specifies the expected output state for each group. In particular, the user can 
     ]
 }
 ```
+
+In this example, we consider an AES implementation with two 128-bit output shares, `first_output_share` and `second_output_share`. We configure PROLEAD to evaluate a fixed-vs-random setting. Specifically, for the first group, both the plaintext and the key are set to random values, while for the second group, they are set to standard AES test vectors. For the unshared output, we assume that in the random group, the output is also random, meaning we cannot assign a specific output value. For the second group, the unshared input is fixed, and we can assume the fixed unshared output is simulated.
