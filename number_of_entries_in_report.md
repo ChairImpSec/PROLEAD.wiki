@@ -1,8 +1,5 @@
-# Name
-no_of_entries_in_report
-
 # Type
-int
+Integer
 
 # Default
 10
@@ -10,9 +7,14 @@ int
 # Description
 Specifies how many of the most leaking probing sets should be written to the report.
 
+# Impact
+none
+
 # Examples
 ```
-% Example: 
-no_of_entries_in_report
-10 % The 10 most leaking probes are stored in the report.
+"performance": {
+    "number_of_entries_in_report": 5
+}
 ```
+
+In this example, we set the number of entries to 5.
