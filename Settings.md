@@ -6,7 +6,7 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/expected_output">expected_output</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_clock_cycles">number_of_clock_cycles</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/distane">distance</a>
- - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_no_of_threads">max_no_of_threads</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/maximum_number_of_threads">maximum_number_of_threads</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/minimize_probe_sets">minimize_probe_sets</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/multivariate_test">multivariate_test</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_always_random_inputs">no_of_always_random_inputs</a>
