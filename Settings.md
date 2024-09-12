@@ -11,7 +11,7 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/variate">variate</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/always_random_inputs">always_random_inputs</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_entries_in_report">number_of_entries_in_report</a>
- - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_groups">no_of_groups</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/groups">groups</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_initial_clock_cycles">no_of_initial_clock_cycles</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_initial_inputs">no_of_initial_inputs</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_outputs">no_of_outputs</a>
