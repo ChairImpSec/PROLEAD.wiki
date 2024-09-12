@@ -5,12 +5,12 @@ String Array
 none - Can be specified if desired.
 
 # Description
-Specifies the expected output state for each group. In particular, the user can set an unshared output state belonging to the shared signals defined under the no_of_outputs setting. If the simulation of a particular group value does not end with the expected output of the group, PROLEAD will throw an error. This allows us to ensure that the simulation works correctly.
+Specifies the expected unshared output value(s) for a PROLEAD simulation. Specifically, the user can set an unshared output value corresponding to the shared signals defined in the `output_shares` setting. If the simulation does not produce the expected output for a group, PROLEAD will raise an error.
 
 # Impact
+This setting ensures that the simulation operates as intended by providing a mechanism to verify correct behavior. We recommend specifying `expected_output` for every evaluation.
 
 # Examples
-
 ```
 "simulation": {   
     "groups": [
