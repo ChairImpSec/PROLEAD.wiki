@@ -4,7 +4,7 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/end_condition">end_condition</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/end_wait_cycles">end_wait_cycles</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/expected_output">expected_output</a>
- - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_clock_cycle">max_clock_cycle</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_clock_cycles">number_of_clock_cycles</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_distance_multivariate">max_distance_multivariate</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_no_of_threads">max_no_of_threads</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/minimize_probe_sets">minimize_probe_sets</a>
