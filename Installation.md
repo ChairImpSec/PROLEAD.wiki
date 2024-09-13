@@ -1,5 +1,5 @@
 # Prerequisites
-Before you can install prolead, ensure that the [Nix package manager](https://nixos.org/) is installed on your system. If you haven't installed, please follow the installation guide on the official Nix website.
+Before you can install prolead, ensure that the [Nix package manager](https://nixos.org/) is installed on your system. If you haven't installed, please follow the installation guide on the official Nix website. If you're using WSL, opt for the multi-user installation.
 
 # Clone 
 If you have the repository, navigate to its directory. If you don't, you may need to clone it using Git:
