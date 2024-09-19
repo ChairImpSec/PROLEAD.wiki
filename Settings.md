@@ -18,7 +18,7 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_simulations">no_of_simulations</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_step_simulations">no_of_step_simulations</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_step_write_results">no_of_step_write_results</a>
- - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_test_clock_cycles">no_of_test_clock_cycles</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/clock_cycles">clock_cycles</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/order_of_test">order_of_test</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/probes_exclude">probes_exclude</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/probes_include">probes_include</a>
