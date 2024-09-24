@@ -17,7 +17,7 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_probing_sets_per_step">no_of_probing_sets_per_step</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_simulations">no_of_simulations</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_step_simulations">no_of_step_simulations</a>
- - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_step_write_results">no_of_step_write_results</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations_per_write">number_of_simulations_per_write</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/clock_cycles">clock_cycles</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/order">order</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/remove_full_probing_sets">remove_full_probing_sets</a>
