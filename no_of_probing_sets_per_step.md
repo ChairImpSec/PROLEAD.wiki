@@ -1,19 +1,18 @@
-# Name
-no_of_probing_sets_per_step
-
 # Type
-int
+Integer
 
 # Default
-none
+2^64 - All probing sets are considered in one step.
 
 # Description
-Specifies the number of probing sets per PROLEAD run. If the number of probing sets is too large to evaluate them together, we can split the probing sets into different blocks and evaluate them one after the other. This is the same as running PROLEAD multiple times but on smaller sets of probing sets. It is recommended to use a single block only for small circuits and low security orders due to the high demand for memory.
+Specifies the number of probing sets PROLEAD should evaluate. In each step, PROLEAD assesses the specified number of probing sets across all simulations. Once evaluated, the probing sets will be deleted.
+
+# Impact
+If the number of probing sets is too large to fit in RAM simultaneously, PROLEAD can split the evaluation into multiple steps. This reduces memory requirements, as only a limited number of probing sets need to be stored in RAM at a time. However, PROLEAD must recreate new simulations for each step, which can increase the overall runtime. It is recommended to use a single block only for small circuits and low security orders due to the high memory demands.
 
 # Examples
 ```
-% Example 
-
-no_of_probing_sets_per_step
-1000 % PROLEAD evaluates at most 1000 probing sets per step.
+"performance": {
+    "number_of_probing_sets_per_step": 100
+}
 ```
