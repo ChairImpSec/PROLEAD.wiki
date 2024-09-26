@@ -1,22 +1,21 @@
-# Name
-remove_full_probing_sets
-
 # Type
-bool
+Boolean
 
 # Default
-0
+false
 
 # Description
-Specifies whether probing sets whose evaluation does satisfy the given effect size should removed before the evaluation ends. Hence, small probing sets are only evaluated if the required effect size is not achieved. The more simulations are considered the fewer probing sets have to be evaluated. This accelerates the evaluation in the normal mode.
+Specifies whether probing sets that meet the given effect size should be removed before the evaluation is complete. Thus, smaller probing sets are only evaluated until the required effect size is achieved. As more simulations are performed, fewer probing sets need to be evaluated.
+
+# Impact
+If probing sets are removed, the evaluation in normal mode is accelerated. However, this removes the ability to detect effects with smaller effect sizes in the removed probing sets.
+
+# Impact
 
 # Examples
 ```
-% Example 1: 
-remove_full_probing_sets
-no % All probing sets take the complete set of simulations into account.
-
-% Example 2: 
-remove_full_probing_sets
-yes % If a probing set can satisfy the required statistical power, it will be removed.
+"performance": {
+    "remove_full_probing_sets": true
+}
 ```
+In this example, PROLEAD removes all probing sets once a sufficient number of simulations have been evaluated.
