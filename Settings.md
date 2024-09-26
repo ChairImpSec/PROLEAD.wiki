@@ -14,7 +14,7 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/groups">groups</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/input_sequence">input_sequence</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/output_shares">output_shares</a>
- - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_probing_sets_per_step">no_of_probing_sets_per_step</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_probing_sets_per_step">number_of_probing_sets_per_step</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations">number_of_simulations</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/no_of_step_simulations">no_of_step_simulations</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations_per_write">number_of_simulations_per_write</a>
