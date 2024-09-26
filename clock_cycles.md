@@ -12,10 +12,11 @@ If your design runs for a large number of clock cycles, selecting a specific tim
 
 # Examples
 ```
-% Example
-"clock_cycles": [
-  "1-2",
-  "3"
-],
+"side_channel_analysis": {
+    "clock_cycles": [
+        "1-2",
+        "3"
+    ]
+}
 ```
 In this example, we allow the adversary to place probes only during clock cycles 1, 2, and 3.
