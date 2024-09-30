@@ -2,6 +2,7 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/compact_distributions">compact_distributions</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/compiler_flags">compiler_flags</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/location_of_cipher">location_of_cipher</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/pipeline_stages">pipeline_stages</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/effect_size">effect_size</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/end_condition">end_condition</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/end_wait_cycles">end_wait_cycles</a>
