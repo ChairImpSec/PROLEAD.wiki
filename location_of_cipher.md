@@ -1,17 +1,19 @@
-# Name
-location_of_cipher
-
 # Type
-string
+String
+
+# Default
+None - Must be specified!
 
 # Description
-Name of the function that calls PROLEAD_SW's `cipher` function.
-This might be helpful as it gives PROLEAD_SW a hint where from where the cipher function is called. If the compiler slightly changes the function name of `cipher`, PROLEAD_SW will check if it can find similar function calls in the respective function. If so it will ask the user if it should continue, otherwise it exits.
+Specifies, the name of the function that calls PROLEAD_SW's `cipher` function. 
+
+# Impact
+This can help by providing PROLEAD_SW with a hint about where the `cipher` function is being called. If the compiler modifies the `cipher` function name slightly, PROLEAD_SW will search for similar function calls within the specified function. If a match is found, it will prompt the user to confirm whether to proceed; otherwise, it will exit.
 
 # Examples
 ```
-% Example
-
-location_of_cipher
-main
+"software": {
+    "location_of_cipher": "main"
+}
 ```
+In this example, we set the name of the function to `main`.
