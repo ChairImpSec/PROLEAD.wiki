@@ -26,3 +26,4 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/remove_full_probing_sets">remove_full_probing_sets</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/transitional_leakage">transitional_leakage</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/waveform_simulation">waveform_simulation</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/probe_placement">probe_placement</a>
