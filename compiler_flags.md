@@ -1,18 +1,19 @@
-# Name
-compiler_flags
-
 # Type
-string
+String
+
+# Default
+None - Compilation is deactivated by default.
 
 # Description
-If you want to use PROLEAD_SW's internal compiler you can pass the compiler flags that will be used for compilation here.
-You can leave this flag empty if you compiler your source externally. 
-If you encounter linker errors during compilation we recommend to add the compiler flag `--specs=nosys.specs`.
+To use PROLEAD_SW's internal compiler, you can specify the compiler flags for compilation here. If you're compiling your source code externally, you can leave this field empty. If you encounter linker errors during compilation we recommend addding the compiler flag `--specs=nosys.specs`.
+
+# Impact
+If you provide your design as a binary, PROLEAD_SW will start the evaluation directly. If you use the internal compiler, PROLEAD_SW will first compile your design before starting the evaluation. The difference in runtime is solely due to the compilation process.
 
 # Examples
 ```
-% Example
-
-compiler_flags
--march=armv7-m -O3
+"software": {
+    "compiler_flags": "-march=armv7-m -O3"
+}
 ```
+In this example, we enable the compiler to perform optimizations at the O3 level, allowing for maximum optimization.
