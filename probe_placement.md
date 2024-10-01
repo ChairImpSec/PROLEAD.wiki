@@ -4,6 +4,23 @@ JSON Object
 # Default
 By default, PROLEAD includes all wires in the placement process without excluding any.
 
+```
+/* Default configuration (not given in the settings file) */
+"side_channel_analysis": {
+    "probe_placement": {
+      "include": {
+        "signals": ".*",
+        "paths": ".*"
+      },
+      "exclude": {
+        "signals": "(?!)",
+        "paths": "(?!)"
+      }	 
+    }
+  }
+}
+```
+
 # Description
 Limit the set of wires where an adversary can place probes, enabling you to avoid unnecessary wires and focus on those of particular interest. This configuration relies on `include` and `exclude` settings, which use regular expressions (regex) to specify the wires of interest.
 
