@@ -28,4 +28,5 @@
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/waveform_simulation">waveform_simulation</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/probe_placement">probe_placement</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/extension_routes">extension_routes</a>
+ - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/observed_extensions">observed_extensions</a>
  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/fault_locations">fault_locations</a>
