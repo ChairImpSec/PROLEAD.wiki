@@ -32,7 +32,7 @@ Additionally, both `include` and `exclude` settings consist of two regex pattern
 * If a wire matches the `paths` regex, the wire is included or excluded along with all wires that can be reached through a glitch extension starting from that wire.
 
 # Impact
-For a comprehensive security evaluation, we recommend using the default settings. However, if the focus is on specific wires, this configuration significantly reduces both runtime and memory usage.
+For a comprehensive security evaluation, we recommend using the default settings. However, if the focus is on specific wires, this configuration significantly reduces both runtime and memory usage. We recommend setting all `path` regex patterns to `(?!)` or another non-matching pattern when they are not explicitly required. If a signal matches the `path` regex, PROLEAD begins computing the extension starting from the matched signal, which can be time-consuming.
 
 
 # Examples
