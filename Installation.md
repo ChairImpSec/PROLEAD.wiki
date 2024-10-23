@@ -17,7 +17,7 @@ This installs the latest pre-release version with version number 3.0.x-alpha.
 This behavior will be changed to install a stable version after we have released the first stable version of 3.0.x.
 
 # Remove
-TO uninstall the installed version of prolead execute `nix-env --uninstall prolead-v3.0.x-alpha`.
+To uninstall the installed version of prolead execute `nix-env --uninstall prolead-v3.0.x-alpha`.
 For version `v3.0.3` the command is:
 ```
 nix-env --uninstall prolead-v3.0.3-alpha
