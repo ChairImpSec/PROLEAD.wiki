@@ -55,3 +55,7 @@ For a comprehensive security evaluation, we recommend using the default settings
 ```
 
 In this example, probe extension is completely prohibited. Therefore, PROLEAD will attempt to extend probes from their initial placement locations. However, since extensions to any wire are disallowed, the probes will remain at their original positions. This setup corresponds to an evaluation based on the d-probing model.
+
+# Suggested Articles
+* For guidance on adjusting the positions where probes can be placed by an adversary, see <a href="https://github.com/ChairImpSec/PROLEAD/wiki/probe_placement">probe_placement</a>.
+* To learn how to exclude specific probes from a probing set during evaluation, see <a href="https://github.com/ChairImpSec/PROLEAD/wiki/observed_extensions">observed_extensions</a>. 
