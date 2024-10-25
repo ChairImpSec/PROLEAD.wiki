@@ -43,3 +43,7 @@ For a comprehensive security evaluation, we recommend using the default settings
 }
 ```
 In this example, the wires `port_a[0]` and `port_b[0]` are excluded from the analysis. This means that while a probe can still be extended to `port_a[0]` or `port_b[0]`, any signal captured by the probe on these wires will be disregarded for the purposes of the analysis.
+
+# Suggested Articles
+* For guidance on adjusting the positions where probes can be placed by an adversary, see <a href="https://github.com/ChairImpSec/PROLEAD/wiki/probe_placement">probe_placement</a>.
+* To learn about settings that can halt probe extensions due to glitches at specific points, see <a href="https://github.com/ChairImpSec/PROLEAD/wiki/extension_routes">extension_routes</a>. 
