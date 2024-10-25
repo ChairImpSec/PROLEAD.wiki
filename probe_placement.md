@@ -68,3 +68,7 @@ For a comprehensive security evaluation, we recommend using the default settings
 }
 ```
 In the first example, probes are initially allowed on two wires, `port_c[0]` and `port_c[1]`. Next, `port_c[0]` is excluded, effectively limiting probes to only `port_c[1]`. In the second example, all wires that can be reached by glitch-extending probes from `port_c[0]` or `port_c[1]` are included. Afterward, wires reached by glitch-extending from `port_c[0]` are excluded. As a result, any probes reached through glitch-extension from either `port_c[0]` or `port_c[1]` are excluded.
+
+# Suggested Articles
+* To learn about settings that can halt probe extensions due to glitches at specific points, see <a href="https://github.com/ChairImpSec/PROLEAD/wiki/extension_routes">extension_routes</a>. 
+* To learn how to exclude specific probes from a probing set during evaluation, see <a href="https://github.com/ChairImpSec/PROLEAD/wiki/observed_extensions">observed_extensions</a>. 
