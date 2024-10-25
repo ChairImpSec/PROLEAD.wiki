@@ -9,4 +9,4 @@ Here you will find all information about using PROLEAD.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Examples">Examples</a> - How to reproduce given examples.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Structure">Structure</a> - How the files of PROLEAD are structured.
 * <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Contribution">Contribution</a> - How to contribute.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">Tutorials</a> - A curated selection of tutorials showcasing various PROLEAD settings in practical scenarios.
+* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Tutorials">Tutorials</a> - A curated selection of tutorials showcasing various PROLEAD settings in practical scenarios.
