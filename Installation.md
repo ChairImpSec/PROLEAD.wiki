@@ -13,8 +13,7 @@ To install the prolead package run the following command in the terminal:
 ```
 nix-env -i -f default.nix
 ```
-This installs the latest pre-release version with version number 3.0.x-alpha to your path.
-This behavior will be changed to install a stable version after we have released the first stable version of 3.0.x.
+This installs the latest version with version number 3.0.3 to your path.
 
 If you prefer to have prolead only installed in a development shell you can just clone the repository and enter the prolead directory.
 Then you can run:
