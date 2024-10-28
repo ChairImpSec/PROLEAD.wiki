@@ -23,10 +23,10 @@ nix-shell
 In this shell you can build prolead using the makefile.
 
 # Remove
-To uninstall the installed version of prolead execute `nix-env --uninstall prolead-v3.0.x-alpha`.
+To uninstall the installed version of prolead execute `nix-env --uninstall prolead-v3.0.3`.
 For version `v3.0.3` the command is:
 ```
-nix-env --uninstall prolead-v3.0.3-alpha
+nix-env --uninstall prolead-v3.0.3
 nix-collect-garbage
 ```
 
