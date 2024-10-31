@@ -12,23 +12,23 @@ To enable a comprehensive security analysis, PROLEAD, by default, evaluates all 
     <td> 
         
     module dom_indep_d1 (clk, a, b, c, r);
-        input clk;
-        input [1:0] a;
-        input [1:0] b;
-        input [0:0] r;
-        output [1:0] c;
+      input clk;
+      input [1:0] a;
+      input [1:0] b;
+      input [0:0] r;
+      output [1:0] c;
 
-        wire i0, i1, i2, i3, j0, j1, l0, l1; 
-        AND2_X1 U0 ( .A1(a[0]), .A2(b[0]), .ZN(i0) );
-        AND2_X1 U1 ( .A1(a[0]), .A2(b[1]), .ZN(i1) );
-        AND2_X1 U2 ( .A1(a[1]), .A2(b[0]), .ZN(i2) );
-        AND2_X1 U3 ( .A1(a[1]), .A2(b[1]), .ZN(i3) );
-        XOR2_X1 U4 ( .A(i1), .B(r), .Z(j0) );
-        XOR2_X1 U5 ( .A(i2), .B(r), .Z(j1) );
-        DFF_X1 U6 ( .D(j0), .CK(clk), .Q(l0), .QN() );    
-        DFF_X1 U7 ( .D(j1), .CK(clk), .Q(l1), .QN() );    
-        XOR2_X1 U8 ( .A(i0), .B(l0), .Z(c[0]) );
-        XOR2_X1 U9 ( .A(i3), .B(l1), .Z(c[1]) );
+      wire i0, i1, i2, i3, j0, j1, l0, l1; 
+      AND2_X1 U0 (.A1(a[0]), .A2(b[0]), .ZN(i0));
+      AND2_X1 U1 (.A1(a[0]), .A2(b[1]), .ZN(i1));
+      AND2_X1 U2 (.A1(a[1]), .A2(b[0]), .ZN(i2));
+      AND2_X1 U3 (.A1(a[1]), .A2(b[1]), .ZN(i3));
+      XOR2_X1 U4 (.A(i1), .B(r), .Z(j0));
+      XOR2_X1 U5 (.A(i2), .B(r), .Z(j1));
+      DFF_X1 U6 (.D(j0), .CK(clk), .Q(l0));    
+      DFF_X1 U7 (.D(j1), .CK(clk), .Q(l1));    
+      XOR2_X1 U8 (.A(i0), .B(l0), .Z(c[0]));
+      XOR2_X1 U9 (.A(i3), .B(l1), .Z(c[1]));
     endmodule
 </td> 
 <td> <img src="https://github.com/ChairImpSec/PROLEAD/blob/main/gifs/default_probe_placement.gif" alt="Default Adversary Generation"> </td> </tr> </table>
