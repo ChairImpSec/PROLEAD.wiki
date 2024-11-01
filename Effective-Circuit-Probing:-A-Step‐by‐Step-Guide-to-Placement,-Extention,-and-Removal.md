@@ -33,6 +33,6 @@ To enable a comprehensive security analysis, PROLEAD, by default, evaluates all 
 </td> 
 <td> <img src="https://github.com/ChairImpSec/PROLEAD/blob/main/gifs/default_probe_placement.gif" alt="Default Adversary Generation"> </td> </tr> </table>
 
-# Glitch Extension 
-tbd
+# Physical Defaults
+By default, PROLEAD applies a glitch-extension procedure to each probe, simulating the impact of glitches on adversarial observations. Through this process, each probe is replaced by a set of glitch-extended probes on all wires that contribute to the probed signal via combinational logic. Additionally, the `transitional_leakage` setting enables the simulation of the leakage caused signal transitions by substituting each probe with two probes that record data over two consecutive clock cycles, thereby capturing the effect of these transitions on adversarial observations. The following animation shows the extension procedures applied by PROLEAD based on selected adversaries.
 
