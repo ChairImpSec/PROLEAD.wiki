@@ -5,7 +5,7 @@ An adversary, constrained by the `order` setting of PROLEAD, can place a limited
 PROLEAD then performs a statistical test on a simulated set of joint observations gathered from the probes. This analysis determines whether the information captured by the adversary reveals any sensitive data processed within the circuit. Through these evaluations, PROLEAD helps designers identify and mitigate potential security weaknesses in masked circuits.
 
 # Adversary Generation
-To enable a comprehensive security analysis, PROLEAD, by default, evaluates all possible probing adversaries capable of placing d probes. An an initial example, we show the default adversary generation based on a masked circuit specified by the following netlist.  The given animation shows how PROLEAD iterates through all adversaries with the ability to place 2 probes on arbitrary wires. Note that we do not allow to place probes directly on primary inputs as we assume that shared inputs are uniformly distributed.
+To enable a comprehensive security analysis, PROLEAD, by default, evaluates all possible probing adversaries capable of placing d probes. An initial example, we show the default adversary generation based on a masked circuit specified by the following netlist.  The given animation shows how PROLEAD iterates through all adversaries with the ability to place 2 probes on arbitrary wires. Note that we do not allow to place probes directly on primary inputs as we assume that shared inputs are uniformly distributed.
 
 <table>
   <tr>
