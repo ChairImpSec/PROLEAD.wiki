@@ -29,14 +29,13 @@ In this example, PROLEAD ends the simulation after 5 clock cycles.
 ```
 "simulation": {
     "end_condition": {
-        "signals": {
-            [
-                {
-                    "name": "done",
-                    "value": "1'b1"
-                }
-            ]
-        }
+        "signals": 
+        [
+            {
+                "name": "done",
+                "value": "1'b1"
+            }
+        ]
     }
 }
 ```
