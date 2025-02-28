@@ -14,7 +14,7 @@ sudo apt install git g++ make pkg-config python3-dev
 ```
 
 ## Clone the Repository
-Before proceeding with the installation, clone the Prolead repository by executing: 
+Before proceeding with the installation, clone the prolead repository by executing: 
 ```
 git clone https://github.com/ChairImpSec/PROLEAD
 ```
