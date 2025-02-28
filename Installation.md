@@ -45,7 +45,7 @@ This method allows you to install all dependencies manually. We tested these ste
 ## Required Packages
 Regardless of the installation method you choose, ensure the following packages are installed on your system:
 
-`g++ (>=10.0.0)` `GNU Make` `pkg-config` `Python 3`
+`g++ (>=10.0.0)` `GNU Make` `pkg-config` `Python 3` 
 
 To install these dependencies on Ubuntu, run:
 
@@ -59,7 +59,7 @@ The required Boost libraries can be installed using:
 ```
 apt-get install libboost-dev libboost-python-dev libboost-filesystem-dev libboost-program-options-dev
 ```
-Ensure all Boost packages have the same version. We tested with version 1.83, but other versions may work. If needed, adjust the ´-lboost_python´ flag in the Makefile.
+Ensure all Boost packages have the same version (>= 1.75). We tested with version 1.83, but other versions may work. If needed, adjust the ´-lboost_python´ flag in the Makefile.
 
 ## Install Flint (Required)
 Install the Flint library using:
