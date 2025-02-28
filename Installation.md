@@ -1,24 +1,11 @@
 This guide provides step-by-step instructions for installing prolead, including all required dependencies. Follow the recommended installation method for the best experience.
 
-# Prerequisites
-## Required Packages
-Regardless of the installation method you choose, ensure the following packages are installed on your system:
-
-`git` `g++ (>=10.0.0)` `GNU Make` `pkg-config` `Python 3`
-
-To install these dependencies on Ubuntu, run:
-
-```
-sudo apt-get update
-sudo apt install git g++ make pkg-config python3-dev
-```
-
-## Clone the Repository
+# Clone the Repository
 Before proceeding with the installation, clone the prolead repository by executing: 
 ```
+apt-get install git # On Ubuntu
 git clone https://github.com/ChairImpSec/PROLEAD
 ```
-
 
 # Install via Nix (Recommended)
 Ensure that the [Nix package manager](https://nixos.org/) is installed on your system. If you haven't installed, please follow the installation guide on the official Nix website. If you're using WSL, opt for the multi-user installation.
@@ -55,29 +42,41 @@ nix-collect-garbage
 # Manual Installation (Not Recommended) 
 This method allows you to install all dependencies manually. We tested these steps on Ubuntu 24.04 (WSL 2), but package versions may vary on other distributions.
 
+## Required Packages
+Regardless of the installation method you choose, ensure the following packages are installed on your system:
+
+`g++ (>=10.0.0)` `GNU Make` `pkg-config` `Python 3`
+
+To install these dependencies on Ubuntu, run:
+
+```
+apt-get update
+apt install g++ make pkg-config python3-dev
+```
+
 ## Install Boost (Required)
 The required Boost libraries can be installed using:
 ```
-sudo apt-get install libboost-dev libboost-python-dev libboost-filesystem-dev libboost-program-options-dev
+apt-get install libboost-dev libboost-python-dev libboost-filesystem-dev libboost-program-options-dev
 ```
 Ensure all Boost packages have the same version. We tested with version 1.83, but other versions may work. If needed, adjust the ´-lboost_python´ flag in the Makefile.
 
 ## Install Flint (Required)
 Install the Flint library using:
 ```
-sudo apt-get install libflint-dev
+apt-get install libflint-dev
 ```
 
 ## Install the ARM GCC Toolchain (Optional)
 If you need the software version of Prolead that compiles C code into ARM assembly, install the ARM GCC toolchain:
 ```
-sudo apt-get install gcc-arm-none-eabi
+apt-get install gcc-arm-none-eabi
 ```
 
 ## Install Catch2 (Optional)
 To run Prolead’s test cases, install the Catch2 testing library:
 ```
-sudo apt-get install catch2
+apt-get install catch2
 ```
 
 ## Build
