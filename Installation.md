@@ -8,7 +8,7 @@ git clone https://github.com/ChairImpSec/PROLEAD
 ```
 
 # Install via Nix (Recommended)
-Ensure that the [Nix package manager](https://nixos.org/) is installed on your system. If you haven't installed, please follow the installation guide on the official Nix website. We recommend the multi-user installation if your system fulfills the requirements.
+Ensure that the [Nix package manager](https://nixos.org/) is installed on your system. If you haven't installed, please follow the installation guide on the official Nix website. We recommend the _multi-user_ installation if your system fulfills the requirements.
 
 ## Installation
 To install the prolead package, execute:
