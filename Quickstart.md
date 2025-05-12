@@ -28,13 +28,23 @@ The following sections explain how to obtain and prepare each of these required 
 # Software Evaluation
 To evaluate a masked software using PROLEAD, you will need the following components:
 
-- **Masked Software** – Either arbitrary many source and header files written in either C or ARM assembly or an externally compiled binary.  
+- **Masked Software** – Files written C or ARM assembly or an externally compiled binary.  
 - **Linker Script** – A .ld file.  
 - **Configuration file** – A JSON file specifying the evaluation parameters.
 
 The following sections explain how to obtain and prepare each of these required files.
 
-## Building a Custom Masked Software Design
+## Implement a Custom Masked Software
+You can implement your masked software using any number of source and header files written in either **C** or **ARM assembly**.
+
+Currently, we support ARM instructions from the following instruction sets:
+- **ARMv6-M**
+- **ARMv7-M**
+- **ARMv7E-M** (including the DSP extension)
+
+> **Note:** Floating-point and vector instructions are **not supported** at this time.
+
+If you're unsure which instructions fall under these categories, we recommend referring to **page 6** of the <a href="https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=0CAIQw7AJahcKEwigz5HY0b__AhUAAAAAHQAAAAAQAg&url=https%3A%2F%2Fcommunity.arm.com%2Fcfs-file%2F__key%2Ftelligent-evolution-components-attachments%2F01-2057-00-00-00-01-28-35%2FCortex_2D00_M-for-Beginners-_2D00_-2017_5F00_EN_5F00_v2.pdf&psig=AOvVaw3IWGHJpJgGOnp_nBVA6zER&ust=1686724790702084">Cortex-M for Beginners</a> guide.
 
 ## Configuring PROLEAD for your Binary
 
