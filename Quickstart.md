@@ -6,8 +6,7 @@ To verify that PROLEAD was successfully installed and to view a list of availabl
 ```
 PROLEAD -h
 ```
-This will display a help message with usage instructions and a summary of all supported parameters. A list of all available command line parameters is also given here.
-
+This will display a help message with usage instructions and a summary of all supported parameters. A list of all available command line parameters is also given <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Command-Line-Parameters">here</a>.
 
 # Evaluating an Example
 
