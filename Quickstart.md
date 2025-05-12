@@ -1,7 +1,17 @@
 ### Requirements
 * PROLEAD is installed.
 
+# Getting Help
+To verify that PROLEAD was successfully installed and to view a list of available command-line options, run the following command in your terminal:
+```
+PROLEAD -h
+```
+This will display a help message with usage instructions and a summary of all supported parameters. A list of all available command line parameters is also given here.
+
+
 # Evaluating an Example
+
+
 
 
 # Hardware Evaluation
