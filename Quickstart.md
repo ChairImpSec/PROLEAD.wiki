@@ -8,16 +8,20 @@ PROLEAD -h
 ```
 This will display a help message with usage instructions and a summary of all supported parameters. A list of all available command line parameters is also given <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Command-Line-Parameters">here</a>.
 
-# Evaluating an Example
-
-
-
-
 # Hardware Evaluation
+To evaluate a masked hardware design using PROLEAD, you will need the following three components:
 
-## Building a Custom Masked Hardware Design
+- **Masked hardware design** – A gate-level netlist written in Verilog.  
+- **Cell library** – A JSON file defining the characteristics of the logic gates used.  
+- **Configuration file** – A JSON file specifying the evaluation parameters.
 
-## Configuring PROLEAD for your Netlist
+The following sections explain how to obtain and prepare each of these required files.
+
+## Preparing a Masked Hardware Design
+
+## Preparing a Cell Library
+
+## Preparing a Configuration File for Hardware
 
 ## Running the Hardware Evaluation
 
