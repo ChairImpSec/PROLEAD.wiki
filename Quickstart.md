@@ -17,6 +17,9 @@ To evaluate a masked hardware design using PROLEAD, you will need the following 
 
 The following sections explain how to obtain and prepare each of these required files.
 
+> **Note:** To get familiar with the required files, you can run the default example using the simple command: `PROLEAD`  
+> This will evaluate the netlist `design.v` using the cell library located at `libs/nang45.json` and the configuration file `config.json`.
+
 ## Preparing a Masked Hardware Design
 
 ## Preparing a Cell Library
