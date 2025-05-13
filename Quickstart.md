@@ -35,7 +35,7 @@ PROLEAD requires a custom cell library that defines the behavior of the cells us
 
 - The **nang45** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/nang45.json">here</a>.  
 - The **custom** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/custom.json">here</a>.  
-- The **xilinx** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/xilinx.json">here</a>.
+- The **xilinx_fpga** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/xilinx_fpga.json">here</a>.
 
 ## Preparing a Configuration File for Hardware
 
