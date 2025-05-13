@@ -21,6 +21,15 @@ The following sections explain how to obtain and prepare each of these required 
 > This will evaluate the netlist `design.v` using the cell library located at `libs/nang45.json` and the configuration file `config.json`.
 
 ## Preparing a Masked Hardware Design
+Do you have a masked hardware design you'd like to analyze with PROLEAD? Great! To get started, simply <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Synthesis">synthesize</a> your design into a gate-level Verilog netlist.
+We encourage you to use the synthesizer and standard-cell library of your choice. So far, PROLEAD has been successfully applied to netlists synthesized using the following configurations:
+
+- We used the comercially available **Synopsys DC** for ASIC synthesis along with the **Nangate 45 nm** standard-cell library.  
+- We used the open-source tool **Yosys** along with a custom standard-cell library to get an ASIC netlist.  
+- We used the **Vivado Design Suite** from AMD with the **UltraScale** library to receive an FPGA netlist.
+
+> **Note:** Designing masked hardware even at the behavioral level can be challenging. If you're new to hardware masking or looking to simplify the development of masked circuits, consider using <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a>. With <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a>, you only need to provide your unmasked hardware design—the tool will automatically generate a masked version for you.
+
 
 ## Preparing a Cell Library
 
