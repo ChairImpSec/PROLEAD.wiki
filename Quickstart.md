@@ -37,6 +37,8 @@ PROLEAD requires a custom cell library that defines the behavior of the cells us
 - The **custom** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/custom.json">here</a>.  
 - The **xilinx_fpga** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/xilinx_fpga.json">here</a>.
 
+> **Note:** Is a specific gate required in your netlist missing from our provided libraries? Or is your preferred standard-cell library currently unsupported? We're here to help! You can request support for additional libraries by <a href="https://github.com/ChairImpSec/PROLEAD/discussions/new?category=ideas">starting a discussion</a>, or, if you prefer, <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Writing-your-own-Cell-Library">write your own cell library</a>.
+
 ## Preparing a Configuration File for Hardware
 
 ## Running the Hardware Evaluation
