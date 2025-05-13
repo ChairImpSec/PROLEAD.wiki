@@ -30,8 +30,12 @@ We encourage you to use the synthesizer and standard-cell library of your choice
 
 > **Note:** Designing masked hardware even at the behavioral level can be challenging. If you're new to hardware masking or looking to simplify the development of masked circuits, consider using <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a>. With <a href="https://github.com/Chair-for-Security-Engineering/AGEMA/tree/main">AGEMA</a>, you only need to provide your unmasked hardware design—the tool will automatically generate a masked version for you.
 
-
 ## Preparing a Cell Library
+PROLEAD requires a custom cell library that defines the behavior of the cells used in your netlist. Accurate simulation is only possible if the library correctly specifies all cell functionalities. Fortunately, if you used one of the synthesis procedures listed above, we've already done the work for you and prepared compatible cell libraries. Depending on your synthesis setup, we recommend using one of the following libraries:
+
+- The **nang45** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/nang45.json">here</a>.  
+- The **custom** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/custom.json">here</a>.  
+- The **xilinx** library you can find <a href="https://github.com/ChairImpSec/PROLEAD/blob/main/libs/xilinx.json">here</a>.
 
 ## Preparing a Configuration File for Hardware
 
