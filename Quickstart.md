@@ -41,7 +41,15 @@ PROLEAD requires a custom cell library that defines the behavior of the cells us
 
 ## Preparing a Configuration File for Hardware
 PROLEAD supports a wide range of settings that allow for precise customization of the evaluation procedure. However, we understand that introducing all of these options at once can be overwhelming for beginners. Therefore, we'll start by guiding you through the most important settings and will introduce the remaining ones as they become relevant.
+All settings for PROLEAD are provided through a single JSON file. These settings are generally categorized into **performance settings**, **simulation settings**, and **analysis settings**. Additionally, a few extra settings related to hardware configuration are also required.
+As a starting point, you can ask yourself the following questions to ensure you don’t miss any important settings:
 
+| Question | Setting |
+|:------:|:---------:|
+| What's the name of the clock signal? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/clock_signal_name">clock_signal_name</a> |
+| How many cycles should the design run? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_clock_cycle">max_clock_cycle</a> |
+
+### Specifying the Initialization Sequence
 
 ## Running the Hardware Evaluation
 
