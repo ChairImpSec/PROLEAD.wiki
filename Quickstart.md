@@ -40,6 +40,8 @@ PROLEAD requires a custom cell library that defines the behavior of the cells us
 > **Note:** Is a specific gate required in your netlist missing from our provided libraries? Or is your preferred standard-cell library currently unsupported? We're here to help! You can request support for additional libraries by <a href="https://github.com/ChairImpSec/PROLEAD/discussions/new?category=ideas">starting a discussion</a>, or, if you prefer, <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Writing-your-own-Cell-Library">write your own cell library</a>.
 
 ## Preparing a Configuration File for Hardware
+PROLEAD supports a wide range of settings that allow for precise customization of the evaluation procedure. However, we understand that introducing all of these options at once can be overwhelming for beginners. Therefore, we'll start by guiding you through the most important settings and will introduce the remaining ones as they become relevant.
+
 
 ## Running the Hardware Evaluation
 
