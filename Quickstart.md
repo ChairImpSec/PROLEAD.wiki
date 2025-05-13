@@ -1,5 +1,5 @@
 ### Requirements
-* PROLEAD is installed.
+* PROLEAD is <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">installed</a>.
 
 # Getting Help
 To verify that PROLEAD was successfully installed and to view a list of available command-line options, run the following command in your terminal:
