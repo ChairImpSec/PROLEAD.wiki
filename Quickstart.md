@@ -157,6 +157,17 @@ Feel free to experiment with different settings to find what works best on your 
     "number_of_simulations_per_write": 1536000 // Write one report after all simulations.
 ```
 
+### Specifying Evaluation Settings
+Once you are confident that your simulations are running as intended, it's time to define the evaluation procedure. This primarily involves specifying the security guarantees to be checked. The most recent settings are listed below:
+
+| Question | Setting |
+|:------:|:---------:|
+| Which security order to test? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/order">order</a> |
+| Consider transitional leakage? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/transitional_leakage">transitional_leakage</a> |
+| Which clock cycles shall be targeted? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/clock_cycles">clock_cycles</a> |
+
+> **Note**: More advanced settings provide the ability to fine-tune every probe an adversary can place, along with its extensions. For detailed instructions, refer to our guide on <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Effective-Circuit-Probing:-A-Step%E2%80%90by%E2%80%90Step-Guide-to-Placement,-Extention,-and-Removal">Effective Circuit Probing: A Step‐by‐Step Guide to Placement, Extention, and Removal</a>
+
 ## Running the Hardware Evaluation
 Congratulations! You have completed all the preparation steps and are now ready to evaluate your design using PROLEAD. To proceed, use the following command, which includes all the files you previously specified:
 
