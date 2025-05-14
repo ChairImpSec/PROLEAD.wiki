@@ -50,12 +50,14 @@ As a starting point, you can ask yourself the following questions to ensure you 
 | How many cycles should the design run? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_clock_cycle">max_clock_cycle</a> |
 
 ### Specifying Simulation Settings
-To evaluate a hardware design, PROLEAD requires simulation. This necessitates specifying both the number of inputs and their specific values for the simulation. Defining an input sequence involves selecting a series of suitable (shared) input values. To demonstrate the subsequent steps, we will examine a simple first-order masked DOM-AND. Our example expects two shared intputs $a$ and $b$ with $a_{0} \oplus a_{1} = a$ and $b_{0} \oplus b_{1} = b$ and computes a shared output $c$ with $c_{0} \oplus c_{1} = c$. Further the design receives a fresh mask $r$ which must be randomly sampled every clock cycle. Below is the corresponding netlist along with an example configuration file. Feel free to test this example with PROLEAD and play around with its settings. It is fully executable.
+To evaluate a hardware design, PROLEAD requires simulation. This necessitates specifying both the number of inputs and their specific values for the simulation. Defining an input sequence involves selecting a series of suitable (shared) input values. To demonstrate the subsequent steps, we will examine a simple first-order masked DOM-AND. Our example expects two shared intputs $a$ and $b$ with $a_{0} \oplus a_{1} = a$ and $b_{0} \oplus b_{1} = b$ and computes a shared output $c$ with $c_{0} \oplus c_{1} = c$. Further the design receives a fresh mask $r$ which must be randomly sampled every clock cycle. Below is the corresponding netlist (synthesized **Nangate 45 nm** standard-cell library) along with an example configuration file. Feel free to test this example with PROLEAD (by using the **nang45** library) and play around with its settings. It is fully executable.
+
+> **Note:** You don't know how to execute this example? Just copy both files into the PROLEAD directory, replacing the existing ones. Then, simply type `PROLEAD` to execute. Or have a look at <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#running-the-hardware-evaluation">running the hardware evaluation</a>.
 
 <table>
 <tr>
-<th>Netlist</th>
-<th>Configuration File</th>
+<th>Netlist (design.v)</th>
+<th>Configuration File (config.json)</th>
 </tr>
 <tr>
 <td>
