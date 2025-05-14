@@ -9,4 +9,12 @@ Welcome to the PROLEAD wiki!
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-simulation-settings">Specifying Simulation Settings</a>
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-evaluation-settings">Specifying Evaluation Settings</a>
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#running-the-hardware-evaluation">Running the Hardware Evaluation</a>
-
+  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#software-evaluation">Software Evaluation</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#implement-a-masked-software">Implement a Masked Software</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#using-prolead_sws-internal-randomness-source">Using PROLEAD_SW's Internal Randomness Source</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#declaring-simulation-input-variables">Declaring Simulation Input Variables</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#defining-the-cipher-function">Defining the Cipher Function</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#preparing-a-linker-script">Preparing a Linker Script</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#compilation">Compilation</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#internal-compilation">Internal Compilation</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#external-compilation">External Compilation</a>
