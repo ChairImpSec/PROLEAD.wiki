@@ -1,6 +1,7 @@
 Ready to dive in? This guide is designed for beginners and will walk you through the essential steps to get started with PROLEAD and begin evaluating your masked hardware designs.
 
 ### Requirements
+* You have reviewed our papers: <a href="https://casa.rub.de/fileadmin/img/Publikationen_PDFs/2022_PROLEAD-A-Probing-Based-Hardware-Leakage-Detection-Tool_Publication_ClusterofExcellence_CASA_Bochum.pdf">PROLEAD</a> and <a href="https://tches.iacr.org/index.php/TCHES/article/view/10968/10275">PROLEAD_SW</a>.
 * PROLEAD is <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">installed</a>.
 
 # Getting Help
