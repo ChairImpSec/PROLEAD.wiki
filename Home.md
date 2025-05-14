@@ -8,3 +8,5 @@ Welcome to the PROLEAD wiki!
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#preparing-a-configuration-file">Preparing a Configuration File</a>
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-simulation-settings">Specifying Simulation Settings</a>
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-evaluation-settings">Specifying Evaluation Settings</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#running-the-hardware-evaluation">Running the Hardware Evaluation</a>
+
