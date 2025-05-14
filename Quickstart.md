@@ -147,6 +147,14 @@ Finally, you can specify how many simulations PROLEAD should perform. There are 
 | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations_per_step">number_of_simulations_per_step</a> | PROLEAD divides the total number of simulations into equal-sized steps. Each step runs a portion of the simulations and evaluates the side-channel resistance. After each step, an intermediate evaluation result is reported. You can specify how many simulations each step should include. |
 | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations_per_write">number_of_simulations_per_write</a> | Once a step is completed, PROLEAD can generate an evaluation report file to provide the results to you. You can specify the frequency of these reports, such as after each step or only once after the entire evaluation is finished. |
 
+Feel free to experiment with different settings to find what works best on your machine. Increasing the number of simulations per step will likely improve runtime performance but also increase RAM usage, and the reverse is also true. For the example above, some possible simulation counts might be the following:
+
+```c
+    "number_of_simulations": 1536000, // Perform 1536000 simulations in total
+    "number_of_simulations_per_step": 128000, // Perform 128000 simulations per step. So 12 steps in total.
+    "number_of_simulations_per_write": 1536000 // Write one report after all simulations.
+```
+
 ## Running the Hardware Evaluation
 
 # Software Evaluation
