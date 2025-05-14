@@ -1,3 +1,5 @@
+Ready to dive in? This guide is designed for beginners and will walk you through the essential steps to get started with PROLEAD and begin evaluating your masked hardware designs.
+
 ### Requirements
 * PROLEAD is <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">installed</a>.
 
@@ -9,15 +11,15 @@ PROLEAD -h
 This will display a help message with usage instructions and a summary of all supported parameters. A list of all available command line parameters is also given <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Command-Line-Parameters">here</a>.
 
 # Hardware Evaluation
-To evaluate a masked hardware design using PROLEAD, you will need the following components:
+To evaluate a masked hardware design using PROLEAD, you'll need the following files:
 
 - **Masked hardware design** – A gate-level netlist written in Verilog.  
 - **Cell library** – A JSON file defining the characteristics of the logic gates used.  
 - **Configuration file** – A JSON file specifying the evaluation parameters.
 
-The following sections explain how to obtain and prepare each of these required files.
+The sections below explain how to obtain and prepare each of these required files.
 
-> **Note:** To get familiar with the required files, you can run the default example using the simple command: `PROLEAD`  
+> **Note:** If you're just getting started, you can run the default example by using the simple command: `PROLEAD`  
 > This will evaluate the netlist `design.v` using the cell library located at `libs/nang45.json` and the configuration file `config.json`.
 
 ## Preparing a Masked Hardware Design
