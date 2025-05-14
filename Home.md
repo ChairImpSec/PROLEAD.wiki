@@ -1,12 +1,10 @@
 Welcome to the PROLEAD wiki!
 
-Here you will find all information about using PROLEAD.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">Installation</a> - How to install PROLEAD.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Synthesis">Synthesis</a> - How to synthesize a netlist.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Usage">Usage</a> - How to evaluate your own designs.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Settings">Settings</a> - How to adjust the settings.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Results">Results</a> - How to interpret PROLEAD's reports.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Examples">Examples</a> - How to reproduce given examples.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Structure">Structure</a> - How the files of PROLEAD are structured.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Contribution">Contribution</a> - How to contribute.
-* <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Tutorials">Tutorials</a> - A curated selection of tutorials showcasing various PROLEAD settings in practical scenarios.
+- <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">Installation</a>
+- <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart">Quickstart</a>
+  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#hardware-evaluation">Hardware Evaluation</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#preparing-a-masked-hardware-design">Preparing a Masked Hardware Design</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#preparing-a-cell-library">Preparing a Cell Library</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#preparing-a-configuration-file">Preparing a Configuration File</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-simulation-settings">Specifying Simulation Settings</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-evaluation-settings">Specifying Evaluation Settings</a>
