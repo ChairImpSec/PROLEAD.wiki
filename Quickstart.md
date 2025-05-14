@@ -188,7 +188,7 @@ To evaluate a masked software using PROLEAD_SW, you will need the following comp
 
 The following sections explain how to obtain and prepare each of these required files.
 
-## Implement a Custom Masked Software
+## Implement a Masked Software
 You can implement your masked software using any number of source and header files written in either **C** or **ARM assembly**.
 
 Currently, we support ARM instructions from the following instruction sets:
