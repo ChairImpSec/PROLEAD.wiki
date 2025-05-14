@@ -50,7 +50,7 @@ As a starting point, you can ask yourself the following questions to ensure you 
 | How many cycles should the design run? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_clock_cycle">max_clock_cycle</a> |
 
 ### Specifying Simulation Settings
-To evaluate a hardware design, PROLEAD requires simulation. This necessitates specifying both the number of inputs and their specific values for the simulation. Defining an input sequence involves selecting a series of suitable (shared) input values. To demonstrate the subsequent steps, we will examine a simple first-order masked DOM-AND. Below is the corresponding netlist along with an example configuration file. You can test this example with PROLEAD, as it is fully executable.
+To evaluate a hardware design, PROLEAD requires simulation. This necessitates specifying both the number of inputs and their specific values for the simulation. Defining an input sequence involves selecting a series of suitable (shared) input values. To demonstrate the subsequent steps, we will examine a simple first-order masked DOM-AND. Our example expects two shared intputs $a$ and $b$ with $a_{0} \oplus a_{1} = a$ and $b_{0} \oplus b_{1} = b$ and computes a shared output $c$ with $c_{0} \oplus c_{1} = c$. Further the design receives a fresh mask $r$ which must be randomly sampled every clock cycle. Below is the corresponding netlist along with an example configuration file. Feel free to test this example with PROLEAD and play around with its settings. It is fully executable.
 
 <table>
 <tr>
@@ -65,7 +65,7 @@ module circuit (clk, a, b, c, r);
   input clk;
   input [1:0] a;
   input [1:0] b;
-  input [0:0] r;
+  input r;
   output [1:0] c;
 
   wire i0, i1, i2, i3, j0, j1, l0, l1; 
@@ -87,9 +87,9 @@ endmodule
 ```json
 {
   "simulation": {
-    "groups": ["2'b$$", "2'b11"],
+    "groups": ["2'b11", "2'b$$"],
     "number_of_clock_cycles": 3,
-    "always_random_inputs": ["r[0]"],
+    "always_random_inputs": ["r"],
     "input_sequence": [
       {
         "signals": [
@@ -110,9 +110,36 @@ endmodule
 </tr>
 </table>
 
-First, you need define a set of so-called groups, which are bitvectors from which PROLEAD derives its actual simulation inputs. Later on, PROLEAD uses statistical methods to analyze the independence of these groups.  
+First, you need to define a set of **groups**, which are bitvectors that PROLEAD uses to derive its simulation inputs. Later, PROLEAD applies statistical methods to analyze the independence between these groups. You can define as many groups as needed; however, a fixed-vs-random setup is often a good choice. In our example, we define two groups, since the circuit computes a shared version of a function with two inputs. Each group is represented as a 2-bit vector. The fixed group sets both input bits to 1, while the random group samples two new bits randomly for each simulation, indicated by the `$` symbol.
 
-There are three settings to specify the number of simulations:
+```c
+"groups": [
+  "2'b11", // 2'b11 is the fixed group (both bits are 1)
+  "2'b$$"  // 2'b$$ is the random group (both bits are randomly sampled for each simulation)
+],
+```
+
+PROLEAD randomly selects one of the defined groups for each simulation and generates input values based on the `input_sequence` setting. This setting determines how concrete values are assigned to the input signals in the netlist. As a result, all input signals, except for the clock signal and the fresh masks, must be explicitly assigned.
+To generate shared input values, shared inputs are assigned using placeholder values with the syntax `group_inX[Y]`, defined as follows:
+
+- **X** refers to the share index of the signal.
+- **Y** refers to the bit index within the selected group.
+
+```c
+    "input_sequence": [
+      {
+        "signals": [
+          {"name": "a[0]", "value": "group_in0[0]"}, // Set a[0] to the first share of the first input
+          {"name": "b[0]", "value": "group_in0[1]"}, // Set b[0] to the first share of the second input
+          {"name": "a[1]", "value": "group_in1[0]"}, // Set a[1] to the second share of the first input
+          {"name": "b[1]", "value": "group_in1[1]"}  // Set b[1] to the second share of the second input
+        ]
+      }
+```
+
+> Note: This is a brief example intended to provide a basic intuition on how to assign inputs for simulation. If it’s still unclear how this example can be extended to more complex scenarios, please refer to the follow-up guide on <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Writing-Advanced-Input-Sequences">writing advanced input sequences</a>.
+
+Finally, you can specify how many simulations PROLEAD should perform. There are three settings to specify the number of simulations:
 
 | Setting | Meaning|
 |:------:|:---------:|
