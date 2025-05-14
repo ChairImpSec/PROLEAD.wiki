@@ -42,14 +42,83 @@ PROLEAD requires a custom cell library that defines the behavior of the cells us
 ## Preparing a Configuration File for Hardware
 PROLEAD supports a wide range of settings that allow for precise customization of the evaluation procedure. However, we understand that introducing all of these options at once can be overwhelming for beginners. Therefore, we'll start by guiding you through the most important settings and will introduce the remaining ones as they become relevant.
 All settings for PROLEAD are provided through a single JSON file. These settings are generally categorized into **performance settings**, **simulation settings**, and **analysis settings**. Additionally, a few extra settings related to hardware configuration are also required.
-As a starting point, you can ask yourself the following questions to ensure you don’t miss any important settings:
+As a starting point, you can ask yourself the following questions to ensure you don’t miss something important:
 
 | Question | Setting |
 |:------:|:---------:|
 | What's the name of the clock signal? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/clock_signal_name">clock_signal_name</a> |
 | How many cycles should the design run? | <a href="https://github.com/ChairImpSec/PROLEAD/wiki/max_clock_cycle">max_clock_cycle</a> |
 
-### Specifying the Initialization Sequence
+### Specifying Simulation Settings
+To evaluate a hardware design, PROLEAD requires simulation. This necessitates specifying both the number of inputs and their specific values for the simulation. Defining an input sequence involves selecting a series of suitable (shared) input values. To demonstrate the subsequent steps, we will examine a simple first-order masked DOM-AND. Below is the corresponding netlist along with an example configuration file. You can test this example with PROLEAD, as it is fully executable.
+
+<table>
+<tr>
+<th>Netlist</th>
+<th>Configuration File</th>
+</tr>
+<tr>
+<td>
+
+```Verilog
+module circuit (clk, a, b, c, r);
+  input clk;
+  input [1:0] a;
+  input [1:0] b;
+  input [0:0] r;
+  output [1:0] c;
+
+  wire i0, i1, i2, i3, j0, j1, l0, l1; 
+  AND2_X1 U0 (.A1(a[0]), .A2(b[0]), .ZN(i0));
+  AND2_X1 U1 (.A1(a[0]), .A2(b[1]), .ZN(i1));
+  AND2_X1 U2 (.A1(a[1]), .A2(b[0]), .ZN(i2));
+  AND2_X1 U3 (.A1(a[1]), .A2(b[1]), .ZN(i3));
+  XOR2_X1 U4 (.A(i1), .B(r), .Z(j0));
+  XOR2_X1 U5 (.A(i2), .B(r), .Z(j1));
+  DFF_X1 U6 (.D(j0), .CK(clk), .Q(l0));    
+  DFF_X1 U7 (.D(j1), .CK(clk), .Q(l1));    
+  XOR2_X1 U8 (.A(i0), .B(l0), .Z(c[0]));
+  XOR2_X1 U9 (.A(i3), .B(l1), .Z(c[1]));
+endmodule
+```
+</td>
+<td>
+
+```json
+{
+  "simulation": {
+    "groups": ["2'b$$", "2'b11"],
+    "number_of_clock_cycles": 3,
+    "always_random_inputs": ["r[0]"],
+    "input_sequence": [
+      {
+        "signals": [
+          {"name": "a[0]", "value": "group_in0[0]"},
+          {"name": "b[0]", "value": "group_in0[1]"},
+          {"name": "a[1]", "value": "group_in1[0]"},
+          {"name": "b[1]", "value": "group_in1[1]"}
+        ]
+      }
+    ]
+  },
+  "hardware": {
+    "clock_signal_name": "clk"
+  }
+}
+```
+</td>
+</tr>
+</table>
+
+First, you need define a set of so-called groups, which are bitvectors from which PROLEAD derives its actual simulation inputs. Later on, PROLEAD uses statistical methods to analyze the independence of these groups.  
+
+There are three settings to specify the number of simulations:
+
+| Setting | Meaning|
+|:------:|:---------:|
+| <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations">number_of_simulations</a> | The total number of simulations PROLEAD should perform. |
+| <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations_per_step">number_of_simulations_per_step</a> | PROLEAD divides the total number of simulations into equal-sized steps. Each step runs a portion of the simulations and evaluates the side-channel resistance. After each step, an intermediate evaluation result is reported. You can specify how many simulations each step should include. |
+| <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations_per_write">number_of_simulations_per_write</a> | Once a step is completed, PROLEAD can generate an evaluation report file to provide the results to you. You can specify the frequency of these reports, such as after each step or only once after the entire evaluation is finished. |
 
 ## Running the Hardware Evaluation
 
