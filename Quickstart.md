@@ -248,6 +248,21 @@ PROLEAD_SW takes the specified source files, header files, and linker file, whic
 You can use third-party Makefiles and compilation processes, as long as you provide the necessary output files required by PROLEAD_SW. A reference example with the same folder structure is available <a href="https://github.com/ChairImpSec/PROLEAD/tree/main/examples/Software/AES_anssi_d1">here</a>. In this folder, a third-party Makefile is included and can be used to compile the software **prior to** invoking PROLEAD_SW. 
 
 ## Preparing a Configuration File
+Most of the settings are similar to those specified in the configuration files used for hardware evaluation. However, certain options are specifically tailored for software evaluation, as explained below.
+
+### Specifying Simulation Settings
+Defining inputs for the software simulation is generally easier than for the hardware, as multiple input initializations cannot be distributed across several clock cycles. The only difference from hardware evaluation lies in the `type`, which specifies whether the input is a variable (`var`) or an array (`arr`). Please note that the variable names specified in the configuration must **excatly match** the name of the
+<a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart/_edit#declaring-simulation-input-variables">globally declared input variable</a>.
+
+```c
+"input_sequence": [
+  {
+    "signals": [
+      {"name": "input_s1[63:0]", "value": "group_in0[63:0]", "type": "arr"}, // Set unsigned char input_s1[8] to the first share
+      {"name": "input_s2[63:0]", "value": "group_in1[63:0]", "type": "arr"}  // Set unsigned char input_s2[8] to the second share
+    ]
+  }
+```
 
 ## Running the Software Evaluation
 You are now ready to evaluate your implementation with PROLEAD_SW. To proceed, use one the following commands. One command includes the source files for the internal compilation and the paths at which the compilation outputs should be stored. The other command assumes an external compilation and specifies only the paths to the compilation output files.
