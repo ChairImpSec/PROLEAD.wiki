@@ -18,3 +18,8 @@ Welcome to the PROLEAD wiki!
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#compilation">Compilation</a>
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#internal-compilation">Internal Compilation</a>
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#external-compilation">External Compilation</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#preparing-a-configuration-file-1">Preparing a Configuration File</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-simulation-settings-1">Specifying Simulation Settings</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-compilation-settings">Specifying Compilation Settings</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#running-the-software-evaluation">Running the Software Evaluation</a>
+
