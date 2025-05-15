@@ -264,6 +264,17 @@ Defining inputs for the software simulation is generally easier than for the har
   }
 ```
 
+### Specifying Compilation Settings
+If you choose to use PROLEAD_SW's internal compilation procedure, you must specify the required compiler flags in the configuration file. However, if you opt for external compilation, specifying compiler flags in PROLEAD_SW is not necessary.
+Additionally, you must inform PROLEAD_SW which function calls the `cipher` function. This serves as a hint to PROLEAD_SW in case the compiler alters the name of `cipher` during internal optimization steps. If such a change occurs, PROLEAD_SW will search within the calling function for any function calls that resemble the original `cipher` name. If PROLEAD_SW is still unable to locate the `cipher` function, we recommend explicitly preventing it from being inlined by using appropriate compiler directives in your source code.
+
+```c
+"software": {
+    "compiler_flags": "-march=armv7-m -O3",
+    "location_of_cipher": "main" // The main function calls the cipher function
+}
+```
+
 ## Running the Software Evaluation
 You are now ready to evaluate your implementation with PROLEAD_SW. To proceed, use one the following commands. One command includes the source files for the internal compilation and the paths at which the compilation outputs should be stored. The other command assumes an external compilation and specifies only the paths to the compilation output files.
 
