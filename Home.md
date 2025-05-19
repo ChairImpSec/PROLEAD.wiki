@@ -22,4 +22,5 @@ Welcome to the PROLEAD wiki!
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-simulation-settings-1">Specifying Simulation Settings</a>
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-compilation-settings">Specifying Compilation Settings</a>
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#running-the-software-evaluation">Running the Software Evaluation</a>
-
+  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#interpreting-the-results">Interpreting the Results</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#understanding-the-evaluation-overview">Understanding the Evaluation Overflow</a>
