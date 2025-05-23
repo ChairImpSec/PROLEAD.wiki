@@ -26,3 +26,6 @@ This site provides comprehensive documentation on how to use PROLEAD. For founda
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#running-the-software-evaluation">Running the Software Evaluation</a>
   - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#interpreting-the-results">Interpreting the Results</a>
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#understanding-the-evaluation-overview">Understanding the Evaluation Overview</a>
+
+- <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Advanced-User-Guides">Advanced User Guides</a>
+  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Advanced-User-Guides#writing-your-own-cell-library">Writing your own Cell Library</a>
