@@ -1,5 +1,7 @@
-Welcome to the PROLEAD wiki!
+# Welcome to the PROLEAD Wiki!
+This site provides comprehensive documentation on how to use PROLEAD. For foundational information about PROLEAD, please refer to our published papers.
 
+# On this Page
 - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Installation">Installation</a>
 - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart">Quickstart</a>
   - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#hardware-evaluation">Hardware Evaluation</a>
