@@ -1,5 +1,5 @@
-
-
+### Requirements
+* You have read our <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart">Quickstart Guide</a>
 
 # Writing your own Cell Library 
 We strive to provide templates for commonly used standard cell libraries in the repository. However, if you need to evaluate a netlist synthesized with a standard cell library that is not included, you will need to create your own library description. The following guide will help you create a custom library description compatible with PROLEAD, ensuring accurate simulation of your netlist.
