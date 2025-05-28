@@ -276,6 +276,19 @@ Additionally, you must inform PROLEAD_SW which function calls the `cipher` funct
 ```
 
 ### Specifying Evaluation Settings
+To analyze leakage related to specific micro-architectural effects, you can freely choose which types of probes (as defined in the original PROLEAD_SW paper) to include in the evaluation. A list of possible probes to place is given in the following table:
+
+| **Probe Specifier** | **Description** |
+|:------:|:---------:|
+| **RX** | Probes register **R0–R16**, where **X** is the register number (0 ≤ X ≤ 16). Each probe captures the i-th bit of register RX. Note: **R16** is the special Program Status Register (PSR). |
+| **MEM** | Places a probe on each memory location. Used to probe memory overwrites during execution. |
+| **MEMSHADOW** | Probes the shadow register **R17**, which intermediates between memory and the general-purpose registers. |
+| **HR** | Generates a **horizontal probe**. Captures all 32 bits of the destination register of an instruction. |
+| **VR** | Generates a **pairwise vertical probe**. For each bit position i, this probe combines the i-th bit of the destination register with the i-th bit of all other registers. |
+| **FULLHR** | Generates a **full horizontal probe**. Captures all 32 bits of the destination register of an instruction with pairwise combination of all 32 bits of every other register. |
+| **FULLVR** | Generates a **full vertical probe**. Captures the i-th bit of every register (**R0–R16**) into a single probe. |
+| **PF** | Generates a **pipeline forwarding probe**. Captures all registers involved in the last `#pipeline_stages` instructions. |
+
 
 
 ## Running the Software Evaluation
