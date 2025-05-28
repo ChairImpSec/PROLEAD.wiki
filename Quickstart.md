@@ -275,6 +275,9 @@ Additionally, you must inform PROLEAD_SW which function calls the `cipher` funct
 }
 ```
 
+### Specifying Evaluation Settings
+
+
 ## Running the Software Evaluation
 You are now ready to evaluate your implementation with PROLEAD_SW. To proceed, use one the following commands. One command includes the source files for the internal compilation and the paths at which the compilation outputs should be stored. The other command assumes an external compilation and specifies only the paths to the compilation output files.
 
