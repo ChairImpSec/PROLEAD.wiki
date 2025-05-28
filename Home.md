@@ -23,6 +23,7 @@ This site provides comprehensive documentation on how to use PROLEAD. For founda
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#preparing-a-configuration-file-1">Preparing a Configuration File</a>
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-simulation-settings-1">Specifying Simulation Settings</a>
       - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-compilation-settings">Specifying Compilation Settings</a>
+      - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#specifying-evaluation-settings-1">Specifying Evaluation Settings</a>
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#running-the-software-evaluation">Running the Software Evaluation</a>
   - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#interpreting-the-results">Interpreting the Results</a>
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Quickstart#understanding-the-evaluation-overview">Understanding the Evaluation Overview</a>
