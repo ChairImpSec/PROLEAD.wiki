@@ -30,3 +30,8 @@ This site provides comprehensive documentation on how to use PROLEAD. For founda
 
 - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Advanced-User-Guides">Advanced User Guides</a>
   - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Advanced-User-Guides#writing-your-own-cell-library">Writing your own Cell Library</a>
+
+- <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Trouble-Shooting">Trouble Shooting</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Trouble-Shooting#the-arm-gcc-toolchain-throws-linker-errors">The ARM GCC Toolchain Throws Linker Errors</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Trouble-Shooting#wrong-linker-script">Wrong Linker Script</a>
+    - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Trouble-Shooting#pythonh-not-found">Python.h not found</a>
