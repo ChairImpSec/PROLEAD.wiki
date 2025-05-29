@@ -289,7 +289,18 @@ To analyze leakage related to specific micro-architectural effects, you can free
 | **FULLVR** | Generates a **full vertical probe**. Captures the i-th bit of every register (**R0–R16**) into a single probe. |
 | **PF** | Generates a **pipeline forwarding probe**. Captures all registers involved in the last `#pipeline_stages` instructions. |
 
+You can include and exclude probes for the simulation with the <a href="https://github.com/ChairImpSec/PROLEAD/wiki/probe_placement">probe_placement</a>. This option allows you to specify regular expressions that match probe specifiers. In the example provided below, all probes discussed above except the full horizontal probes are considered during evaluation.
 
+```c
+"probe_placement": {
+    "include": {
+        "signals": ".*" // Initially, include all possible probes.
+    },
+    "exclude": {
+       "signals": "FULLHR" // Then, exclude the full horizontal probes.
+    }
+}
+```
 
 ## Running the Software Evaluation
 You are now ready to evaluate your implementation with PROLEAD_SW. To proceed, use one the following commands. One command includes the source files for the internal compilation and the paths at which the compilation outputs should be stored. The other command assumes an external compilation and specifies only the paths to the compilation output files.
