@@ -37,3 +37,5 @@ This site provides comprehensive documentation on how to use PROLEAD. For founda
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Trouble-Shooting#pythonh-not-found">Python.h not found</a>
 
 - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Documentation">Documentation</a>
+  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Documentation#configuration-reference">Configuration Reference</a>
+
