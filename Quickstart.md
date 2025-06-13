@@ -23,7 +23,7 @@ The sections below explain how to obtain and prepare each of these required file
 > **Note:** If you're just getting started, you can run the default example by using the simple command: `PROLEAD`  
 > This will evaluate the netlist `design.v` using the cell library located at `libs/nang45.json` and the configuration file `config.json`.
 
-It is possible to download an example [`design.v`](https://github.com/ChairImpSec/PROLEAD/blob/main/tests/full/dom_indep_d1) from the repository.
+It is possible to download an example [`dom_indep_d1.v`](https://github.com/ChairImpSec/PROLEAD/blob/main/tests/full/dom_indep_d1) from the repository.
 
 ## Preparing a Masked Hardware Design
 Do you have a masked hardware design you'd like to analyze with PROLEAD? Great! To get started, simply <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Synthesis">synthesize</a> your design into a gate-level Verilog netlist.
