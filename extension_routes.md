@@ -25,7 +25,7 @@ By default, PROLEAD allows full probe-extension without any interruption.
 Limit the propagation of probes through combiantional logic, enabling you to precisely locate leakages. This configuration relies on `include` and `exclude` settings, which use regular expressions (regex) to specify the wires of interest.
 
 * If the `include` setting is defined first, a probe can be extended to all wires matching the `include` regex, provided they do not match the subsequent `exclude` regex.
-* Similarly, if the `exclude` setting is defined first, a probe can be extended to all wires matching the `exclude` regex, unless they match the following `include` regex.
+* Similarly, if the `exclude` setting is defined first, a probe can't be extended to all wires matching the `exclude` regex, unless they match the following `include` regex.
 
 If a probe cannot be extended to another wire the probe-extension stops with a probe on the current wire.
 
