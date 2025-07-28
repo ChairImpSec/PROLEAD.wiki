@@ -30,7 +30,7 @@ This site provides comprehensive documentation on how to use PROLEAD. For founda
 
 - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Advanced-User-Guides">Advanced User Guides</a>
   - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Advanced-User-Guides#writing-your-own-cell-library">Writing your own Cell Library</a>
-  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Advanced-User-Guides/_edit#optimizing-prolead-for-lower-memory-usage">Optimizing PROLEAD for Lower Memory Usage</a>
+  - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Advanced-User-Guides#optimizing-prolead-for-lower-memory-usage">Optimizing PROLEAD for Lower Memory Usage</a>
 
 - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Trouble-Shooting">Trouble Shooting</a>
     - <a href="https://github.com/ChairImpSec/PROLEAD/wiki/Trouble-Shooting#the-arm-gcc-toolchain-throws-linker-errors">The ARM GCC Toolchain Throws Linker Errors</a>
