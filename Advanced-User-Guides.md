@@ -135,7 +135,24 @@ However, parameters can also be integrated directly into Boolean functions, for 
 
 When an instance of such a cell appears in the netlist, PROLEAD parses the attributes set for that instance and overrides the corresponding default values defined in the cell description. If an entire parameter, such as an `INIT` string, is used to solely define an equation, PROLEAD automatically interprets it as a LUT description and converts it into a Boolean function. For any attributes not explicitly set in the instance but defined in the cell description, PROLEAD uses the specified default values.
 
+# Optimizing PROLEAD for Lower Memory Usage 
+Depending on the target design, PROLEAD can require a significant amount of memory. For example, performing a thorough evaluation as quickly as possible may demand several hundred gigabytes of RAM, this is not uncommon. However, there are various ways to reduce PROLEAD’s memory consumption by trading off memory usage for either runtime or accuracy. In the following, we provide practical tips and strategies for situations where PROLEAD exceeds your system’s memory capacity.
 
+## Switch to the Compact Mode
+The majority of PROLEAD’s memory consumption stems from large contingency tables containing numerous entries. To reduce the size of these tables, we recommend using the <a href="https://github.com/ChairImpSec/PROLEAD/wiki/compact_distributions">compact mode</a>.
+In compact mode, the size of a contingency table is determined by the number of bits per observation, rather than the total number of distinct observations. This significantly reduces memory usage and improves performance. However, because multiple entries are merged in this mode, some leakages detectable in normal mode may go undetected.
+A practical approach is to begin your evaluation in compact mode, and, if no potential leakages are suspected, follow up with an evaluation in normal mode using the memory-saving tips outlined below. Note that these tips are also applicable when working in compact mode.
+
+## Focus only on Relevant Adversaries; Dismiss the Rest.
+PROLEAD offers three options to restrict the evaluation to specific adversaries (probes): <a href="https://github.com/ChairImpSec/PROLEAD/wiki/probe_placement">probe_placement</a>, <a href="https://github.com/ChairImpSec/PROLEAD/wiki/extension_routes">extension_routes</a>, and <a href="https://github.com/ChairImpSec/PROLEAD/wiki/observed_extensions">observed_extensions</a>. By excluding all probes which are irrelevant for your analysis, you can significantly reduce PROLEAD’s memory consumption.
+
+## Decompose Analysis into Distinct Runs.
+High memory usage can also stem from the large number of adversaries (probing sets) that PROLEAD must analyze. To address this, you can use the <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_probing_sets_per_step">number_of_probing_sets_per_step</a> setting. This option limits the number of probing sets evaluated in a single run. If the total number of probing sets exceeds the specified limit, PROLEAD automatically splits them into smaller batches and evaluates each batch in separate runs. For example, if there are 1000 probing sets to analyze and the setting is configured to 100, PROLEAD will divide the task into 10 runs, each processing 100 probing sets. This can reduce memory consumption for storing probing sets by up to 90%.
+The trade-off is that PROLEAD must re-run the simulation for each batch, which increases the total simulation time by a factor roughly proportional to the number of runs.
+
+## Reduce the Number of Simulations per Step
+If your target design is large, storing multiple simulations simultaneously can consume significant memory. One effective way to reduce memory usage is by lowering the <a href="https://github.com/ChairImpSec/PROLEAD/wiki/number_of_simulations_per_step">number of simulations per step</a>.
+For example, halving this number will roughly halve the memory required to store simulations. The trade-off is a slightly increased overall runtime, as PROLEAD needs to perform more steps and generate more intermediate results. 
 
 
 
