@@ -73,12 +73,6 @@ If you need the software version of Prolead that compiles C code into ARM assemb
 apt-get install gcc-arm-none-eabi
 ```
 
-## Install Catch2 (Optional)
-To run Prolead’s test cases, install the Catch2 testing library:
-```
-apt-get install catch2
-```
-
 ## Build
 To build the release version of prolead, navigate to its directory and run:
 ```
