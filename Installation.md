@@ -1,5 +1,3 @@
-# PROLEAD Installation Guide
-
 This guide provides step-by-step instructions for installing **prolead**, including all required dependencies.
 
 ---
