@@ -54,6 +54,7 @@ make release
 > ```bash
 > nix-channel --update
 > ```
+> Older versions may cause problems.
 
 ---
 
