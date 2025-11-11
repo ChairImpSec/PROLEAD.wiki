@@ -40,7 +40,7 @@ For a comprehensive security evaluation, we recommend using the default settings
 # Examples
 ```
 "side_channel_analysis": {
-    "probe_placement":
+    "extension_routes":
     {
       "include": {
         "signals": "(?!)",
