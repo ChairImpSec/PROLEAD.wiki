@@ -63,7 +63,7 @@ make release
 After installation, run prolead from your terminal:
 
 ```bash
-PROLEAD
+$PROLEAD
 ```
 It will automatically search for the following files in your current directory:
 - `design.v`
